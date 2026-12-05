@@ -1,0 +1,11 @@
+confirmation half: 51 tasks
+
+7B: 102 problems ; whole file only correct 25, sr only correct 3 ; discordance 27.5%
+  f = 20%: SE = 2.3 points ; detectable margin if the true difference is zero: 5.6 points ; with 50% more problems (2,000-token level): ~4.6 points
+  f = 30%: SE = 2.8 points ; detectable margin if the true difference is zero: 7.1 points ; with 50% more problems (2,000-token level): ~5.8 points
+  f = 50%: SE = 3.8 points ; detectable margin if the true difference is zero: 9.4 points ; with 50% more problems (2,000-token level): ~7.7 points
+
+14B: 102 problems ; whole file only correct 22, sr only correct 5 ; discordance 26.5%
+  f = 20%: SE = 2.1 points ; detectable margin if the true difference is zero: 5.3 points ; with 50% more problems (2,000-token level): ~4.4 points
+  f = 30%: SE = 2.7 points ; detectable margin if the true difference is zero: 6.8 points ; with 50% more problems (2,000-token level): ~5.5 points
+  f = 50%: SE = 3.4 points ; detectable margin if the true difference is zero: 8.6 points ; with 50% more problems (2,000-token level): ~7.0 points

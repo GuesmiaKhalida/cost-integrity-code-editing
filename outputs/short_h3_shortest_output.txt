@@ -1,0 +1,19 @@
+First-attempt input: whole 808, sr 1035 (instruction and example overhead 227 tokens)
+First-attempt output: whole 379, sr 274 ; sr without the 6 truncated outputs: 220
+sr output applied at the first attempt vs minimal reference blocks: 202 vs 174 tokens (ratio 1.16)
+sr retries: 55, recovered 2, passing the tests 0 ; tokens spent on retries: 117374 (30.7% of the total sr cost)
+
+On the 149 problems where sr applies: whole passes 0.544, sr passes 0.369
+  1 reference block    n= 59  whole 0.610  sr 0.475
+  2 or more blocks     n= 90  whole 0.500  sr 0.300
+  descriptive instruction n=101  whole 0.535  sr 0.327  sr applied 0.733
+  lazy instruction       n=101  whole 0.455  sr 0.218  sr applied 0.743
+
+=== H3: choosing the format whose reference output is shortest ===
+share of problems where the reference diff is shorter: 0.792
+  w=1 always_whole           pass@1=0.495  mean cost=  1186.9  TPR=  2397.5
+  w=1 shortest_reference     pass@1=0.307  mean cost=  1752.9  TPR=  5711.2
+  w=5 always_whole           pass@1=0.495  mean cost=  2701.5  TPR=  5457.0
+  w=5 shortest_reference     pass@1=0.307  mean cost=  3342.5  TPR= 10890.0
+Among the 160 problems where the reference diff is shorter, sr was actually cheaper AND passed in 6 cases (3.8%)
+  ... sr cheaper than whole in total tokens (passed or not): 41 cases

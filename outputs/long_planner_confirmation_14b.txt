@@ -1,0 +1,32 @@
+
+=== confirmation: 50 tasks x (short + long)
+  short    w1        always whole 0.66/x1.00 | always sr 0.46/x1.81 | threshold 1000 0.66/x0.98 | oracle 0.70/x0.89 | share recovered by the threshold 0.22
+  short    w5        always whole 0.66/x1.00 | always sr 0.46/x1.40 | threshold 1000 0.66/x0.93 | oracle 0.70/x0.75 | share recovered by the threshold 0.26
+  short    w5 cache  always whole 0.66/x1.00 | always sr 0.46/x1.27 | threshold 1000 0.66/x0.92 | oracle 0.70/x0.68 | share recovered by the threshold 0.25
+  long     w1        always whole 0.44/x1.00 | always sr 0.48/x0.68 | threshold 1000 0.48/x0.68 | oracle 0.60/x0.53 | share recovered by the threshold 0.69
+  long     w5        always whole 0.44/x1.00 | always sr 0.48/x0.35 | threshold 1000 0.48/x0.35 | oracle 0.60/x0.32 | share recovered by the threshold 0.96
+  long     w5 cache  always whole 0.44/x1.00 | always sr 0.48/x0.32 | threshold 1000 0.48/x0.32 | oracle 0.60/x0.30 | share recovered by the threshold 0.97
+  mixture  w1        always whole 0.55/x1.00 | always sr 0.47/x0.99 | threshold 1000 0.57/x0.76 | oracle 0.65/x0.65 | share recovered by the threshold 0.69
+  mixture  w5        always whole 0.55/x1.00 | always sr 0.47/x0.57 | threshold 1000 0.57/x0.46 | oracle 0.65/x0.42 | share recovered by the threshold 0.93
+  mixture  w5 cache  always whole 0.55/x1.00 | always sr 0.47/x0.50 | threshold 1000 0.57/x0.42 | oracle 0.65/x0.38 | share recovered by the threshold 0.94
+  mixture w1        threshold / whole file: cost x0.76 [0.65 ; 0.89] ; success difference +2 points [-5 ; +9] ; one-sided lower bound -4
+  mixture w5        threshold / whole file: cost x0.46 [0.38 ; 0.56] ; success difference +2 points [-6 ; +9] ; one-sided lower bound -4
+  mixture w5 cache  threshold / whole file: cost x0.42 [0.34 ; 0.53] ; success difference +2 points [-5 ; +9] ; one-sided lower bound -4
+
+=== exploration: 50 tasks x (short + long)
+  short    w1        always whole 0.66/x1.00 | always sr 0.62/x1.43 | threshold 1000 0.66/x1.00 | oracle 0.74/x0.89 | share recovered by the threshold 0.00
+  short    w5        always whole 0.66/x1.00 | always sr 0.62/x1.20 | threshold 1000 0.66/x1.00 | oracle 0.74/x0.79 | share recovered by the threshold 0.00
+  short    w5 cache  always whole 0.66/x1.00 | always sr 0.62/x1.13 | threshold 1000 0.66/x1.00 | oracle 0.74/x0.73 | share recovered by the threshold 0.00
+  long     w1        always whole 0.46/x1.00 | always sr 0.58/x0.57 | threshold 1000 0.58/x0.57 | oracle 0.68/x0.48 | share recovered by the threshold 0.83
+  long     w5        always whole 0.46/x1.00 | always sr 0.58/x0.29 | threshold 1000 0.58/x0.29 | oracle 0.68/x0.28 | share recovered by the threshold 0.99
+  long     w5 cache  always whole 0.46/x1.00 | always sr 0.58/x0.26 | threshold 1000 0.58/x0.26 | oracle 0.68/x0.26 | share recovered by the threshold 1.00
+  mixture  w1        always whole 0.56/x1.00 | always sr 0.60/x0.79 | threshold 1000 0.62/x0.70 | oracle 0.71/x0.61 | share recovered by the threshold 0.76
+  mixture  w5        always whole 0.56/x1.00 | always sr 0.60/x0.46 | threshold 1000 0.62/x0.42 | oracle 0.71/x0.39 | share recovered by the threshold 0.94
+  mixture  w5 cache  always whole 0.56/x1.00 | always sr 0.60/x0.41 | threshold 1000 0.62/x0.39 | oracle 0.71/x0.36 | share recovered by the threshold 0.95
+  mixture w1        threshold / whole file: cost x0.70 [0.60 ; 0.82] ; success difference +6 points [-1 ; +13] ; one-sided lower bound +0
+  mixture w5        threshold / whole file: cost x0.42 [0.35 ; 0.51] ; success difference +6 points [-2 ; +14] ; one-sided lower bound +0
+  mixture w5 cache  threshold / whole file: cost x0.39 [0.32 ; 0.48] ; success difference +6 points [-2 ; +14] ; one-sided lower bound -1
+
+confirmation, w1: P(ratio >= 1) = 0.014
+  whole    short 0.66 -> long 0.44 | correct->wrong 12, wrong->correct 1
+  sr       short 0.46 -> long 0.48 | correct->wrong 4, wrong->correct 5

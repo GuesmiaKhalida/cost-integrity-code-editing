@@ -1,0 +1,14 @@
+=== Same 50 tasks, 14B, descriptive instruction
+  short files: whole file 0.66, sr 0.62 | cost sr / whole file w1 1.43, w5 cache 1.13
+  long files : whole file 0.46 strict / 0.60 tests only, sr 0.58 | cost sr / whole file w1 0.57, w5 cache 0.26
+  long, test-only difference sr - whole file: -2 points [-16 ; +12]
+  whole    short->long (strict): correct->correct 22, correct->wrong 11, wrong->correct 1, wrong->wrong 16
+  sr       short->long (strict): correct->correct 26, correct->wrong 5, wrong->correct 3, wrong->wrong 16
+  generation time at 14B, long files: whole file 168 min, sr 56 min (with retries), i.e. x3.0
+
+=== Planner preview (exploration only: 50 short + 50 long)
+  w1        always whole: success 0.56, cost 1.00 | always sr: success 0.60, cost 0.79 | threshold 600 tokens: success 0.61, cost 0.71 | threshold 1,000 tokens: success 0.62, cost 0.70 | oracle: success 0.71, cost 0.61
+  w5        always whole: success 0.56, cost 1.00 | always sr: success 0.60, cost 0.46 | threshold 600 tokens: success 0.61, cost 0.42 | threshold 1,000 tokens: success 0.62, cost 0.42 | oracle: success 0.71, cost 0.39
+  w5 cache  always whole: success 0.56, cost 1.00 | always sr: success 0.60, cost 0.41 | threshold 600 tokens: success 0.61, cost 0.38 | threshold 1,000 tokens: success 0.62, cost 0.39 | oracle: success 0.71, cost 0.36
+
+=== H3 on long files: the shortest reference output is sr for 50 tasks out of 50

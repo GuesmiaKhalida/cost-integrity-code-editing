@@ -1,0 +1,227 @@
+=== Part 1: task-grouped cross-validation within the exploration half
+
+  14B | strict | w1 | 150 items, search/replace best in hindsight for 100
+    threshold (levels)   cost x0.75 (+/- 0.02) | success difference +3.5 points (+/- 0.8)
+    threshold (sweep)    cost x0.74 (+/- 0.01) | success difference +3.9 points (+/- 0.7)
+    logistic regression  cost x0.75 (+/- 0.01) | success difference +3.7 points (+/- 0.8)
+    decision tree        cost x0.73 (+/- 0.01) | success difference +4.9 points (+/- 0.7)
+    oracle               cost x0.63 (+/- 0.00) | success difference +13.3 points (+/- 0.0)
+
+  14B | strict | w5 cache | 150 items, search/replace best in hindsight for 117
+    threshold (levels)   cost x0.40 (+/- 0.01) | success difference +4.5 points (+/- 0.6)
+    threshold (sweep)    cost x0.40 (+/- 0.01) | success difference +3.3 points (+/- 0.6)
+    logistic regression  cost x0.40 (+/- 0.01) | success difference +3.9 points (+/- 0.5)
+    decision tree        cost x0.41 (+/- 0.01) | success difference +3.7 points (+/- 1.0)
+    oracle               cost x0.36 (+/- 0.00) | success difference +13.3 points (+/- 0.0)
+
+  14B | tests | w1 | 150 items, search/replace best in hindsight for 97
+    threshold (levels)   cost x0.92 (+/- 0.03) | success difference -3.6 points (+/- 1.2)
+    threshold (sweep)    cost x0.84 (+/- 0.02) | success difference -3.2 points (+/- 0.9)
+    logistic regression  cost x0.84 (+/- 0.01) | success difference -2.8 points (+/- 0.8)
+    decision tree        cost x0.82 (+/- 0.02) | success difference -1.9 points (+/- 0.8)
+    oracle               cost x0.68 (+/- 0.00) | success difference +8.7 points (+/- 0.0)
+
+  14B | tests | w5 cache | 150 items, search/replace best in hindsight for 114
+    threshold (levels)   cost x0.57 (+/- 0.09) | success difference -3.8 points (+/- 1.1)
+    threshold (sweep)    cost x0.45 (+/- 0.01) | success difference -3.4 points (+/- 0.6)
+    logistic regression  cost x0.45 (+/- 0.01) | success difference -3.2 points (+/- 0.6)
+    decision tree        cost x0.46 (+/- 0.03) | success difference -3.2 points (+/- 1.1)
+    oracle               cost x0.40 (+/- 0.00) | success difference +8.7 points (+/- 0.0)
+
+  7B | strict | w1 | 100 items, search/replace best in hindsight for 41
+    threshold (levels)   cost x1.01 (+/- 0.02) | success difference -0.8 points (+/- 1.6)
+    threshold (sweep)    cost x0.97 (+/- 0.05) | success difference -6.3 points (+/- 1.2)
+    logistic regression  cost x0.98 (+/- 0.05) | success difference -5.1 points (+/- 1.5)
+    decision tree        cost x1.00 (+/- 0.04) | success difference -5.8 points (+/- 1.0)
+    oracle               cost x0.68 (+/- 0.00) | success difference +9.0 points (+/- 0.0)
+
+  7B | strict | w5 cache | 100 items, search/replace best in hindsight for 58
+    threshold (levels)   cost x0.88 (+/- 0.06) | success difference -4.9 points (+/- 1.9)
+    threshold (sweep)    cost x0.63 (+/- 0.07) | success difference -6.2 points (+/- 1.2)
+    logistic regression  cost x0.56 (+/- 0.03) | success difference -4.6 points (+/- 1.0)
+    decision tree        cost x0.71 (+/- 0.07) | success difference -7.4 points (+/- 1.8)
+    oracle               cost x0.46 (+/- 0.00) | success difference +9.0 points (+/- 0.0)
+
+  7B | tests | w1 | 100 items, search/replace best in hindsight for 38
+    threshold (levels)   cost x1.00 (+/- 0.00) | success difference +0.0 points (+/- 0.0)
+    threshold (sweep)    cost x1.03 (+/- 0.01) | success difference -3.6 points (+/- 0.6)
+    logistic regression  cost x1.03 (+/- 0.03) | success difference -4.8 points (+/- 1.5)
+    decision tree        cost x1.07 (+/- 0.04) | success difference -6.3 points (+/- 2.3)
+    oracle               cost x0.77 (+/- 0.00) | success difference +4.0 points (+/- 0.0)
+
+  7B | tests | w5 cache | 100 items, search/replace best in hindsight for 55
+    threshold (levels)   cost x1.00 (+/- 0.00) | success difference +0.0 points (+/- 0.0)
+    threshold (sweep)    cost x0.86 (+/- 0.00) | success difference -4.0 points (+/- 0.0)
+    logistic regression  cost x0.83 (+/- 0.04) | success difference -5.4 points (+/- 1.6)
+    decision tree        cost x0.91 (+/- 0.03) | success difference -5.5 points (+/- 2.1)
+    oracle               cost x0.54 (+/- 0.00) | success difference +4.0 points (+/- 0.0)
+
+  DeepSeek-6.7B | strict | w1 | 100 items, search/replace best in hindsight for 3
+    threshold (levels)   cost x1.00 (+/- 0.00) | success difference +0.0 points (+/- 0.0)
+    threshold (sweep)    cost x1.00 (+/- 0.00) | success difference +0.0 points (+/- 0.0)
+    logistic regression  cost x1.00 (+/- 0.00) | success difference +0.0 points (+/- 0.0)
+    decision tree        cost x1.00 (+/- 0.00) | success difference +0.0 points (+/- 0.0)
+    oracle               cost x0.92 (+/- 0.00) | success difference +2.0 points (+/- 0.0)
+
+  DeepSeek-6.7B | strict | w5 cache | 100 items, search/replace best in hindsight for 8
+    threshold (levels)   cost x1.00 (+/- 0.00) | success difference +0.0 points (+/- 0.0)
+    threshold (sweep)    cost x1.00 (+/- 0.00) | success difference +0.0 points (+/- 0.0)
+    logistic regression  cost x1.01 (+/- 0.01) | success difference +0.0 points (+/- 0.0)
+    decision tree        cost x1.00 (+/- 0.02) | success difference -0.1 points (+/- 0.2)
+    oracle               cost x0.89 (+/- 0.00) | success difference +2.0 points (+/- 0.0)
+
+  DeepSeek-6.7B | tests | w1 | 100 items, search/replace best in hindsight for 2
+    threshold (levels)   cost x1.00 (+/- 0.00) | success difference +0.0 points (+/- 0.0)
+    threshold (sweep)    cost x1.00 (+/- 0.00) | success difference +0.0 points (+/- 0.0)
+    logistic regression  cost x1.00 (+/- 0.00) | success difference +0.0 points (+/- 0.0)
+    decision tree        cost x1.00 (+/- 0.00) | success difference +0.0 points (+/- 0.0)
+    oracle               cost x0.98 (+/- 0.00) | success difference +1.0 points (+/- 0.0)
+
+  DeepSeek-6.7B | tests | w5 cache | 100 items, search/replace best in hindsight for 8
+    threshold (levels)   cost x1.00 (+/- 0.00) | success difference +0.0 points (+/- 0.0)
+    threshold (sweep)    cost x1.00 (+/- 0.00) | success difference +0.0 points (+/- 0.0)
+    logistic regression  cost x1.01 (+/- 0.02) | success difference -0.1 points (+/- 0.2)
+    decision tree        cost x1.00 (+/- 0.00) | success difference +0.0 points (+/- 0.0)
+    oracle               cost x0.95 (+/- 0.00) | success difference +1.0 points (+/- 0.0)
+
+  Granite-8B | strict | w1 | 100 items, search/replace best in hindsight for 37
+    threshold (levels)   cost x0.85 (+/- 0.05) | success difference +6.5 points (+/- 1.7)
+    threshold (sweep)    cost x0.89 (+/- 0.06) | success difference +5.3 points (+/- 2.3)
+    logistic regression  cost x0.91 (+/- 0.05) | success difference +3.9 points (+/- 2.1)
+    decision tree        cost x0.96 (+/- 0.05) | success difference +2.6 points (+/- 1.9)
+    oracle               cost x0.62 (+/- 0.00) | success difference +13.0 points (+/- 0.0)
+
+  Granite-8B | strict | w5 cache | 100 items, search/replace best in hindsight for 51
+    threshold (levels)   cost x0.47 (+/- 0.00) | success difference +7.0 points (+/- 0.0)
+    threshold (sweep)    cost x0.47 (+/- 0.01) | success difference +6.7 points (+/- 0.7)
+    logistic regression  cost x0.47 (+/- 0.01) | success difference +6.9 points (+/- 0.4)
+    decision tree        cost x0.50 (+/- 0.02) | success difference +4.2 points (+/- 1.2)
+    oracle               cost x0.39 (+/- 0.00) | success difference +13.0 points (+/- 0.0)
+
+  Granite-8B | tests | w1 | 100 items, search/replace best in hindsight for 34
+    threshold (levels)   cost x1.00 (+/- 0.00) | success difference +0.0 points (+/- 0.0)
+    threshold (sweep)    cost x1.00 (+/- 0.05) | success difference +0.1 points (+/- 1.6)
+    logistic regression  cost x1.04 (+/- 0.04) | success difference -1.8 points (+/- 1.2)
+    decision tree        cost x1.12 (+/- 0.04) | success difference -3.7 points (+/- 1.7)
+    oracle               cost x0.74 (+/- 0.00) | success difference +6.0 points (+/- 0.0)
+
+  Granite-8B | tests | w5 cache | 100 items, search/replace best in hindsight for 48
+    threshold (levels)   cost x0.92 (+/- 0.06) | success difference -4.6 points (+/- 1.2)
+    threshold (sweep)    cost x0.69 (+/- 0.06) | success difference -5.4 points (+/- 1.1)
+    logistic regression  cost x0.70 (+/- 0.08) | success difference -5.5 points (+/- 1.2)
+    decision tree        cost x0.81 (+/- 0.07) | success difference -7.3 points (+/- 1.8)
+    oracle               cost x0.49 (+/- 0.00) | success difference +6.0 points (+/- 0.0)
+
+  Seed-Coder-8B | strict | w1 | 100 items, search/replace best in hindsight for 65
+    threshold (levels)   cost x0.65 (+/- 0.00) | success difference +6.0 points (+/- 0.0)
+    threshold (sweep)    cost x0.65 (+/- 0.01) | success difference +5.7 points (+/- 0.8)
+    logistic regression  cost x0.67 (+/- 0.01) | success difference +4.1 points (+/- 1.1)
+    decision tree        cost x0.67 (+/- 0.01) | success difference +3.9 points (+/- 1.2)
+    oracle               cost x0.60 (+/- 0.00) | success difference +12.0 points (+/- 0.0)
+
+  Seed-Coder-8B | strict | w5 cache | 100 items, search/replace best in hindsight for 79
+    threshold (levels)   cost x0.34 (+/- 0.01) | success difference +2.7 points (+/- 0.7)
+    threshold (sweep)    cost x0.32 (+/- 0.01) | success difference +3.6 points (+/- 0.8)
+    logistic regression  cost x0.32 (+/- 0.00) | success difference +3.3 points (+/- 0.6)
+    decision tree        cost x0.33 (+/- 0.01) | success difference +2.5 points (+/- 0.7)
+    oracle               cost x0.30 (+/- 0.00) | success difference +12.0 points (+/- 0.0)
+
+  Seed-Coder-8B | tests | w1 | 100 items, search/replace best in hindsight for 60
+    threshold (levels)   cost x0.76 (+/- 0.05) | success difference -1.4 points (+/- 1.6)
+    threshold (sweep)    cost x0.72 (+/- 0.01) | success difference -0.3 points (+/- 0.8)
+    logistic regression  cost x0.74 (+/- 0.01) | success difference -1.8 points (+/- 1.0)
+    decision tree        cost x0.78 (+/- 0.03) | success difference -4.0 points (+/- 1.2)
+    oracle               cost x0.63 (+/- 0.00) | success difference +11.0 points (+/- 0.0)
+
+  Seed-Coder-8B | tests | w5 cache | 100 items, search/replace best in hindsight for 74
+    threshold (levels)   cost x0.45 (+/- 0.09) | success difference -4.5 points (+/- 1.6)
+    threshold (sweep)    cost x0.36 (+/- 0.01) | success difference -2.7 points (+/- 1.0)
+    logistic regression  cost x0.37 (+/- 0.02) | success difference -3.2 points (+/- 0.9)
+    decision tree        cost x0.41 (+/- 0.07) | success difference -4.2 points (+/- 1.6)
+    oracle               cost x0.35 (+/- 0.00) | success difference +11.0 points (+/- 0.0)
+
+  Mellum2-12B | strict | w1 | 100 items, search/replace best in hindsight for 50
+    threshold (levels)   cost x0.60 (+/- 0.00) | success difference +18.0 points (+/- 0.0)
+    threshold (sweep)    cost x0.61 (+/- 0.01) | success difference +16.9 points (+/- 0.9)
+    logistic regression  cost x0.62 (+/- 0.01) | success difference +16.5 points (+/- 0.7)
+    decision tree        cost x0.62 (+/- 0.01) | success difference +16.9 points (+/- 0.7)
+    oracle               cost x0.51 (+/- 0.00) | success difference +19.0 points (+/- 0.0)
+
+  Mellum2-12B | strict | w5 cache | 100 items, search/replace best in hindsight for 69
+    threshold (levels)   cost x0.38 (+/- 0.01) | success difference +17.6 points (+/- 1.1)
+    threshold (sweep)    cost x0.37 (+/- 0.00) | success difference +16.3 points (+/- 0.5)
+    logistic regression  cost x0.37 (+/- 0.01) | success difference +15.8 points (+/- 1.0)
+    decision tree        cost x0.37 (+/- 0.01) | success difference +15.7 points (+/- 0.7)
+    oracle               cost x0.28 (+/- 0.00) | success difference +19.0 points (+/- 0.0)
+
+  Mellum2-12B | tests | w1 | 100 items, search/replace best in hindsight for 47
+    threshold (levels)   cost x0.82 (+/- 0.04) | success difference +4.4 points (+/- 1.3)
+    threshold (sweep)    cost x0.87 (+/- 0.04) | success difference +2.1 points (+/- 1.7)
+    logistic regression  cost x0.85 (+/- 0.03) | success difference +3.0 points (+/- 1.1)
+    decision tree        cost x0.86 (+/- 0.04) | success difference +2.1 points (+/- 1.7)
+    oracle               cost x0.63 (+/- 0.00) | success difference +10.0 points (+/- 0.0)
+
+  Mellum2-12B | tests | w5 cache | 100 items, search/replace best in hindsight for 66
+    threshold (levels)   cost x0.50 (+/- 0.02) | success difference +4.6 points (+/- 1.1)
+    threshold (sweep)    cost x0.50 (+/- 0.01) | success difference +3.3 points (+/- 0.5)
+    logistic regression  cost x0.53 (+/- 0.03) | success difference +2.4 points (+/- 1.1)
+    decision tree        cost x0.49 (+/- 0.01) | success difference +2.7 points (+/- 0.5)
+    oracle               cost x0.36 (+/- 0.00) | success difference +10.0 points (+/- 0.0)
+
+=== Part 2: plans fitted on the exploration half, applied to the confirmation half
+
+  14B | strict | w1 | 150 items
+    threshold (levels)   search/replace for 101 | cost x0.79 [0.67 ; 0.94] | success difference +2.0 points [-5.3 ; +9.3]
+    threshold (sweep)    search/replace for 101 | cost x0.79 [0.67 ; 0.94] | success difference +2.0 points [-5.3 ; +9.3]
+    logistic regression  search/replace for 101 | cost x0.79 [0.66 ; 0.93] | success difference +2.0 points [-5.3 ; +9.3]
+    decision tree        search/replace for 105 | cost x0.79 [0.66 ; 0.94] | success difference +2.0 points [-6.0 ; +10.0]
+    oracle               search/replace for  93 | cost x0.64 [0.57 ; 0.71] | success difference +11.3 points [+6.0 ; +17.3]
+
+  14B | strict | w5 cache | 150 items
+    threshold (levels)   search/replace for 101 | cost x0.43 [0.35 ; 0.55] | success difference +2.0 points [-5.3 ; +9.3]
+    threshold (sweep)    search/replace for 125 | cost x0.46 [0.35 ; 0.64] | success difference -3.3 points [-12.7 ; +6.0]
+    logistic regression  search/replace for 120 | cost x0.46 [0.35 ; 0.64] | success difference -2.7 points [-12.0 ; +6.7]
+    decision tree        search/replace for 105 | cost x0.42 [0.33 ; 0.54] | success difference +2.0 points [-6.0 ; +10.0]
+    oracle               search/replace for 106 | cost x0.38 [0.31 ; 0.45] | success difference +11.3 points [+6.0 ; +17.3]
+
+  14B | tests | w1 | 150 items
+    threshold (levels)   search/replace for  48 | cost x0.88 [0.79 ; 0.98] | success difference -0.7 points [-5.3 ; +4.0]
+    threshold (sweep)    search/replace for 101 | cost x0.85 [0.71 ; 1.01] | success difference -2.0 points [-10.0 ; +6.0]
+    logistic regression  search/replace for  95 | cost x0.86 [0.73 ; 1.01] | success difference -2.0 points [-9.3 ; +5.3]
+    decision tree        search/replace for 105 | cost x0.84 [0.71 ; 1.01] | success difference -2.0 points [-10.7 ; +6.0]
+    oracle               search/replace for  89 | cost x0.68 [0.60 ; 0.74] | success difference +9.3 points [+4.0 ; +15.3]
+
+  14B | tests | w5 cache | 150 items
+    threshold (levels)   search/replace for 101 | cost x0.46 [0.37 ; 0.59] | success difference -2.0 points [-10.0 ; +6.0]
+    threshold (sweep)    search/replace for 125 | cost x0.50 [0.37 ; 0.69] | success difference -7.3 points [-17.3 ; +2.0]
+    logistic regression  search/replace for 121 | cost x0.50 [0.37 ; 0.69] | success difference -6.7 points [-16.7 ; +2.7]
+    decision tree        search/replace for 105 | cost x0.45 [0.36 ; 0.59] | success difference -2.0 points [-10.7 ; +6.0]
+    oracle               search/replace for 101 | cost x0.41 [0.34 ; 0.49] | success difference +9.3 points [+4.0 ; +15.3]
+
+  7B | strict | w1 | 100 items
+    threshold (levels)   search/replace for   0 | cost x1.00 [1.00 ; 1.00] | success difference +0.0 points [+0.0 ; +0.0]
+    threshold (sweep)    search/replace for  48 | cost x0.95 [0.76 ; 1.19] | success difference -1.0 points [-8.0 ; +6.0]
+    logistic regression  search/replace for  26 | cost x0.93 [0.79 ; 1.10] | success difference +0.0 points [-6.0 ; +5.0]
+    decision tree        search/replace for  32 | cost x0.87 [0.73 ; 1.04] | success difference +2.0 points [-4.0 ; +8.0]
+    oracle               search/replace for  38 | cost x0.67 [0.56 ; 0.77] | success difference +9.0 points [+3.0 ; +15.0]
+
+  7B | strict | w5 cache | 100 items
+    threshold (levels)   search/replace for   0 | cost x1.00 [1.00 ; 1.00] | success difference +0.0 points [+0.0 ; +0.0]
+    threshold (sweep)    search/replace for  48 | cost x0.56 [0.43 ; 0.72] | success difference -1.0 points [-8.0 ; +6.0]
+    logistic regression  search/replace for  54 | cost x0.56 [0.42 ; 0.74] | success difference -2.0 points [-10.0 ; +6.0]
+    decision tree        search/replace for  53 | cost x0.58 [0.42 ; 0.82] | success difference -2.0 points [-11.0 ; +6.0]
+    oracle               search/replace for  56 | cost x0.44 [0.34 ; 0.55] | success difference +9.0 points [+3.0 ; +15.0]
+
+  7B | tests | w1 | 100 items
+    threshold (levels)   search/replace for   0 | cost x1.00 [1.00 ; 1.00] | success difference +0.0 points [+0.0 ; +0.0]
+    threshold (sweep)    search/replace for  17 | cost x1.04 [0.92 ; 1.19] | success difference -4.0 points [-8.0 ; -1.0]
+    logistic regression  search/replace for  16 | cost x0.98 [0.86 ; 1.08] | success difference +0.0 points [-5.0 ; +5.0]
+    decision tree        search/replace for   0 | cost x1.00 [1.00 ; 1.00] | success difference +0.0 points [+0.0 ; +0.0]
+    oracle               search/replace for  36 | cost x0.71 [0.61 ; 0.81] | success difference +7.0 points [+2.0 ; +13.0]
+
+  7B | tests | w5 cache | 100 items
+    threshold (levels)   search/replace for   0 | cost x1.00 [1.00 ; 1.00] | success difference +0.0 points [+0.0 ; +0.0]
+    threshold (sweep)    search/replace for  17 | cost x0.87 [0.74 ; 1.02] | success difference -4.0 points [-8.0 ; -1.0]
+    logistic regression  search/replace for  27 | cost x0.75 [0.62 ; 0.90] | success difference -3.0 points [-9.0 ; +3.0]
+    decision tree        search/replace for  34 | cost x0.94 [0.79 ; 1.10] | success difference -5.0 points [-12.0 ; +2.0]
+    oracle               search/replace for  52 | cost x0.49 [0.39 ; 0.61] | success difference +7.0 points [+2.0 ; +13.0]

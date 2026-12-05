@@ -1,0 +1,51 @@
+=== 1. Algorithm 1 on the exploration half (* = the level favours search/replace)
+  longest short file of the exploration half: 957 tokens; 500-token level: 505 to 1876 tokens
+  strict w1       short + 1000 + 2000    threshold   1000 | short x1.43 -4 pts ; L1000 x0.76 +2 pts * ; L2000 x0.57 +12 pts *
+  strict w1       short + 500 + 1000 + 2000 threshold   2000 | short x1.43 -4 pts ; L500 x0.99 -4 pts ; L1000 x0.76 +2 pts * ; L2000 x0.57 +12 pts *
+  strict w5       short + 1000 + 2000    threshold   1000 | short x1.20 -4 pts ; L1000 x0.44 +2 pts * ; L2000 x0.29 +12 pts *
+  strict w5       short + 500 + 1000 + 2000 threshold   1000 | short x1.20 -4 pts ; L500 x0.63 -4 pts * ; L1000 x0.44 +2 pts * ; L2000 x0.29 +12 pts *
+  strict w5 cache short + 1000 + 2000    threshold   1000 | short x1.13 -4 pts ; L1000 x0.39 +2 pts * ; L2000 x0.26 +12 pts *
+  strict w5 cache short + 500 + 1000 + 2000 threshold   1000 | short x1.13 -4 pts ; L500 x0.56 -4 pts * ; L1000 x0.39 +2 pts * ; L2000 x0.26 +12 pts *
+  tests  w1       short + 1000 + 2000    threshold   2000 | short x1.43 -4 pts ; L1000 x0.83 -4 pts ; L2000 x0.74 -2 pts *
+  tests  w1       short + 500 + 1000 + 2000 threshold   2000 | short x1.43 -4 pts ; L500 x1.02 -6 pts ; L1000 x0.83 -4 pts ; L2000 x0.74 -2 pts *
+  tests  w5       short + 1000 + 2000    threshold   1000 | short x1.20 -4 pts ; L1000 x0.48 -4 pts * ; L2000 x0.37 -2 pts *
+  tests  w5       short + 500 + 1000 + 2000 threshold   2000 | short x1.20 -4 pts ; L500 x0.65 -6 pts ; L1000 x0.48 -4 pts * ; L2000 x0.37 -2 pts *
+  tests  w5 cache short + 1000 + 2000    threshold   1000 | short x1.13 -4 pts ; L1000 x0.42 -4 pts * ; L2000 x0.34 -2 pts *
+  tests  w5 cache short + 500 + 1000 + 2000 threshold   2000 | short x1.13 -4 pts ; L500 x0.58 -6 pts ; L1000 x0.42 -4 pts * ; L2000 x0.34 -2 pts *
+
+=== 2. Per-level table, strict criterion, logged retry
+  exploration  w1       short x1.43 -4 pts ; L500 x0.99 -4 pts ; L1000 x0.76 +2 pts * ; L2000 x0.57 +12 pts *
+  exploration  w5       short x1.20 -4 pts ; L500 x0.63 -4 pts * ; L1000 x0.44 +2 pts * ; L2000 x0.29 +12 pts *
+  exploration  w5 cache short x1.13 -4 pts ; L500 x0.56 -4 pts * ; L1000 x0.39 +2 pts * ; L2000 x0.26 +12 pts *
+  confirmation w1       short x1.81 -20 pts ; L500 x1.19 -12 pts ; L1000 x0.84 +2 pts ; L2000 x0.68 +4 pts *
+  confirmation w5       short x1.40 -20 pts ; L500 x0.75 -12 pts ; L1000 x0.49 +2 pts * ; L2000 x0.35 +4 pts *
+  confirmation w5 cache short x1.27 -20 pts ; L500 x0.66 -12 pts ; L1000 x0.44 +2 pts * ; L2000 x0.32 +4 pts *
+
+=== 3. Confirmation half, four lengths: threshold plan against always rewriting (strict, logged retry)
+  w1       threshold     0: routed 200/200 | cost x0.99 [0.78 ; 1.28] | success 0.480 vs 0.545 (-6.5 points, one-sided 95% lower bound -15.0)
+  w1       threshold   250: routed 175/200 | cost x0.95 [0.76 ; 1.22] | success 0.490 vs 0.545 (-5.5 points, one-sided 95% lower bound -13.5)
+  w1       threshold   500: routed 161/200 | cost x0.88 [0.73 ; 1.09] | success 0.520 vs 0.545 (-2.5 points, one-sided 95% lower bound -10.0)
+  w1       threshold   750: routed 123/200 | cost x0.81 [0.70 ; 0.93] | success 0.565 vs 0.545 (+2.0 points, one-sided 95% lower bound -3.5)
+  w1       threshold  1000: routed 109/200 | cost x0.82 [0.71 ; 0.93] | success 0.565 vs 0.545 (+2.0 points, one-sided 95% lower bound -3.0)
+  w1       threshold  1250: routed  72/200 | cost x0.86 [0.77 ; 0.94] | success 0.555 vs 0.545 (+1.0 points, one-sided 95% lower bound -3.0)
+  w1       threshold  1500: routed  57/200 | cost x0.87 [0.79 ; 0.95] | success 0.560 vs 0.545 (+1.5 points, one-sided 95% lower bound -1.5)
+  w1       threshold  1750: routed  54/200 | cost x0.87 [0.79 ; 0.95] | success 0.560 vs 0.545 (+1.5 points, one-sided 95% lower bound -1.5)
+  w1       threshold  2000: routed  48/200 | cost x0.87 [0.80 ; 0.94] | success 0.560 vs 0.545 (+1.5 points, one-sided 95% lower bound -1.5)
+  w5       threshold     0: routed 200/200 | cost x0.58 [0.44 ; 0.77] | success 0.480 vs 0.545 (-6.5 points, one-sided 95% lower bound -15.0)
+  w5       threshold   250: routed 175/200 | cost x0.56 [0.43 ; 0.73] | success 0.490 vs 0.545 (-5.5 points, one-sided 95% lower bound -13.5)
+  w5       threshold   500: routed 161/200 | cost x0.52 [0.42 ; 0.65] | success 0.520 vs 0.545 (-2.5 points, one-sided 95% lower bound -10.0)
+  w5       threshold   750: routed 123/200 | cost x0.51 [0.43 ; 0.61] | success 0.565 vs 0.545 (+2.0 points, one-sided 95% lower bound -3.5)
+  w5       threshold  1000: routed 109/200 | cost x0.54 [0.46 ; 0.64] | success 0.565 vs 0.545 (+2.0 points, one-sided 95% lower bound -3.0)
+  w5       threshold  1250: routed  72/200 | cost x0.64 [0.57 ; 0.71] | success 0.555 vs 0.545 (+1.0 points, one-sided 95% lower bound -3.0)
+  w5       threshold  1500: routed  57/200 | cost x0.68 [0.62 ; 0.75] | success 0.560 vs 0.545 (+1.5 points, one-sided 95% lower bound -1.5)
+  w5       threshold  1750: routed  54/200 | cost x0.70 [0.63 ; 0.77] | success 0.560 vs 0.545 (+1.5 points, one-sided 95% lower bound -1.5)
+  w5       threshold  2000: routed  48/200 | cost x0.71 [0.66 ; 0.77] | success 0.560 vs 0.545 (+1.5 points, one-sided 95% lower bound -1.5)
+  w5 cache threshold     0: routed 200/200 | cost x0.52 [0.39 ; 0.69] | success 0.480 vs 0.545 (-6.5 points, one-sided 95% lower bound -15.0)
+  w5 cache threshold   250: routed 175/200 | cost x0.50 [0.38 ; 0.67] | success 0.490 vs 0.545 (-5.5 points, one-sided 95% lower bound -13.5)
+  w5 cache threshold   500: routed 161/200 | cost x0.47 [0.36 ; 0.60] | success 0.520 vs 0.545 (-2.5 points, one-sided 95% lower bound -10.0)
+  w5 cache threshold   750: routed 123/200 | cost x0.47 [0.39 ; 0.57] | success 0.565 vs 0.545 (+2.0 points, one-sided 95% lower bound -3.5)
+  w5 cache threshold  1000: routed 109/200 | cost x0.50 [0.42 ; 0.60] | success 0.565 vs 0.545 (+2.0 points, one-sided 95% lower bound -3.0)
+  w5 cache threshold  1250: routed  72/200 | cost x0.61 [0.54 ; 0.68] | success 0.555 vs 0.545 (+1.0 points, one-sided 95% lower bound -3.0)
+  w5 cache threshold  1500: routed  57/200 | cost x0.66 [0.59 ; 0.73] | success 0.560 vs 0.545 (+1.5 points, one-sided 95% lower bound -1.5)
+  w5 cache threshold  1750: routed  54/200 | cost x0.67 [0.60 ; 0.74] | success 0.560 vs 0.545 (+1.5 points, one-sided 95% lower bound -1.5)
+  w5 cache threshold  2000: routed  48/200 | cost x0.69 [0.64 ; 0.75] | success 0.560 vs 0.545 (+1.5 points, one-sided 95% lower bound -1.5)

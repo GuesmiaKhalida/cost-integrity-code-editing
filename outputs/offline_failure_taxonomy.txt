@@ -1,0 +1,28 @@
+
+=== 7B | exploration (100 problems)
+  failures whole (46): E7 truncation 0 (0%) ; E6 application/format 0 (0%) ; E1 region untouched 21 (46%) ; E4 collateral damage 10 (22%) ; E2 right regions, wrong content 15 (33%)
+  failures sr    (69): E7 truncation 3 (4%) ; E6 application/format 20 (29%) ; E1 region untouched 22 (32%) ; E4 collateral damage 7 (10%) ; E2 right regions, wrong content 17 (25%)
+  gap whole file / sr: 10 problems where sr does not apply and the whole file is correct
+  applied by both, whole file correct and sr wrong (16): E7 truncation 0 (0%) ; E6 application/format 0 (0%) ; E1 region untouched 8 (50%) ; E4 collateral damage 1 (6%) ; E2 right regions, wrong content 7 (44%)
+  applied by both, sr correct and whole file wrong (3): E7 truncation 0 (0%) ; E6 application/format 0 (0%) ; E1 region untouched 1 (33%) ; E4 collateral damage 2 (67%) ; E2 right regions, wrong content 0 (0%)
+
+=== 7B | all (202 problems)
+  failures whole (102): E7 truncation 0 (0%) ; E6 application/format 0 (0%) ; E1 region untouched 48 (47%) ; E4 collateral damage 17 (17%) ; E2 right regions, wrong content 37 (36%)
+  failures sr    (147): E7 truncation 6 (4%) ; E6 application/format 47 (32%) ; E1 region untouched 50 (34%) ; E4 collateral damage 18 (12%) ; E2 right regions, wrong content 26 (18%)
+  gap whole file / sr: 19 problems where sr does not apply and the whole file is correct
+  applied by both, whole file correct and sr wrong (32): E7 truncation 0 (0%) ; E6 application/format 0 (0%) ; E1 region untouched 18 (56%) ; E4 collateral damage 5 (16%) ; E2 right regions, wrong content 9 (28%)
+  applied by both, sr correct and whole file wrong (6): E7 truncation 0 (0%) ; E6 application/format 0 (0%) ; E1 region untouched 2 (33%) ; E4 collateral damage 2 (33%) ; E2 right regions, wrong content 2 (33%)
+
+=== 14B | exploration (100 problems)
+  failures whole (40): E7 truncation 0 (0%) ; E6 application/format 0 (0%) ; E1 region untouched 20 (50%) ; E4 collateral damage 8 (20%) ; E2 right regions, wrong content 12 (30%)
+  failures sr    (44): E7 truncation 0 (0%) ; E6 application/format 3 (7%) ; E1 region untouched 23 (52%) ; E4 collateral damage 6 (14%) ; E2 right regions, wrong content 12 (27%)
+  gap whole file / sr: 2 problems where sr does not apply and the whole file is correct
+  applied by both, whole file correct and sr wrong (8): E7 truncation 0 (0%) ; E6 application/format 0 (0%) ; E1 region untouched 2 (25%) ; E4 collateral damage 1 (12%) ; E2 right regions, wrong content 5 (62%)
+  applied by both, sr correct and whole file wrong (6): E7 truncation 0 (0%) ; E6 application/format 0 (0%) ; E1 region untouched 2 (33%) ; E4 collateral damage 0 (0%) ; E2 right regions, wrong content 4 (67%)
+
+=== 14B | all (202 problems)
+  failures whole (83): E7 truncation 0 (0%) ; E6 application/format 0 (0%) ; E1 region untouched 39 (47%) ; E4 collateral damage 17 (20%) ; E2 right regions, wrong content 27 (33%)
+  failures sr    (104): E7 truncation 0 (0%) ; E6 application/format 10 (10%) ; E1 region untouched 54 (52%) ; E4 collateral damage 13 (12%) ; E2 right regions, wrong content 27 (26%)
+  gap whole file / sr: 9 problems where sr does not apply and the whole file is correct
+  applied by both, whole file correct and sr wrong (23): E7 truncation 0 (0%) ; E6 application/format 0 (0%) ; E1 region untouched 12 (52%) ; E4 collateral damage 3 (13%) ; E2 right regions, wrong content 8 (35%)
+  applied by both, sr correct and whole file wrong (11): E7 truncation 0 (0%) ; E6 application/format 0 (0%) ; E1 region untouched 6 (55%) ; E4 collateral damage 0 (0%) ; E2 right regions, wrong content 5 (45%)

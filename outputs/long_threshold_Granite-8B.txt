@@ -1,0 +1,17 @@
+=== Granite-8B, exploration half: 100 items (L2000: 50, short: 50)
+Frozen setting (strict, w = 1, logged retry): threshold = 1000
+  level short  cost ratio search/replace / rewrite x2.79, success difference -26.0 points -> does not favour search/replace
+  level L2000  cost ratio search/replace / rewrite x0.59, success difference +14.0 points -> favours search/replace
+For information (not used to freeze the threshold):
+  strict, w1, retry            threshold   1000 | short x2.79 -26 pts ; L2000 x0.59 +14 pts
+  strict, w5, retry            threshold   1000 | short x1.95 -26 pts ; L2000 x0.29 +14 pts
+  strict, w5 cache, retry      threshold   1000 | short x1.85 -26 pts ; L2000 x0.27 +14 pts
+  strict, w1, fallback         threshold   1000 | short x1.76 -10 pts ; L2000 x0.55 +18 pts
+  strict, w5, fallback         threshold   1000 | short x1.44 -10 pts ; L2000 x0.34 +18 pts
+  strict, w5 cache, fallback   threshold   1000 | short x1.29 -10 pts ; L2000 x0.32 +18 pts
+  tests, w1, retry             threshold  never | short x2.79 -26 pts ; L2000 x1.18 -8 pts
+  tests, w5, retry             threshold  never | short x1.95 -26 pts ; L2000 x0.58 -8 pts
+  tests, w5 cache, retry       threshold  never | short x1.85 -26 pts ; L2000 x0.54 -8 pts
+  tests, w1, fallback          threshold  never | short x1.76 -10 pts ; L2000 x1.01 +0 pts
+  tests, w5, fallback          threshold   1000 | short x1.44 -10 pts ; L2000 x0.62 +0 pts
+  tests, w5 cache, fallback    threshold   1000 | short x1.29 -10 pts ; L2000 x0.57 +0 pts

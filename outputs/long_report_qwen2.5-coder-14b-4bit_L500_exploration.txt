@@ -1,0 +1,18 @@
+=== long_qwen2.5-coder-14b-4bit_L500_exploration
+  whole    strict 0.62 | tolerant 0.66 | tests 0.66 | intact 0.96 | applied 1.00 | output 917
+  sr       strict 0.58 | tolerant 0.58 | tests 0.60 | intact 0.94 | applied 0.96 | output 354
+  difference strict   sr - whole -4 points [-18 ; +8] ; McNemar 7 / 5, p = 0.774
+  difference tolerant sr - whole -8 points [-22 ; +6] ; McNemar 8 / 4, p = 0.388
+  difference tests    sr - whole -6 points [-18 ; +6] ; McNemar 7 / 4, p = 0.549
+  cost sr / whole (w1): x0.99 [0.75 ; 1.31]
+  cost sr / whole (w5): x0.63 [0.46 ; 0.87]
+  cost sr / whole (w5 cache): x0.56 [0.40 ; 0.80]
+  integrity: whole only intact 3, sr only 2, p = 1.0000 | sr applied (48): 1 / 2, p = 1.0000
+  whole    {'intact': 48, 'form/order': 2} | actual damage 0, of which passing the tests 0
+  sr       {'intact': 47, 'not applied': 2, 'deletion': 1} | actual damage 1, of which passing the tests 1
+  cascade without retry (w1): success 0.62, cost x0.91
+  cascade without retry (w5): success 0.62, cost x0.61
+  cascade without retry (w5 cache): success 0.62, cost x0.54
+  sr retries: 3, solved 1 ; first-attempt errors: {'malformed': 1, 'not_found': 1, 'truncated': 1}
+  whole    short 0.66 -> long 0.62 | correct->wrong 3, wrong->correct 1, p = 0.6250
+  sr       short 0.62 -> long 0.58 | correct->wrong 5, wrong->correct 3, p = 0.7266

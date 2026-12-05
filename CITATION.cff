@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+type: software
+title: "Cost and Code Integrity in Code Editing with Small Open Models: replication package"
+abstract: >-
+  Code, data and logs for an empirical study of whole-file rewriting versus search/replace editing with eight
+  small open code models used without fine-tuning, on the CanItEdit benchmark, on an extension that pads each task
+  with unrelated code, and on real refactoring tasks. The package re-runs every analysis of the paper from the
+  archived logs without a GPU.
+authors:
+  - family-names: Guesmia
+    given-names: Khalida
+    affiliation: "Department of Computer Science, Faculty of Sciences, Benyoucef Benkhedda University of Algiers 1"
+    orcid: "https://orcid.org/0000-0001-8119-3956"
+  - family-names: Benmedakhene
+    given-names: Nadira
+    affiliation: "Department of Computer Science, Faculty of Sciences, Benyoucef Benkhedda University of Algiers 1"
+version: 1.0.0
+license: MIT
+keywords:
+  - code editing
+  - large language models
+  - search/replace
+  - CanItEdit
+  - token cost
+  - code integrity

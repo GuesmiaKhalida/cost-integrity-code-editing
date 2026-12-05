@@ -1,0 +1,31 @@
+
+=== 7B | exploration half | static guard: 77 applied sr answers, 46 wrong
+   AUROC alone n_blocks                     0.55
+   AUROC alone output_over_file             0.35
+   AUROC alone changed_lines_over_instr     0.65
+   AUROC alone named_untouched              0.55
+   AUROC alone named_untouched_frac         0.56
+   AUROC alone deleted_definitions          0.58
+   AUROC alone new_pyflakes                 0.51
+   AUROC alone lazy                         0.61
+   logistic regression, grouped cross-validation: AUROC 0.62 (+/- 0.04 across fold draws)
+   routing: sr best plan (w = 5, cache) in 17/100 problems
+   length alone                                               AUROC 0.50 (+/- 0.05)
+   length + complexity known before generation                AUROC 0.49 (+/- 0.05)
+   explanatory bound (+ reference, not allowed for routing)   AUROC 0.63 (+/- 0.04)
+
+=== 14B | exploration half | static guard: 97 applied sr answers, 41 wrong
+   AUROC alone n_blocks                     0.48
+   AUROC alone output_over_file             0.36
+   AUROC alone changed_lines_over_instr     0.52
+   AUROC alone named_untouched              0.53
+   AUROC alone named_untouched_frac         0.52
+   AUROC alone deleted_definitions          0.50
+   AUROC alone new_pyflakes                 0.51
+   AUROC alone retry                        0.49
+   AUROC alone lazy                         0.57
+   logistic regression, grouped cross-validation: AUROC 0.47 (+/- 0.04 across fold draws)
+   routing: sr best plan (w = 5, cache) in 31/100 problems
+   length alone                                               AUROC 0.45 (+/- 0.06)
+   length + complexity known before generation                AUROC 0.59 (+/- 0.03)
+   explanatory bound (+ reference, not allowed for routing)   AUROC 0.63 (+/- 0.04)

@@ -1,0 +1,113 @@
+=== Part 1: cost model fitted on every level of the exploration half
+
+  14B | levels short (median 242 tokens), L1000 (median 1156 tokens), L2000 (median 2135 tokens)
+    whole output = 115 + 0.94 n | retry rate by level [0.0, 0.0, 0.0] | strict success by level [0.66, 0.64, 0.46]
+    sr    output = 312 + 0.01 n | retry rate by level [0.1, 0.02, 0.06] | strict success by level [0.62, 0.66, 0.58]
+    strict rule          w1       break-even         652 [374 ; 1016], not reached in 0% of resamples | planner threshold        1062 [726 ; above range], not reached in 3% of resamples
+    strict rule          w5       break-even         362 [226 ; 535] | planner threshold         512 [340 ; 1685], not reached in 2% of resamples
+    strict rule          w5 cache break-even         312 [206 ; 487] | planner threshold         432 [273 ; 1685], not reached in 2% of resamples
+    strict rule+fallback w1       break-even         582 [327 ; 876] | planner threshold        1022 [713 ; 1594], not reached in 1% of resamples
+    strict rule+fallback w5       break-even         332 [219 ; 506] | planner threshold         502 [326 ; 1427], not reached in 0% of resamples
+    strict rule+fallback w5 cache break-even         282 [202 ; 442] | planner threshold         412 [258 ; 1427], not reached in 0% of resamples
+    tests  rule          w1       break-even         722 [384 ; 1803], not reached in 2% of resamples | planner threshold        1442 [843 ; above range], not reached in 39% of resamples
+    tests  rule          w5       break-even         362 [228 ; 570] | planner threshold         542 [350 ; above range], not reached in 36% of resamples
+    tests  rule          w5 cache break-even         312 [206 ; 517] | planner threshold         452 [281 ; above range], not reached in 36% of resamples
+    tests  rule+fallback w1       break-even         652 [337 ; 1159], not reached in 0% of resamples | planner threshold        1302 [828 ; above range], not reached in 24% of resamples
+    tests  rule+fallback w5       break-even         342 [219 ; 529] | planner threshold         522 [341 ; above range], not reached in 20% of resamples
+    tests  rule+fallback w5 cache break-even         282 [202 ; 456] | planner threshold         422 [265 ; above range], not reached in 20% of resamples
+
+  7B | levels short (median 242 tokens), L2000 (median 2135 tokens)
+    whole output = 95 + 0.87 n | retry rate by level [0.0, 0.0] | strict success by level [0.56, 0.36]
+    sr    output = 283 + 0.00 n | retry rate by level [0.26, 0.12] | strict success by level [0.38, 0.28]
+    strict rule          w1       break-even not reached [1100 ; above range], not reached in 52% of resamples | planner threshold not reached [1649 ; above range], not reached in 81% of resamples
+    strict rule          w5       break-even         812 [434 ; 1451], not reached in 1% of resamples | planner threshold not reached [789 ; above range], not reached in 65% of resamples
+    strict rule          w5 cache break-even         702 [355 ; 1259], not reached in 0% of resamples | planner threshold not reached [733 ; above range], not reached in 65% of resamples
+    strict rule+fallback w1       break-even        1462 [642 ; above range], not reached in 33% of resamples | planner threshold not reached [1355 ; above range], not reached in 71% of resamples
+    strict rule+fallback w5       break-even         552 [284 ; 974], not reached in 0% of resamples | planner threshold         902 [509 ; above range], not reached in 46% of resamples
+    strict rule+fallback w5 cache break-even         432 [234 ; 789], not reached in 0% of resamples | planner threshold         712 [379 ; above range], not reached in 46% of resamples
+    tests  rule          w1       break-even not reached [2054 ; above range], not reached in 97% of resamples | planner threshold not reached [2136 ; above range], not reached in 100% of resamples
+    tests  rule          w5       break-even         952 [459 ; above range], not reached in 7% of resamples | planner threshold not reached [2136 ; above range], not reached in 100% of resamples
+    tests  rule          w5 cache break-even         792 [369 ; above range], not reached in 4% of resamples | planner threshold not reached [2136 ; above range], not reached in 100% of resamples
+    tests  rule+fallback w1       break-even not reached [1039 ; above range], not reached in 90% of resamples | planner threshold not reached [2136 ; above range], not reached in 100% of resamples
+    tests  rule+fallback w5       break-even         602 [291 ; 1510], not reached in 2% of resamples | planner threshold not reached [2136 ; above range], not reached in 98% of resamples
+    tests  rule+fallback w5 cache break-even         462 [234 ; 968], not reached in 1% of resamples | planner threshold not reached [2136 ; above range], not reached in 98% of resamples
+
+  DeepSeek-6.7B | levels short (median 312 tokens), L2000 (median 2790 tokens)
+    whole output = 370 + 0.09 n | retry rate by level [0.04, 0.04] | strict success by level [0.4, 0.0]
+    sr    output = 318 + 0.07 n | retry rate by level [0.84, 0.98] | strict success by level [0.12, 0.02]
+    strict rule          w1       break-even not reached [2790 ; above range], not reached in 100% of resamples | planner threshold not reached [2790 ; above range], not reached in 100% of resamples
+    strict rule          w5       break-even not reached [2790 ; above range], not reached in 99% of resamples | planner threshold not reached [2790 ; above range], not reached in 100% of resamples
+    strict rule          w5 cache break-even not reached [2790 ; above range], not reached in 99% of resamples | planner threshold not reached [2790 ; above range], not reached in 100% of resamples
+    strict rule+fallback w1       break-even not reached [2239 ; above range], not reached in 78% of resamples | planner threshold not reached [2484 ; above range], not reached in 97% of resamples
+    strict rule+fallback w5       break-even not reached [2140 ; above range], not reached in 72% of resamples | planner threshold not reached [2433 ; above range], not reached in 95% of resamples
+    strict rule+fallback w5 cache break-even not reached [2079 ; above range], not reached in 69% of resamples | planner threshold not reached [2402 ; above range], not reached in 93% of resamples
+    tests  rule          w1       break-even not reached [2790 ; above range], not reached in 100% of resamples | planner threshold not reached [2790 ; above range], not reached in 100% of resamples
+    tests  rule          w5       break-even not reached [2790 ; above range], not reached in 100% of resamples | planner threshold not reached [2790 ; above range], not reached in 100% of resamples
+    tests  rule          w5 cache break-even not reached [2790 ; above range], not reached in 100% of resamples | planner threshold not reached [2790 ; above range], not reached in 100% of resamples
+    tests  rule+fallback w1       break-even not reached [2790 ; above range], not reached in 100% of resamples | planner threshold not reached [2790 ; above range], not reached in 100% of resamples
+    tests  rule+fallback w5       break-even not reached [2790 ; above range], not reached in 100% of resamples | planner threshold not reached [2790 ; above range], not reached in 100% of resamples
+    tests  rule+fallback w5 cache break-even not reached [2790 ; above range], not reached in 100% of resamples | planner threshold not reached [2790 ; above range], not reached in 100% of resamples
+
+  Granite-8B | levels short (median 242 tokens), L2000 (median 2126 tokens)
+    whole output = 176 + 0.78 n | retry rate by level [0.02, 0.0] | strict success by level [0.62, 0.22]
+    sr    output = 228 + 0.01 n | retry rate by level [0.56, 0.36] | strict success by level [0.36, 0.36]
+    strict rule          w1       break-even        1572 [1196 ; above range], not reached in 4% of resamples | planner threshold        1832 [1454 ; above range], not reached in 19% of resamples
+    strict rule          w5       break-even         892 [600 ; 1269] | planner threshold        1232 [851 ; 1835], not reached in 1% of resamples
+    strict rule          w5 cache break-even         812 [533 ; 1180] | planner threshold        1232 [806 ; 1835], not reached in 1% of resamples
+    strict rule+fallback w1       break-even        1342 [987 ; 1829], not reached in 0% of resamples | planner threshold        1702 [1349 ; above range], not reached in 6% of resamples
+    strict rule+fallback w5       break-even         802 [510 ; 1194] | planner threshold        1172 [831 ; 1616]
+    strict rule+fallback w5 cache break-even         652 [368 ; 1062] | planner threshold        1042 [694 ; 1504]
+    tests  rule          w1       break-even not reached [1783 ; above range], not reached in 83% of resamples | planner threshold not reached [2126 ; above range], not reached in 98% of resamples
+    tests  rule          w5       break-even        1102 [701 ; 2039], not reached in 2% of resamples | planner threshold not reached [1449 ; above range], not reached in 71% of resamples
+    tests  rule          w5 cache break-even         982 [605 ; 1696], not reached in 1% of resamples | planner threshold not reached [1449 ; above range], not reached in 71% of resamples
+    tests  rule+fallback w1       break-even        1912 [1366 ; above range], not reached in 34% of resamples | planner threshold not reached [1931 ; above range], not reached in 90% of resamples
+    tests  rule+fallback w5       break-even         932 [560 ; 1469] | planner threshold        1502 [1029 ; above range], not reached in 6% of resamples
+    tests  rule+fallback w5 cache break-even         742 [393 ; 1279] | planner threshold        1312 [829 ; above range], not reached in 4% of resamples
+
+  Seed-Coder-8B | levels short (median 267 tokens), L2000 (median 2404 tokens)
+    whole output = 83 + 0.98 n | retry rate by level [0.0, 0.0] | strict success by level [0.64, 0.46]
+    sr    output = 252 + 0.03 n | retry rate by level [0.0, 0.0] | strict success by level [0.6, 0.58]
+    strict rule          w1       break-even         517 [269 ; 838] | planner threshold         937 [571 ; 1461], not reached in 0% of resamples
+    strict rule          w5       break-even         267 [228 ; 414] | planner threshold         407 [267 ; 1392], not reached in 0% of resamples
+    strict rule          w5 cache break-even         267 [216 ; 358] | planner threshold         307 [230 ; 1392], not reached in 0% of resamples
+    strict rule+fallback w1       break-even         517 [269 ; 838] | planner threshold         937 [571 ; 1461], not reached in 0% of resamples
+    strict rule+fallback w5       break-even         267 [228 ; 414] | planner threshold         407 [267 ; 1392], not reached in 0% of resamples
+    strict rule+fallback w5 cache break-even         267 [216 ; 358] | planner threshold         307 [230 ; 1392], not reached in 0% of resamples
+    tests  rule          w1       break-even         547 [275 ; 986] | planner threshold        1157 [651 ; above range], not reached in 25% of resamples
+    tests  rule          w5       break-even         267 [228 ; 421] | planner threshold         407 [271 ; above range], not reached in 25% of resamples
+    tests  rule          w5 cache break-even         267 [216 ; 358] | planner threshold         307 [230 ; above range], not reached in 25% of resamples
+    tests  rule+fallback w1       break-even         547 [275 ; 986] | planner threshold        1157 [651 ; above range], not reached in 25% of resamples
+    tests  rule+fallback w5       break-even         267 [228 ; 421] | planner threshold         407 [271 ; above range], not reached in 25% of resamples
+    tests  rule+fallback w5 cache break-even         267 [216 ; 358] | planner threshold         307 [230 ; above range], not reached in 25% of resamples
+
+  Mellum2-12B | levels short (median 296 tokens), L2000 (median 2640 tokens)
+    whole output = 193 + 0.69 n | retry rate by level [0.02, 0.02] | strict success by level [0.64, 0.14]
+    sr    output = 383 + 0.01 n | retry rate by level [0.06, 0.16] | strict success by level [0.54, 0.5]
+    strict rule          w1       break-even         846 [492 ; 1256] | planner threshold        1216 [838 ; 1625]
+    strict rule          w5       break-even         526 [282 ; 834] | planner threshold         736 [432 ; 1090]
+    strict rule          w5 cache break-even         456 [258 ; 761] | planner threshold         646 [328 ; 1045]
+    strict rule+fallback w1       break-even         706 [450 ; 1042] | planner threshold        1096 [786 ; 1463]
+    strict rule+fallback w5       break-even         456 [276 ; 713] | planner threshold         686 [411 ; 973]
+    strict rule+fallback w5 cache break-even         386 [256 ; 634] | planner threshold         576 [312 ; 881]
+    tests  rule          w1       break-even        1156 [565 ; above range], not reached in 3% of resamples | planner threshold        1996 [1127 ; above range], not reached in 21% of resamples
+    tests  rule          w5       break-even         566 [282 ; 996] | planner threshold         886 [466 ; 2435], not reached in 2% of resamples
+    tests  rule          w5 cache break-even         476 [258 ; 896] | planner threshold         886 [338 ; 2435], not reached in 2% of resamples
+    tests  rule+fallback w1       break-even         886 [502 ; 1612], not reached in 0% of resamples | planner threshold        1686 [1015 ; above range], not reached in 11% of resamples
+    tests  rule+fallback w5       break-even         486 [278 ; 823] | planner threshold         786 [432 ; 1403], not reached in 0% of resamples
+    tests  rule+fallback w5 cache break-even         406 [256 ; 703] | planner threshold         636 [318 ; 1373], not reached in 0% of resamples
+
+=== Part 2: out-of-sample check, 14B, model fitted on short files and 2,000 tokens only
+  strict w1       1,000-token level, exploration  (median 1156 tokens): predicted x0.80, success 0.56 -> 0.60 | measured x0.76, success 0.64 -> 0.66
+  strict w1       1,000-token level, confirmation (median 1116 tokens): predicted x0.81, success 0.57 -> 0.60 | measured x0.84, success 0.50 -> 0.52
+  strict w5       1,000-token level, exploration  (median 1156 tokens): predicted x0.47, success 0.56 -> 0.60 | measured x0.44, success 0.64 -> 0.66
+  strict w5       1,000-token level, confirmation (median 1116 tokens): predicted x0.48, success 0.57 -> 0.60 | measured x0.49, success 0.50 -> 0.52
+  strict w5 cache 1,000-token level, exploration  (median 1156 tokens): predicted x0.42, success 0.56 -> 0.60 | measured x0.39, success 0.64 -> 0.66
+  strict w5 cache 1,000-token level, confirmation (median 1116 tokens): predicted x0.43, success 0.57 -> 0.60 | measured x0.44, success 0.50 -> 0.52
+  strict w1       predicted break-even 692 tokens, predicted planner threshold 1152 tokens
+  tests  w1       1,000-token level, exploration  (median 1156 tokens): predicted x0.89, success 0.63 -> 0.60 | measured x0.83, success 0.70 -> 0.66
+  tests  w1       1,000-token level, confirmation (median 1116 tokens): predicted x0.90, success 0.63 -> 0.60 | measured x0.91, success 0.54 -> 0.52
+  tests  w5       1,000-token level, exploration  (median 1156 tokens): predicted x0.53, success 0.63 -> 0.60 | measured x0.48, success 0.70 -> 0.66
+  tests  w5       1,000-token level, confirmation (median 1116 tokens): predicted x0.54, success 0.63 -> 0.60 | measured x0.53, success 0.54 -> 0.52
+  tests  w5 cache 1,000-token level, exploration  (median 1156 tokens): predicted x0.47, success 0.63 -> 0.60 | measured x0.42, success 0.70 -> 0.66
+  tests  w5 cache 1,000-token level, confirmation (median 1116 tokens): predicted x0.48, success 0.63 -> 0.60 | measured x0.48, success 0.54 -> 0.52
+  tests  w1       predicted break-even 812 tokens, predicted planner threshold 1682 tokens

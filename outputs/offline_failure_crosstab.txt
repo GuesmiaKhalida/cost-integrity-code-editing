@@ -1,0 +1,16 @@
+
+=== 7B | exploration: 77 applied by both ; net gap 13 problems (16.9 points)
+  whole file correct / sr wrong (16): {'wrong content (same regions or region not needed)': 9, 'omission (sr incomplete, whole file complete)': 5, 'collateral damage by sr': 2}
+  sr correct / whole file wrong (3): {'wrong content': 1, 'collateral damage by the whole file': 2}
+
+=== 7B | all: 149 applied by both ; net gap 26 problems (17.4 points)
+  whole file correct / sr wrong (32): {'collateral damage by sr': 6, 'omission (sr incomplete, whole file complete)': 10, 'wrong content (same regions or region not needed)': 16}
+  sr correct / whole file wrong (6): {'wrong content': 3, 'omission (whole file incomplete, sr complete)': 1, 'collateral damage by the whole file': 2}
+
+=== 14B | exploration: 97 applied by both ; net gap 2 problems (2.1 points)
+  whole file correct / sr wrong (8): {'wrong content (same regions or region not needed)': 5, 'collateral damage by sr': 1, 'omission (sr incomplete, whole file complete)': 2}
+  sr correct / whole file wrong (6): {'omission (whole file incomplete, sr complete)': 1, 'wrong content': 5}
+
+=== 14B | all: 192 applied by both ; net gap 12 problems (6.2 points)
+  whole file correct / sr wrong (23): {'wrong content (same regions or region not needed)': 11, 'collateral damage by sr': 1, 'omission (sr incomplete, whole file complete)': 11}
+  sr correct / whole file wrong (11): {'omission (whole file incomplete, sr complete)': 3, 'wrong content': 8}

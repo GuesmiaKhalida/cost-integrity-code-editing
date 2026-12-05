@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-17 01:47:17",
+  "model": {
+    "model_id": "deepseek-ai/deepseek-coder-6.7b-instruct",
+    "model_revision": "e5d64addd26a6a1db0f9b863abf6ee3141936807",
+    "gpu_memory_gib_after_load": {
+      "cuda:0": 6.28,
+      "cuda:1": 6.28
+    },
+    "dtype": "float16",
+    "load_4bit": false,
+    "device_map": "auto",
+    "batch_size": 4,
+    "decoding": "greedy",
+    "repetition_penalty": 1.0,
+    "eos_ids": [
+      32021
+    ],
+    "chat_template_sha": "993c0af704ba"
+  },
+  "dataset_fingerprint": "74648c91e66de425",
+  "dataset_revision": null,
+  "n_problems": 202,
+  "excluded_tasks": {
+    "47_merge_sort": "timing-dependent tests (outcome depends on machine load)",
+    "55_bm25": "timing-dependent tests (outcome depends on machine load)",
+    "60_unique_number": "timing-dependent tests (outcome depends on machine load)",
+    "78_llm_inference": "reference solution failed (fail, run 1/3): ModuleNotFoundError: No module named 'vllm'"
+  },
+  "settings": {
+    "max_retries": 1,
+    "max_new_tokens": 2048,
+    "apply_mode": "lenient",
+    "test_timeout": 60
+  },
+  "runs": {
+    "whole": {
+      "fmt": "whole",
+      "rounds": [
+        {
+          "attempt": 0,
+          "n": 202,
+          "n_ok": 198,
+          "seconds": 3118.3,
+          "output_tokens": 85631
+        },
+        {
+          "attempt": 1,
+          "n": 4,
+          "n_ok": 1,
+          "seconds": 55.1,
+          "output_tokens": 918
+        }
+      ],
+      "max_retries": 1,
+      "max_new_tokens": 2048,
+      "apply_mode": "lenient",
+      "test_timeout": 60,
+      "generation_seconds": 3173.4
+    },
+    "sr": {
+      "fmt": "sr",
+      "rounds": [
+        {
+          "attempt": 0,
+          "n": 202,
+          "n_ok": 31,
+          "seconds": 3258.0,
+          "output_tokens": 77143
+        },
+        {
+          "attempt": 1,
+          "n": 171,
+          "n_ok": 28,
+          "seconds": 4115.2,
+          "output_tokens": 82869
+        }
+      ],
+      "max_retries": 1,
+      "max_new_tokens": 2048,
+      "apply_mode": "lenient",
+      "test_timeout": 60,
+      "generation_seconds": 7373.2
+    }
+  },
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "editfmt": "0.3.0",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "datasets": "4.8.5",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "gpus": [
+      "Tesla T4",
+      "Tesla T4"
+    ]
+  },
+  "backend": {
+    "longfiles": "0.3",
+    "sdpa_gqa_patch": "applique",
+    "generations_from_cache": 35,
+    "final_batch_size": 4,
+    "single_prompt_oom_failures": 0
+  }
+}

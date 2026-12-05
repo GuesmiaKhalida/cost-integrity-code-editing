@@ -1,0 +1,124 @@
+part,model,hypothesis,p,threshold,confirmed_across,confirmed_within,criterion,estimate,levels,max_ratio,margin
+holm_all_models,14B,H-cost,0.003875,0.005,True,True,,,,,
+holm_all_models,14B,H-integrity,0.007537841796875,0.005555555555555556,False,True,,,,,
+holm_all_models,14B,H-rule,0.033375,0.0071428571428571435,False,False,,,,,
+holm_all_models,14B,H-sr-long,0.078375,0.01,False,False,,,,,
+holm_all_models,Granite-8B,H-integrity,0.0001565217971801,0.004545454545454546,True,True,,,,,
+holm_all_models,Granite-8B,H-rule,0.115375,0.0125,False,False,,,,,
+holm_all_models,Granite-8B,H-sr-long,0.128875,0.016666666666666666,False,False,,,,,
+holm_all_models,Granite-8B,H-cost,0.444,0.05,False,False,,,,,
+holm_all_models,Seed-Coder-8B,H-cost,0.000125,0.003125,True,True,,,,,
+holm_all_models,Seed-Coder-8B,H-integrity,0.0224609375,0.00625,False,False,,,,,
+holm_all_models,Seed-Coder-8B,H-rule,0.050625,0.008333333333333333,False,False,,,,,
+holm_all_models,Seed-Coder-8B,H-sr-long,0.167625,0.025,False,False,,,,,
+holm_all_models,Mellum2-12B,H-sr-long,0.000125,0.0033333333333333335,True,True,,,,,
+holm_all_models,Mellum2-12B,H-rule,0.000125,0.0035714285714285718,True,True,,,,,
+holm_all_models,Mellum2-12B,H-integrity,0.000125,0.0038461538461538464,True,True,,,,,
+holm_all_models,Mellum2-12B,H-cost,0.000125,0.004166666666666667,True,True,,,,,
+criteria,14B,H-cost,0.003875,,,,strict,0.7877286037108666,,,
+criteria,14B,H-cost,0.005875,,,,tolerant,0.7975752112572525,,,
+criteria,14B,H-cost,0.03225,,,,tests,0.8468082489891817,,,
+criteria,14B,H-integrity,0.007537841796875,,,,strict,12.0,,,
+criteria,14B,H-integrity,0.057373046875,,,,tolerant,8.0,,,
+criteria,14B,H-rule,0.033375,,,,strict,0.02,,,
+criteria,14B,H-rule,0.053125,,,,tolerant,0.0133333333333333,,,
+criteria,14B,H-rule,0.224625,,,,tests,-0.02,,,
+criteria,14B,H-sr-long,0.078375,,,,strict,0.03,,,
+criteria,14B,H-sr-long,0.11075,,,,tolerant,0.02,,,
+criteria,14B,H-sr-long,0.363875,,,,tests,-0.03,,,
+criteria,Granite-8B,H-cost,0.444,,,,strict,0.984232241834492,,,
+criteria,Granite-8B,H-cost,0.52125,,,,tolerant,1.0088380478803545,,,
+criteria,Granite-8B,H-cost,0.9225,,,,tests,1.1810786902013906,,,
+criteria,Granite-8B,H-integrity,0.0001565217971801,,,,strict,19.0,,,
+criteria,Granite-8B,H-integrity,0.00048828125,,,,tolerant,17.0,,,
+criteria,Granite-8B,H-rule,0.115375,,,,strict,0.0,,,
+criteria,Granite-8B,H-rule,0.159625,,,,tolerant,-0.0099999999999999,,,
+criteria,Granite-8B,H-rule,0.735375,,,,tests,-0.0799999999999999,,,
+criteria,Granite-8B,H-sr-long,0.128875,,,,strict,0.0399999999999999,,,
+criteria,Granite-8B,H-sr-long,0.18325,,,,tolerant,0.0199999999999999,,,
+criteria,Granite-8B,H-sr-long,0.836,,,,tests,-0.12,,,
+criteria,Seed-Coder-8B,H-cost,0.000125,,,,strict,0.7034714061371936,,,
+criteria,Seed-Coder-8B,H-cost,0.000125,,,,tolerant,0.7586456340695225,,,
+criteria,Seed-Coder-8B,H-cost,0.000625,,,,tests,0.8000263050187691,,,
+criteria,Seed-Coder-8B,H-integrity,0.0224609375,,,,strict,9.0,,,
+criteria,Seed-Coder-8B,H-integrity,0.375,,,,tolerant,3.0,,,
+criteria,Seed-Coder-8B,H-rule,0.050625,,,,strict,0.01,,,
+criteria,Seed-Coder-8B,H-rule,0.273,,,,tolerant,-0.03,,,
+criteria,Seed-Coder-8B,H-rule,0.627625,,,,tests,-0.0599999999999999,,,
+criteria,Seed-Coder-8B,H-sr-long,0.167625,,,,strict,0.02,,,
+criteria,Seed-Coder-8B,H-sr-long,0.5695,,,,tolerant,-0.06,,,
+criteria,Seed-Coder-8B,H-sr-long,0.87725,,,,tests,-0.12,,,
+criteria,Mellum2-12B,H-cost,0.000125,,,,strict,0.6689179877926238,,,
+criteria,Mellum2-12B,H-cost,0.000875,,,,tolerant,0.7326244628204928,,,
+criteria,Mellum2-12B,H-cost,0.029,,,,tests,0.8441107941192635,,,
+criteria,Mellum2-12B,H-integrity,0.000125,,,,strict,24.0,,,
+criteria,Mellum2-12B,H-integrity,0.0015438795089721,,,,tolerant,16.0,,,
+criteria,Mellum2-12B,H-rule,0.000125,,,,strict,0.14,,,
+criteria,Mellum2-12B,H-rule,0.000375,,,,tolerant,0.1,,,
+criteria,Mellum2-12B,H-rule,0.0265,,,,tests,0.03,,,
+criteria,Mellum2-12B,H-sr-long,0.000125,,,,strict,0.2799999999999999,,,
+criteria,Mellum2-12B,H-sr-long,0.00225,,,,tolerant,0.1999999999999999,,,
+criteria,Mellum2-12B,H-sr-long,0.087375,,,,tests,0.06,,,
+threshold_grid,14B,,,1000,,,,,"short + 2,000 (frozen)",0.7,0.03
+threshold_grid,14B,,,1000,,,,,"short + 2,000 (frozen)",0.7,0.05
+threshold_grid,14B,,,1000,,,,,"short + 2,000 (frozen)",0.7,0.07
+threshold_grid,14B,,,1000,,,,,"short + 2,000 (frozen)",0.8,0.03
+threshold_grid,14B,,,1000,,,,,"short + 2,000 (frozen)",0.8,0.05
+threshold_grid,14B,,,1000,,,,,"short + 2,000 (frozen)",0.8,0.07
+threshold_grid,14B,,,1000,,,,,"short + 2,000 (frozen)",0.9,0.03
+threshold_grid,14B,,,1000,,,,,"short + 2,000 (frozen)",0.9,0.05
+threshold_grid,14B,,,1000,,,,,"short + 2,000 (frozen)",0.9,0.07
+threshold_grid,14B,,,2000,,,,,"short + 500 + 1,000 + 2,000",0.7,0.03
+threshold_grid,14B,,,2000,,,,,"short + 500 + 1,000 + 2,000",0.7,0.05
+threshold_grid,14B,,,2000,,,,,"short + 500 + 1,000 + 2,000",0.7,0.07
+threshold_grid,14B,,,2000,,,,,"short + 500 + 1,000 + 2,000",0.8,0.03
+threshold_grid,14B,,,2000,,,,,"short + 500 + 1,000 + 2,000",0.8,0.05
+threshold_grid,14B,,,2000,,,,,"short + 500 + 1,000 + 2,000",0.8,0.07
+threshold_grid,14B,,,2000,,,,,"short + 500 + 1,000 + 2,000",0.9,0.03
+threshold_grid,14B,,,2000,,,,,"short + 500 + 1,000 + 2,000",0.9,0.05
+threshold_grid,14B,,,2000,,,,,"short + 500 + 1,000 + 2,000",0.9,0.07
+threshold_grid,7B,,,never,,,,,"short + 2,000",0.7,0.03
+threshold_grid,7B,,,never,,,,,"short + 2,000",0.7,0.05
+threshold_grid,7B,,,never,,,,,"short + 2,000",0.7,0.07
+threshold_grid,7B,,,never,,,,,"short + 2,000",0.8,0.03
+threshold_grid,7B,,,never,,,,,"short + 2,000",0.8,0.05
+threshold_grid,7B,,,never,,,,,"short + 2,000",0.8,0.07
+threshold_grid,7B,,,never,,,,,"short + 2,000",0.9,0.03
+threshold_grid,7B,,,never,,,,,"short + 2,000",0.9,0.05
+threshold_grid,7B,,,never,,,,,"short + 2,000",0.9,0.07
+threshold_grid,DeepSeek-6.7B,,,never,,,,,"short + 2,000",0.7,0.03
+threshold_grid,DeepSeek-6.7B,,,never,,,,,"short + 2,000",0.7,0.05
+threshold_grid,DeepSeek-6.7B,,,never,,,,,"short + 2,000",0.7,0.07
+threshold_grid,DeepSeek-6.7B,,,never,,,,,"short + 2,000",0.8,0.03
+threshold_grid,DeepSeek-6.7B,,,never,,,,,"short + 2,000",0.8,0.05
+threshold_grid,DeepSeek-6.7B,,,never,,,,,"short + 2,000",0.8,0.07
+threshold_grid,DeepSeek-6.7B,,,never,,,,,"short + 2,000",0.9,0.03
+threshold_grid,DeepSeek-6.7B,,,never,,,,,"short + 2,000",0.9,0.05
+threshold_grid,DeepSeek-6.7B,,,never,,,,,"short + 2,000",0.9,0.07
+threshold_grid,Granite-8B,,,1000,,,,,"short + 2,000",0.7,0.03
+threshold_grid,Granite-8B,,,1000,,,,,"short + 2,000",0.7,0.05
+threshold_grid,Granite-8B,,,1000,,,,,"short + 2,000",0.7,0.07
+threshold_grid,Granite-8B,,,1000,,,,,"short + 2,000",0.8,0.03
+threshold_grid,Granite-8B,,,1000,,,,,"short + 2,000",0.8,0.05
+threshold_grid,Granite-8B,,,1000,,,,,"short + 2,000",0.8,0.07
+threshold_grid,Granite-8B,,,1000,,,,,"short + 2,000",0.9,0.03
+threshold_grid,Granite-8B,,,1000,,,,,"short + 2,000",0.9,0.05
+threshold_grid,Granite-8B,,,1000,,,,,"short + 2,000",0.9,0.07
+threshold_grid,Seed-Coder-8B,,,1250,,,,,"short + 2,000",0.7,0.03
+threshold_grid,Seed-Coder-8B,,,1250,,,,,"short + 2,000",0.7,0.05
+threshold_grid,Seed-Coder-8B,,,1250,,,,,"short + 2,000",0.7,0.07
+threshold_grid,Seed-Coder-8B,,,1250,,,,,"short + 2,000",0.8,0.03
+threshold_grid,Seed-Coder-8B,,,1250,,,,,"short + 2,000",0.8,0.05
+threshold_grid,Seed-Coder-8B,,,1250,,,,,"short + 2,000",0.8,0.07
+threshold_grid,Seed-Coder-8B,,,1250,,,,,"short + 2,000",0.9,0.03
+threshold_grid,Seed-Coder-8B,,,1250,,,,,"short + 2,000",0.9,0.05
+threshold_grid,Seed-Coder-8B,,,1250,,,,,"short + 2,000",0.9,0.07
+threshold_grid,Mellum2-12B,,,1500,,,,,"short + 2,000",0.7,0.03
+threshold_grid,Mellum2-12B,,,1500,,,,,"short + 2,000",0.7,0.05
+threshold_grid,Mellum2-12B,,,1500,,,,,"short + 2,000",0.7,0.07
+threshold_grid,Mellum2-12B,,,1500,,,,,"short + 2,000",0.8,0.03
+threshold_grid,Mellum2-12B,,,1500,,,,,"short + 2,000",0.8,0.05
+threshold_grid,Mellum2-12B,,,1500,,,,,"short + 2,000",0.8,0.07
+threshold_grid,Mellum2-12B,,,1500,,,,,"short + 2,000",0.9,0.03
+threshold_grid,Mellum2-12B,,,1500,,,,,"short + 2,000",0.9,0.05
+threshold_grid,Mellum2-12B,,,1500,,,,,"short + 2,000",0.9,0.07

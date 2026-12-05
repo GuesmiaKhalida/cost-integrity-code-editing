@@ -1,0 +1,18 @@
+=== long_mellum2-12b-a2.5b-16bit_L2000_confirmation
+  whole    strict 0.20 | tolerant 0.28 | tests 0.42 | intact 0.38 | applied 1.00 | output 1948
+  sr       strict 0.48 | tolerant 0.48 | tests 0.48 | intact 0.86 | applied 0.86 | output 478
+  difference strict   sr - whole +28 points [+12 ; +44] ; McNemar 4 / 18, p = 0.004
+  difference tolerant sr - whole +20 points [+2 ; +38] ; McNemar 6 / 16, p = 0.052
+  difference tests    sr - whole +6 points [-10 ; +22] ; McNemar 7 / 10, p = 0.629
+  cost sr / whole (w1): x0.36 [0.17 ; 0.62]
+  cost sr / whole (w5): x0.21 [0.10 ; 0.35]
+  cost sr / whole (w5 cache): x0.19 [0.09 ; 0.33]
+  integrity: whole only intact 3, sr only 27, p = 0.0000 | sr applied (43): 0 / 27, p = 0.0000
+  whole    {'form/order': 8, 'intact': 19, 'change': 3, 'deletion': 20} | actual damage 23, of which passing the tests 7
+  sr       {'not applied': 7, 'intact': 43} | actual damage 0, of which passing the tests 0
+  cascade without retry (w1): success 0.50, cost x0.35
+  cascade without retry (w5): success 0.50, cost x0.23
+  cascade without retry (w5 cache): success 0.50, cost x0.21
+  sr retries: 7, solved 0 ; first-attempt errors: {'not_found': 6, 'not_unique': 1}
+  whole    short 0.64 -> long 0.20 | correct->wrong 23, wrong->correct 1, p = 0.0000
+  sr       short 0.56 -> long 0.48 | correct->wrong 10, wrong->correct 6, p = 0.4545

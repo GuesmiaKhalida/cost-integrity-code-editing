@@ -1,0 +1,18 @@
+=== long_seed-coder-8b-16bit_L2000_exploration
+  whole    strict 0.46 | tolerant 0.54 | tests 0.60 | intact 0.80 | applied 1.00 | output 2490
+  sr       strict 0.58 | tolerant 0.58 | tests 0.60 | intact 0.98 | applied 1.00 | output 308
+  difference strict   sr - whole +12 points [+0 ; +24] ; McNemar 2 / 8, p = 0.109
+  difference tolerant sr - whole +4 points [-10 ; +18] ; McNemar 5 / 7, p = 0.774
+  difference tests    sr - whole +0 points [-14 ; +16] ; McNemar 7 / 7, p = 1.000
+  cost sr / whole (w1): x0.52 [0.39 ; 0.65]
+  cost sr / whole (w5): x0.25 [0.19 ; 0.31]
+  cost sr / whole (w5 cache): x0.22 [0.16 ; 0.28]
+  integrity: whole only intact 0, sr only 9, p = 0.0039 | sr applied (50): 0 / 9, p = 0.0039
+  whole    {'form/order': 6, 'intact': 40, 'deletion': 4} | actual damage 4, of which passing the tests 3
+  sr       {'intact': 49, 'deletion': 1} | actual damage 1, of which passing the tests 1
+  cascade without retry (w1): success 0.58, cost x0.52
+  cascade without retry (w5): success 0.58, cost x0.25
+  cascade without retry (w5 cache): success 0.58, cost x0.22
+  sr retries: 0, solved 0 ; first-attempt errors: {}
+  whole    short 0.64 -> long 0.46 | correct->wrong 10, wrong->correct 1, p = 0.0117
+  sr       short 0.60 -> long 0.58 | correct->wrong 7, wrong->correct 6, p = 1.0000

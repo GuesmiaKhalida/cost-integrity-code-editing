@@ -1,0 +1,22 @@
+test,criterion,scope,level,answers,whole_only_intact,sr_only_intact,mcnemar_p,task_sign_flip_p,run,whole_only,sr_only
+"H-integrity, 14B confirmation",strict,all answers,1000,50,2.0,5.0,0.453125,,,,
+"H-integrity, 14B confirmation",strict,all answers,2000,50,1.0,10.0,0.01171875,,,,
+"H-integrity, 14B confirmation",strict,all answers,both,100,3.0,15.0,0.007537841796875,0.01503,,,
+"H-integrity, 14B confirmation",strict,applied search/replace answers,1000,47,0.0,5.0,0.0625,,,,
+"H-integrity, 14B confirmation",strict,applied search/replace answers,2000,47,0.0,10.0,0.001953125,,,,
+"H-integrity, 14B confirmation",strict,applied search/replace answers,both,94,0.0,15.0,6.103515625e-05,0.00025,,,
+"H-integrity, 14B confirmation",tolerant,all answers,1000,50,2.0,3.0,1.0,,,,
+"H-integrity, 14B confirmation",tolerant,all answers,2000,50,1.0,8.0,0.0390625,,,,
+"H-integrity, 14B confirmation",tolerant,all answers,both,100,3.0,11.0,0.057373046875,0.056945,,,
+"H-integrity, 14B confirmation",tolerant,applied search/replace answers,1000,47,0.0,3.0,0.25,,,,
+"H-integrity, 14B confirmation",tolerant,applied search/replace answers,2000,47,0.0,8.0,0.0078125,,,,
+"H-integrity, 14B confirmation",tolerant,applied search/replace answers,both,94,0.0,11.0,0.0009765625,0.000855,,,
+"short files, pass@1 whole vs search/replace",,,,202,,,3.6729034036397934e-08,1.5e-05,qwen2.5-coder-1.5b-16bit,33.0,2.0
+"short files, pass@1 whole vs search/replace",,,,202,,,5.380614009897755e-11,0.0,qwen2.5-coder-3b-16bit,55.0,6.0
+"short files, pass@1 whole vs search/replace",,,,202,,,5.676193126635809e-10,0.0,qwen2.5-coder-7b-16bit,51.0,6.0
+"short files, pass@1 whole vs search/replace",,,,202,,,2.0474233419776056e-11,0.0,qwen2.5-coder-7b-4bit,51.0,4.0
+"short files, pass@1 whole vs search/replace",,,,202,,,0.001913961001264397,0.004585,qwen2.5-coder-14b-4bit,32.0,11.0
+"short files, pass@1 whole vs search/replace",,,,202,,,3.4964767192668944e-11,0.0,deepseek-coder-6.7b-16bit,53.0,5.0
+"short files, pass@1 whole vs search/replace",,,,202,,,6.401865149108232e-11,0.0,granite-4.1-8b-16bit,52.0,5.0
+"short files, pass@1 whole vs search/replace",,,,202,,,0.00027153923429068527,0.002375,seed-coder-8b-16bit,33.0,9.0
+"short files, pass@1 whole vs search/replace",,,,202,,,0.009475304279476404,0.02373,mellum2-12b-a2.5b-16bit,28.0,11.0

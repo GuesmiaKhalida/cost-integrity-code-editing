@@ -1,0 +1,10 @@
+=== Per run (202 problems)
+  7B, 16-bit  pass@1 whole 0.495, sr 0.272 | sr applied at first attempt 72.8% | cost per solved task sr / whole x2.90 [2.23, 3.89]
+  7B, 4-bit   pass@1 whole 0.500, sr 0.267 | sr applied at first attempt 68.8% | cost per solved task sr / whole x3.16 [2.46, 4.20]
+  14B, 4-bit  pass@1 whole 0.589, sr 0.485 | sr applied at first attempt 92.6% | cost per solved task sr / whole x1.48 [1.27, 1.73]
+
+=== 7B: 4-bit minus 16-bit, same problems
+  whole, pass@1                  +0.5 points [-2.5, +4.0] | 16-bit only 5, 4-bit only 6, p = 1.00 | same outcome on 191 of 202
+  sr, pass@1                     -0.5 points [-4.0, +3.0] | 16-bit only 8, 4-bit only 7, p = 1.00 | same outcome on 187 of 202
+  sr, applied at first attempt   -4.0 points [-9.4, +2.0] | 16-bit only 20, 4-bit only 12, p = 0.22 | same outcome on 170 of 202
+  cost ratio sr / whole, 4-bit over 16-bit: x1.09 [0.89, 1.33]

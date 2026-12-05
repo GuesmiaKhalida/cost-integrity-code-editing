@@ -1,0 +1,13 @@
+run,format,generations_first_attempt,seconds_first_attempt,generations_retry,seconds_retry,batch_size,note
+qwen2.5-coder-14b-4bit_L2000_confirmation,whole,46,9563,0,0,8,4 of 50 generations reused from the smoke test
+qwen2.5-coder-14b-4bit_L2000_confirmation,sr,46,3251,3,903,8,4 of 50 generations reused from the smoke test
+qwen2.5-coder-14b-4bit_L1000_exploration,whole,46,4726,0,0,8,4 of 50 generations reused from the smoke test
+qwen2.5-coder-14b-4bit_L1000_exploration,sr,46,2873,1,76,8,4 of 50 generations reused from the smoke test
+qwen2.5-coder-14b-4bit_L1000_confirmation,whole,46,4380,0,0,8,4 of 50 generations reused from the smoke test
+qwen2.5-coder-14b-4bit_L1000_confirmation,sr,46,2865,5,1155,8,4 of 50 generations reused from the smoke test
+qwen2.5-coder-7b-16bit_L2000_exploration,whole,46,3541,0,0,8,4 of 50 generations reused from the smoke test
+qwen2.5-coder-7b-16bit_L2000_exploration,sr,46,918,6,246,8,4 of 50 generations reused from the smoke test
+deepseek-coder-6.7b-16bit_L2000_exploration,whole,46,2468,2,45,4,4 of 50 generations reused from the smoke test
+deepseek-coder-6.7b-16bit_L2000_exploration,sr,46,2405,49,2826,4,4 of 50 generations reused from the smoke test
+deepseek-coder-6.7b-16bit_short,whole,190,3118,4,55,4,12 of 202 generations reused from the smoke test
+deepseek-coder-6.7b-16bit_short,sr,190,3258,171,4115,4,12 of 202 generations reused from the smoke test

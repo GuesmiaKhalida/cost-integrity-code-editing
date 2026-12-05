@@ -1,0 +1,42 @@
+=== Mellum2-12B: confirmation set of 50 tasks, 100 items (50 at about 2,000 tokens); frozen threshold 1500 tokens
+  routed to search/replace by the rule: L2000: 50 of 50, short: 1 of 50
+
+--- criterion on long files: strict
+  success: rewrite 0.420, rule 0.560 | long files: rewrite 0.200, search/replace 0.480
+  cost per solved task (w1): rule / rewrite x0.67 [0.55, 0.81] | long files, search/replace / rewrite x0.36
+  cost per solved task (w5): rule / rewrite x0.45 [0.37, 0.55] | long files, search/replace / rewrite x0.21
+  cost per solved task (w5 cache): rule / rewrite x0.43 [0.35, 0.52] | long files, search/replace / rewrite x0.19
+  success difference, rule - rewrite: +14.0 points, one-sided 95% lower bound +7.0
+  long files, search/replace - rewrite: +28.0 points, one-sided 95% lower bound +14.0
+  surrounding code intact on long files: rewrite 19/50, search/replace 43/50 (whole only 3, search/replace only 27, McNemar p = 0.0000) | applied search/replace answers (43): whole only 0, search/replace only 27, p = 0.0000
+  confirmatory family (Holm):
+    H-sr-long    p = 0.0000 ; Holm threshold 0.0125 -> H0 rejected
+    H-rule       p = 0.0000 ; Holm threshold 0.0167 -> H0 rejected
+    H-integrity  p = 0.0000 ; Holm threshold 0.0250 -> H0 rejected
+    H-cost       p = 0.0001 ; Holm threshold 0.0500 -> H0 rejected
+
+--- criterion on long files: tolerant
+  success: rewrite 0.460, rule 0.560 | long files: rewrite 0.280, search/replace 0.480
+  cost per solved task (w1): rule / rewrite x0.73 [0.60, 0.89] | long files, search/replace / rewrite x0.50
+  cost per solved task (w5): rule / rewrite x0.50 [0.41, 0.60] | long files, search/replace / rewrite x0.29
+  cost per solved task (w5 cache): rule / rewrite x0.47 [0.39, 0.56] | long files, search/replace / rewrite x0.27
+  success difference, rule - rewrite: +10.0 points, one-sided 95% lower bound +3.0
+  long files, search/replace - rewrite: +20.0 points, one-sided 95% lower bound +6.0
+  surrounding code intact on long files: rewrite 27/50, search/replace 43/50 (whole only 4, search/replace only 20, McNemar p = 0.0015) | applied search/replace answers (43): whole only 0, search/replace only 20, p = 0.0000
+  same tests, for information:
+    H-rule       p = 0.0004 ; Holm threshold 0.0125 -> H0 rejected
+    H-cost       p = 0.0009 ; Holm threshold 0.0167 -> H0 rejected
+    H-integrity  p = 0.0015 ; Holm threshold 0.0250 -> H0 rejected
+    H-sr-long    p = 0.0022 ; Holm threshold 0.0500 -> H0 rejected
+
+--- criterion on long files: tests
+  success: rewrite 0.530, rule 0.560 | long files: rewrite 0.420, search/replace 0.480
+  cost per solved task (w1): rule / rewrite x0.84 [0.71, 1.01] | long files, search/replace / rewrite x0.76
+  cost per solved task (w5): rule / rewrite x0.57 [0.49, 0.67] | long files, search/replace / rewrite x0.44
+  cost per solved task (w5 cache): rule / rewrite x0.54 [0.46, 0.64] | long files, search/replace / rewrite x0.40
+  success difference, rule - rewrite: +3.0 points, one-sided 95% lower bound -4.0
+  long files, search/replace - rewrite: +6.0 points, one-sided 95% lower bound -8.0
+  same tests, for information:
+    H-rule       p = 0.0265 ; Holm threshold 0.0167 -> H0 not rejected
+    H-cost       p = 0.0290 ; Holm threshold 0.0250 -> H0 not rejected
+    H-sr-long    p = 0.0874 ; Holm threshold 0.0500 -> H0 not rejected

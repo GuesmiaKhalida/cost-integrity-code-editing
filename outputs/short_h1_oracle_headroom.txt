@@ -1,0 +1,16 @@
+
+=== cost = input + 1 x output ===
+always_whole   pass@1=0.495  mean cost=  1186.9  TPR=  2397.5
+always_sr      pass@1=0.272  mean cost=  1890.4  TPR=  6942.8
+oracle_tpr     pass@1=0.525  mean cost=  1149.8  TPR=  2191.2
+oracle_iso     pass@1=0.500  mean cost=  1146.1  TPR=  2292.2
+G(oracle_tpr) on TPR = 0.086 [0.045, 0.137] ; on mean cost = 0.031 [0.016, 0.048]
+G(oracle_iso) on TPR = 0.044 [0.021, 0.075] ; on mean cost = 0.034 [0.019, 0.050]
+
+=== cost = input + 5 x output ===
+always_whole   pass@1=0.495  mean cost=  2701.5  TPR=  5457.0
+always_sr      pass@1=0.272  mean cost=  3557.2  TPR= 13064.7
+oracle_tpr     pass@1=0.525  mean cost=  2287.5  TPR=  4359.2
+oracle_iso     pass@1=0.515  mean cost=  2283.9  TPR=  4436.0
+G(oracle_tpr) on TPR = 0.201 [0.142, 0.264] ; on mean cost = 0.153 [0.109, 0.195]
+G(oracle_iso) on TPR = 0.187 [0.132, 0.246] ; on mean cost = 0.155 [0.111, 0.198]

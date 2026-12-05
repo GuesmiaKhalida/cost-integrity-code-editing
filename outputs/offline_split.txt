@@ -1,0 +1,8 @@
+50 51
+split fingerprint: 4725b7356fff9456
+exploration: {'tasks': 50, 'before tokens (median)': 241.5, 'before tokens (mean)': 304.8, 'files >= 600 tokens': 6}
+confirmation: {'tasks': 51, 'before tokens (median)': 247.0, 'before tokens (mean)': 333.4, 'files >= 600 tokens': 7}
+1.5B expl: whole 0.250 sr 0.080 | conf: whole 0.196 sr 0.059
+3B expl: whole 0.470 sr 0.200 | conf: whole 0.402 sr 0.186
+7B expl: whole 0.540 sr 0.310 | conf: whole 0.451 sr 0.235
+14B expl: whole 0.600 sr 0.560 | conf: whole 0.578 sr 0.412

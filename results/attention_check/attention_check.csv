@@ -1,0 +1,9 @@
+fmt,pid,identical,first_difference_at,length,same_application,same_strict_result,strict_without,strict_with
+sr,11_fibonacci@L2000::descriptive,True,,709,True,True,True,True
+sr,13_maze_solver@L2000::descriptive,True,,2034,True,True,True,True
+sr,16_interpreter@L2000::descriptive,True,,545,True,True,True,True
+sr,17_quiz@L2000::descriptive,True,,1721,True,True,True,True
+sr,19_traffic_analysis@L2000::descriptive,True,,3935,True,True,True,True
+sr,24_tree_abstractions@L2000::descriptive,True,,1102,True,True,True,True
+whole,11_fibonacci@L2000::descriptive,True,,9040,True,True,True,True
+whole,13_maze_solver@L2000::descriptive,True,,8422,True,True,False,False

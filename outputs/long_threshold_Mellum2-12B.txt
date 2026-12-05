@@ -1,0 +1,17 @@
+=== Mellum2-12B, exploration half: 100 items (L2000: 50, short: 50)
+Frozen setting (strict, w = 1, logged retry): threshold = 1500
+  level short  cost ratio search/replace / rewrite x1.34, success difference -10.0 points -> does not favour search/replace
+  level L2000  cost ratio search/replace / rewrite x0.24, success difference +36.0 points -> favours search/replace
+For information (not used to freeze the threshold):
+  strict, w1, retry            threshold   1500 | short x1.34 -10 pts ; L2000 x0.24 +36 pts
+  strict, w5, retry            threshold   1500 | short x1.11 -10 pts ; L2000 x0.14 +36 pts
+  strict, w5 cache, retry      threshold   1500 | short x1.02 -10 pts ; L2000 x0.13 +36 pts
+  strict, w1, fallback         threshold   1500 | short x1.18 -4 pts ; L2000 x0.23 +36 pts
+  strict, w5, fallback         threshold   1500 | short x1.00 -4 pts ; L2000 x0.13 +36 pts
+  strict, w5 cache, fallback   threshold   1500 | short x0.91 -4 pts ; L2000 x0.12 +36 pts
+  tests, w1, retry             threshold   1500 | short x1.34 -10 pts ; L2000 x0.68 +10 pts
+  tests, w5, retry             threshold   1500 | short x1.11 -10 pts ; L2000 x0.39 +10 pts
+  tests, w5 cache, retry       threshold   1500 | short x1.02 -10 pts ; L2000 x0.36 +10 pts
+  tests, w1, fallback          threshold   1500 | short x1.18 -4 pts ; L2000 x0.61 +14 pts
+  tests, w5, fallback          threshold   1500 | short x1.00 -4 pts ; L2000 x0.36 +14 pts
+  tests, w5 cache, fallback    threshold   1500 | short x0.91 -4 pts ; L2000 x0.33 +14 pts

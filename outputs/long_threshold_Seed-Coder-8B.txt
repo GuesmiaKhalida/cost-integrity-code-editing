@@ -1,0 +1,17 @@
+=== Seed-Coder-8B, exploration half: 100 items (L2000: 50, short: 50)
+Frozen setting (strict, w = 1, logged retry): threshold = 1250
+  level short  cost ratio search/replace / rewrite x1.15, success difference -4.0 points -> does not favour search/replace
+  level L2000  cost ratio search/replace / rewrite x0.52, success difference +12.0 points -> favours search/replace
+For information (not used to freeze the threshold):
+  strict, w1, retry            threshold   1250 | short x1.15 -4 pts ; L2000 x0.52 +12 pts
+  strict, w5, retry            threshold   1250 | short x0.89 -4 pts ; L2000 x0.25 +12 pts
+  strict, w5 cache, retry      threshold      0 | short x0.76 -4 pts ; L2000 x0.22 +12 pts
+  strict, w1, fallback         threshold   1250 | short x1.15 -4 pts ; L2000 x0.52 +12 pts
+  strict, w5, fallback         threshold   1250 | short x0.89 -4 pts ; L2000 x0.25 +12 pts
+  strict, w5 cache, fallback   threshold      0 | short x0.76 -4 pts ; L2000 x0.22 +12 pts
+  tests, w1, retry             threshold   1250 | short x1.15 -4 pts ; L2000 x0.65 +0 pts
+  tests, w5, retry             threshold   1250 | short x0.89 -4 pts ; L2000 x0.31 +0 pts
+  tests, w5 cache, retry       threshold      0 | short x0.76 -4 pts ; L2000 x0.28 +0 pts
+  tests, w1, fallback          threshold   1250 | short x1.15 -4 pts ; L2000 x0.65 +0 pts
+  tests, w5, fallback          threshold   1250 | short x0.89 -4 pts ; L2000 x0.31 +0 pts
+  tests, w5 cache, fallback    threshold      0 | short x0.76 -4 pts ; L2000 x0.28 +0 pts

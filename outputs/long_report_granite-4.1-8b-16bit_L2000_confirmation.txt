@@ -1,0 +1,18 @@
+=== long_granite-4.1-8b-16bit_L2000_confirmation
+  whole    strict 0.26 | tolerant 0.28 | tests 0.42 | intact 0.44 | applied 1.00 | output 1811
+  sr       strict 0.30 | tolerant 0.30 | tests 0.30 | intact 0.82 | applied 0.82 | output 402
+  difference strict   sr - whole +4 points [-12 ; +20] ; McNemar 7 / 9, p = 0.804
+  difference tolerant sr - whole +2 points [-14 ; +18] ; McNemar 7 / 8, p = 1.000
+  difference tests    sr - whole -12 points [-26 ; +2] ; McNemar 10 / 4, p = 0.180
+  cost sr / whole (w1): x0.84 [0.45 ; 1.55]
+  cost sr / whole (w5): x0.44 [0.23 ; 0.81]
+  cost sr / whole (w5 cache): x0.41 [0.21 ; 0.77]
+  integrity: whole only intact 3, sr only 22, p = 0.0002 | sr applied (41): 0 / 22, p = 0.0000
+  whole    {'deletion': 23, 'intact': 22, 'change': 3, 'form/order': 2} | actual damage 26, of which passing the tests 7
+  sr       {'intact': 41, 'not applied': 9} | actual damage 0, of which passing the tests 0
+  cascade without retry (w1): success 0.36, cost x0.74
+  cascade without retry (w5): success 0.36, cost x0.48
+  cascade without retry (w5 cache): success 0.36, cost x0.46
+  sr retries: 16, solved 2 ; first-attempt errors: {'no_blocks': 12, 'not_found': 4}
+  whole    short 0.54 -> long 0.26 | correct->wrong 16, wrong->correct 2, p = 0.0013
+  sr       short 0.32 -> long 0.30 | correct->wrong 6, wrong->correct 5, p = 1.0000

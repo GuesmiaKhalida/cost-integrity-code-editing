@@ -1,0 +1,44 @@
+=== 1. Holm's correction across the four models (strict criterion, 16 hypotheses)
+  14B            H-cost       p = 0.003875 ; across-model Holm threshold 0.00500 -> confirmed (within-model: confirmed)
+  14B            H-integrity  p = 0.007538 ; across-model Holm threshold 0.00556 -> not confirmed (within-model: confirmed)
+  14B            H-rule       p = 0.033375 ; across-model Holm threshold 0.00714 -> not confirmed (within-model: not confirmed)
+  14B            H-sr-long    p = 0.078375 ; across-model Holm threshold 0.01000 -> not confirmed (within-model: not confirmed)
+  Granite-8B     H-integrity  p = 0.000157 ; across-model Holm threshold 0.00455 -> confirmed (within-model: confirmed)
+  Granite-8B     H-rule       p = 0.115375 ; across-model Holm threshold 0.01250 -> not confirmed (within-model: not confirmed)
+  Granite-8B     H-sr-long    p = 0.128875 ; across-model Holm threshold 0.01667 -> not confirmed (within-model: not confirmed)
+  Granite-8B     H-cost       p = 0.444000 ; across-model Holm threshold 0.05000 -> not confirmed (within-model: not confirmed)
+  Seed-Coder-8B  H-cost       p = 0.000125 ; across-model Holm threshold 0.00313 -> confirmed (within-model: confirmed)
+  Seed-Coder-8B  H-integrity  p = 0.022461 ; across-model Holm threshold 0.00625 -> not confirmed (within-model: not confirmed)
+  Seed-Coder-8B  H-rule       p = 0.050625 ; across-model Holm threshold 0.00833 -> not confirmed (within-model: not confirmed)
+  Seed-Coder-8B  H-sr-long    p = 0.167625 ; across-model Holm threshold 0.02500 -> not confirmed (within-model: not confirmed)
+  Mellum2-12B    H-sr-long    p = 0.000125 ; across-model Holm threshold 0.00333 -> confirmed (within-model: confirmed)
+  Mellum2-12B    H-rule       p = 0.000125 ; across-model Holm threshold 0.00357 -> confirmed (within-model: confirmed)
+  Mellum2-12B    H-integrity  p = 0.000125 ; across-model Holm threshold 0.00385 -> confirmed (within-model: confirmed)
+  Mellum2-12B    H-cost       p = 0.000125 ; across-model Holm threshold 0.00417 -> confirmed (within-model: confirmed)
+
+=== 2. Confirmatory tests under the three criteria (estimate ; p)
+  14B            H-cost       | strict: +0.788 ; p = 0.0039 | tolerant: +0.798 ; p = 0.0059 | tests: +0.847 ; p = 0.0323
+  14B            H-integrity  | strict: +12.000 ; p = 0.0075 | tolerant: +8.000 ; p = 0.0574 | tests: -
+  14B            H-rule       | strict: +0.020 ; p = 0.0334 | tolerant: +0.013 ; p = 0.0531 | tests: -0.020 ; p = 0.2246
+  14B            H-sr-long    | strict: +0.030 ; p = 0.0784 | tolerant: +0.020 ; p = 0.1108 | tests: -0.030 ; p = 0.3639
+  Granite-8B     H-cost       | strict: +0.984 ; p = 0.4440 | tolerant: +1.009 ; p = 0.5212 | tests: +1.181 ; p = 0.9225
+  Granite-8B     H-integrity  | strict: +19.000 ; p = 0.0002 | tolerant: +17.000 ; p = 0.0005 | tests: -
+  Granite-8B     H-rule       | strict: +0.000 ; p = 0.1154 | tolerant: -0.010 ; p = 0.1596 | tests: -0.080 ; p = 0.7354
+  Granite-8B     H-sr-long    | strict: +0.040 ; p = 0.1289 | tolerant: +0.020 ; p = 0.1832 | tests: -0.120 ; p = 0.8360
+  Seed-Coder-8B  H-cost       | strict: +0.703 ; p = 0.0001 | tolerant: +0.759 ; p = 0.0001 | tests: +0.800 ; p = 0.0006
+  Seed-Coder-8B  H-integrity  | strict: +9.000 ; p = 0.0225 | tolerant: +3.000 ; p = 0.3750 | tests: -
+  Seed-Coder-8B  H-rule       | strict: +0.010 ; p = 0.0506 | tolerant: -0.030 ; p = 0.2730 | tests: -0.060 ; p = 0.6276
+  Seed-Coder-8B  H-sr-long    | strict: +0.020 ; p = 0.1676 | tolerant: -0.060 ; p = 0.5695 | tests: -0.120 ; p = 0.8772
+  Mellum2-12B    H-cost       | strict: +0.669 ; p = 0.0001 | tolerant: +0.733 ; p = 0.0009 | tests: +0.844 ; p = 0.0290
+  Mellum2-12B    H-integrity  | strict: +24.000 ; p = 0.0001 | tolerant: +16.000 ; p = 0.0015 | tests: -
+  Mellum2-12B    H-rule       | strict: +0.140 ; p = 0.0001 | tolerant: +0.100 ; p = 0.0004 | tests: +0.030 ; p = 0.0265
+  Mellum2-12B    H-sr-long    | strict: +0.280 ; p = 0.0001 | tolerant: +0.200 ; p = 0.0022 | tests: +0.060 ; p = 0.0874
+
+=== 3. Threshold of Algorithm 1 under other decision parameters (strict criterion, equal prices, logged retry)
+  14B            short + 2,000 (frozen)       0.7/3:1000  0.7/5:1000  0.7/7:1000  0.8/3:1000  0.8/5:1000  0.8/7:1000  0.9/3:1000  0.9/5:1000  0.9/7:1000
+  14B            short + 500 + 1,000 + 2,000  0.7/3:2000  0.7/5:2000  0.7/7:2000  0.8/3:2000  0.8/5:2000  0.8/7:2000  0.9/3:2000  0.9/5:2000  0.9/7:2000
+  7B             short + 2,000                0.7/3:never  0.7/5:never  0.7/7:never  0.8/3:never  0.8/5:never  0.8/7:never  0.9/3:never  0.9/5:never  0.9/7:never
+  DeepSeek-6.7B  short + 2,000                0.7/3:never  0.7/5:never  0.7/7:never  0.8/3:never  0.8/5:never  0.8/7:never  0.9/3:never  0.9/5:never  0.9/7:never
+  Granite-8B     short + 2,000                0.7/3:1000  0.7/5:1000  0.7/7:1000  0.8/3:1000  0.8/5:1000  0.8/7:1000  0.9/3:1000  0.9/5:1000  0.9/7:1000
+  Seed-Coder-8B  short + 2,000                0.7/3:1250  0.7/5:1250  0.7/7:1250  0.8/3:1250  0.8/5:1250  0.8/7:1250  0.9/3:1250  0.9/5:1250  0.9/7:1250
+  Mellum2-12B    short + 2,000                0.7/3:1500  0.7/5:1500  0.7/7:1500  0.8/3:1500  0.8/5:1500  0.8/7:1500  0.9/3:1500  0.9/5:1500  0.9/7:1500

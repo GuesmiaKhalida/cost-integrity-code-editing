@@ -1,0 +1,42 @@
+=== CRITERIA (50 tasks, 2,000-token level)
+  whole file   strict success 0.44 | tests only 0.52 | surrounding code intact 0.76 | applied 1.00
+  sr           strict success 0.48 | tests only 0.48 | surrounding code intact 0.94 | applied 0.94
+  strict difference sr - whole file: +4 points [-10 ; +18] ; whole file only correct 6, sr only correct 8, exact McNemar p = 0.791
+  cost per solved task, sr / whole file (w1): 0.68 [0.48 ; 0.96]  (sr 7422, whole file 10972)
+  cost per solved task, sr / whole file (w5): 0.35 [0.24 ; 0.51]  (sr 10440, whole file 30074)
+  cost per solved task, sr / whole file (w5 cache): 0.32 [0.21 ; 0.46]  (sr 9198, whole file 29184)
+  B: whole file intact 76% [64% ; 88%] ; tests only - strict = 8 points
+
+=== Non-inferiority (5-point margin), one-sided 95% lower bound
+  strict       difference sr - whole file +4 points ; one-sided lower bound -8.0 ; p(non-inf.) ~ 0.112
+  tolerant     difference sr - whole file +2 points ; one-sided lower bound -10.0 ; p(non-inf.) ~ 0.183
+  tests only   difference sr - whole file -4 points ; one-sided lower bound -16.0 ; p(non-inf.) ~ 0.453
+
+=== Integrity: whole file intact 38, sr 47 ; whole file only 1, sr only 10, p = 0.0117 | sr applied (47): whole file only 0, sr only 10, p = 0.00195
+  whole    {'intact': 38, 'form or order only': 2, 'deletion': 5, 'change of neighbouring code': 5}
+     113_schnorr_zk           form or order only           lines lost   0 | tests fail
+     14_matrix_operations     deletion                     lines lost 244 | tests ok
+     15_pandas_random_data    deletion                     lines lost 231 | tests ok
+     20_html_parser           change of neighbouring code  lines lost   1 | tests fail
+     32_markov_transition     change of neighbouring code  lines lost   1 | tests fail
+     46_consonants_within     deletion                     lines lost 232 | tests fail
+     48_max_sum_subarray      deletion                     lines lost 122 | tests fail
+     67_test_invariants       change of neighbouring code  lines lost   2 | tests fail
+     70_sieve_of_eratosthenes change of neighbouring code  lines lost   1 | tests ok
+     85_dpll                  change of neighbouring code  lines lost   1 | tests fail
+     8_vector_lib             form or order only           lines lost   0 | tests ok
+     98_encoder_decoder_dataset deletion                     lines lost 201 | tests fail
+  sr       {'intact': 47, 'not applied': 3}
+
+=== Cascade without retry
+  w1        success 0.50, cost x0.65 of the whole file (sr alone x0.68)
+  w5        success 0.50, cost x0.35 of the whole file (sr alone x0.35)
+  w5 cache  success 0.50, cost x0.32 of the whole file (sr alone x0.32)
+   retry: 104_filesystem not_unique | final applied False | strict sr False | strict whole file True
+   retry: 20_html_parser truncated | final applied False | strict sr False | strict whole file False
+   retry: 98_encoder_decoder_dataset not_found | final applied False | strict sr False | strict whole file False
+
+=== Holm (main hypotheses, confirmation)
+  H_integrity (McNemar)                    p = 0.0117 ; Holm threshold 0.0167 -> H0 rejected
+  H_non_inferiority (strict)               p = 0.1120 ; Holm threshold 0.0250 -> not rejected
+  H_cost (sr < 0.8 x whole file, w=1)      p = 0.1547 ; Holm threshold 0.0500 -> not rejected

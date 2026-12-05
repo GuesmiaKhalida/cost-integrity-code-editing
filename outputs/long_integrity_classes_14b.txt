@@ -1,0 +1,15 @@
+whole file   {'deletion': 4, 'intact': 38, 'form or order only': 4, 'change of neighbouring code': 4} | tolerant success 0.50 (strict 0.46, tests only 0.60)
+   101_house_prices       deletion                     lines lost 206/210 | tests fail
+   110_integration        form or order only           lines lost 0/211 | tests fail
+   111_coprime_euler      form or order only           lines lost 0/236 | tests ok
+   12_linkedlist_sort     change of neighbouring code  lines lost 8/262 | tests ok
+   13_maze_solver         change of neighbouring code  lines lost 1/157 | tests ok
+   26_kl_divergence       deletion                     lines lost 228/229 | tests ok
+   34_oop_refactor        change of neighbouring code  lines lost 3/215 | tests ok
+   49_binary_search       change of neighbouring code  lines lost 1/192 | tests fail
+   66_product_analysis    form or order only           lines lost 0/207 | tests fail
+   92_heron_area          form or order only           lines lost 0/194 | tests ok
+   94_knn                 deletion                     lines lost 201/202 | tests fail
+   97_nash_equilibrium    deletion                     lines lost 68/146 | tests ok
+sr           {'intact': 48, 'not applied': 2} | tolerant success 0.58 (strict 0.58, tests only 0.58)
+tolerant difference sr - whole file: +8 points [-6 ; +22]

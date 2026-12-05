@@ -1,0 +1,12 @@
+# Analyses and tests (no GPU)
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+pyflakes>=3.2
+pyarrow>=16
+# Dependencies of the CanItEdit hidden tests
+z3-solver
+autograd
+flask
+coverage

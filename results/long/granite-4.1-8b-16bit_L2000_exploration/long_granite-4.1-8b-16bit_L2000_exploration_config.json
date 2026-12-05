@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-24 06:48:59",
+  "model": {
+    "model_id": "ibm-granite/granite-4.1-8b",
+    "model_revision": "1504002f650e656a0a3789d99574df12e3e94ed0",
+    "gpu_memory_gib_after_load": {
+      "cuda:0": 8.19,
+      "cuda:1": 7.42
+    },
+    "dtype": "float16",
+    "load_4bit": false,
+    "device_map": "auto",
+    "batch_size": 4,
+    "decoding": "greedy",
+    "repetition_penalty": 1.0,
+    "eos_ids": [
+      100257
+    ],
+    "chat_template_sha": "fed2756d2d24"
+  },
+  "dataset_sha256": "23af322c1c34425c7d53c258381edca030aa74710a21efe169825a4db1975e0a",
+  "levels": [
+    2000
+  ],
+  "styles": [
+    "descriptive"
+  ],
+  "shard": "exploration",
+  "split_fingerprint": "4725b7356fff9456",
+  "longfiles": "0.3",
+  "generations_from_cache": 11,
+  "final_batch_size": 4,
+  "sdpa_gqa_patch": "applied",
+  "single_prompt_oom_failures": 0,
+  "n_problems": 50,
+  "excluded": {},
+  "settings": {
+    "max_retries": 1,
+    "max_new_tokens": {
+      "whole": 4096,
+      "sr": 2048
+    },
+    "apply_mode": "lenient",
+    "test_timeout": 60,
+    "main_metric": "passed_strict = tests passed and surrounding code intact"
+  },
+  "runs": {
+    "whole": {
+      "fmt": "whole",
+      "rounds": [
+        {
+          "attempt": 0,
+          "n": 50,
+          "n_ok": 50,
+          "seconds": 6517.7,
+          "output_tokens": 94189
+        }
+      ],
+      "max_retries": 1,
+      "max_new_tokens": 4096,
+      "apply_mode": "lenient",
+      "test_timeout": 60,
+      "generation_seconds": 6517.7
+    },
+    "sr": {
+      "fmt": "sr",
+      "rounds": [
+        {
+          "attempt": 0,
+          "n": 50,
+          "n_ok": 32,
+          "seconds": 1208.5,
+          "output_tokens": 11821
+        },
+        {
+          "attempt": 1,
+          "n": 18,
+          "n_ok": 7,
+          "seconds": 403.8,
+          "output_tokens": 5054
+        }
+      ],
+      "max_retries": 1,
+      "max_new_tokens": 2048,
+      "apply_mode": "lenient",
+      "test_timeout": 60,
+      "generation_seconds": 1612.3
+    }
+  },
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "editfmt": "0.3.0",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "datasets": "4.8.5",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "gpus": [
+      "Tesla T4",
+      "Tesla T4"
+    ]
+  }
+}

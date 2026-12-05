@@ -1,0 +1,6 @@
+qwen2.5-coder-14b-4bit_L2000_confirmation      whole  159.4 min | sr   69.2 min (first attempts  54.2, retries  15.1) | sr / whole x0.43, first attempts only x0.34
+qwen2.5-coder-14b-4bit_L1000_exploration       whole   78.8 min | sr   49.1 min (first attempts  47.9, retries   1.3) | sr / whole x0.62, first attempts only x0.61
+qwen2.5-coder-14b-4bit_L1000_confirmation      whole   73.0 min | sr   67.0 min (first attempts  47.8, retries  19.2) | sr / whole x0.92, first attempts only x0.65
+qwen2.5-coder-7b-16bit_L2000_exploration       whole   59.0 min | sr   19.4 min (first attempts  15.3, retries   4.1) | sr / whole x0.33, first attempts only x0.26
+deepseek-coder-6.7b-16bit_L2000_exploration    whole   41.9 min | sr   87.2 min (first attempts  40.1, retries  47.1) | sr / whole x2.08, first attempts only x0.97
+deepseek-coder-6.7b-16bit_short                whole   52.9 min | sr  122.9 min (first attempts  54.3, retries  68.6) | sr / whole x2.32, first attempts only x1.04

@@ -1,0 +1,17 @@
+Coverage of the reference regions (applied edits):
+                n  coverage  all_touched  excess
+fmt   passed                                    
+sr    False    94     0.615        0.468   0.038
+      True     55     0.862        0.764   0.012
+whole False   102     0.694        0.529   0.024
+      True    100     0.868        0.760   0.020
+
+On the 149 problems where both formats apply: all regions touched: whole 0.685, sr 0.577
+  sr incomplete but whole complete: 21 ; the reverse: 5
+
+sr: pass rate when all regions are touched 0.488 (n=86), otherwise 0.206 (n=63)
+whole: pass rate when all regions are touched 0.585 (n=130), otherwise 0.333 (n=72)
+
+Paired test (sr incomplete and whole complete = 21 against the reverse = 5): p = 0.0025
+Problems where both formats touch all regions: n=81 ; pass rate whole 0.630, sr 0.494
+sr observed 0.369 ; whole 0.544 ; sr with the completeness of whole (counterfactual) 0.399

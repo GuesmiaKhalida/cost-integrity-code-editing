@@ -1,0 +1,64 @@
+part,criterion,scenario,levels,threshold,half,level,cost_ratio,success_difference,favours,routed,ci_low,ci_high,success,success_rewrite,lower_bound_difference
+algorithm1_exploration,strict,w1,short + 1000 + 2000,1000,,,,,,,,,,,
+algorithm1_exploration,strict,w1,short + 500 + 1000 + 2000,2000,,,,,,,,,,,
+algorithm1_exploration,strict,w5,short + 1000 + 2000,1000,,,,,,,,,,,
+algorithm1_exploration,strict,w5,short + 500 + 1000 + 2000,1000,,,,,,,,,,,
+algorithm1_exploration,strict,w5 cache,short + 1000 + 2000,1000,,,,,,,,,,,
+algorithm1_exploration,strict,w5 cache,short + 500 + 1000 + 2000,1000,,,,,,,,,,,
+algorithm1_exploration,tests,w1,short + 1000 + 2000,2000,,,,,,,,,,,
+algorithm1_exploration,tests,w1,short + 500 + 1000 + 2000,2000,,,,,,,,,,,
+algorithm1_exploration,tests,w5,short + 1000 + 2000,1000,,,,,,,,,,,
+algorithm1_exploration,tests,w5,short + 500 + 1000 + 2000,2000,,,,,,,,,,,
+algorithm1_exploration,tests,w5 cache,short + 1000 + 2000,1000,,,,,,,,,,,
+algorithm1_exploration,tests,w5 cache,short + 500 + 1000 + 2000,2000,,,,,,,,,,,
+levels,strict,w1,,,exploration,short,1.4322,-0.04,False,,,,,,
+levels,strict,w1,,,exploration,L500,0.9867,-0.04,False,,,,,,
+levels,strict,w1,,,exploration,L1000,0.7618,0.02,True,,,,,,
+levels,strict,w1,,,exploration,L2000,0.57,0.12,True,,,,,,
+levels,strict,w5,,,exploration,short,1.1964,-0.04,False,,,,,,
+levels,strict,w5,,,exploration,L500,0.6318,-0.04,True,,,,,,
+levels,strict,w5,,,exploration,L1000,0.4407,0.02,True,,,,,,
+levels,strict,w5,,,exploration,L2000,0.2875,0.12,True,,,,,,
+levels,strict,w5 cache,,,exploration,short,1.1259,-0.04,False,,,,,,
+levels,strict,w5 cache,,,exploration,L500,0.5615,-0.04,True,,,,,,
+levels,strict,w5 cache,,,exploration,L1000,0.3881,0.02,True,,,,,,
+levels,strict,w5 cache,,,exploration,L2000,0.2599,0.12,True,,,,,,
+levels,strict,w1,,,confirmation,short,1.809,-0.2,False,,,,,,
+levels,strict,w1,,,confirmation,L500,1.1898,-0.12,False,,,,,,
+levels,strict,w1,,,confirmation,L1000,0.8439,0.02,False,,,,,,
+levels,strict,w1,,,confirmation,L2000,0.6764,0.04,True,,,,,,
+levels,strict,w5,,,confirmation,short,1.397,-0.2,False,,,,,,
+levels,strict,w5,,,confirmation,L500,0.746,-0.12,False,,,,,,
+levels,strict,w5,,,confirmation,L1000,0.4944,0.02,True,,,,,,
+levels,strict,w5,,,confirmation,L2000,0.3471,0.04,True,,,,,,
+levels,strict,w5 cache,,,confirmation,short,1.2705,-0.2,False,,,,,,
+levels,strict,w5 cache,,,confirmation,L500,0.6557,-0.12,False,,,,,,
+levels,strict,w5 cache,,,confirmation,L1000,0.4445,0.02,True,,,,,,
+levels,strict,w5 cache,,,confirmation,L2000,0.3152,0.04,True,,,,,,
+confirmation_plans,strict,w1,,0,confirmation,,0.9905,,,200.0,0.7843,1.2759,0.48,0.545,-0.15
+confirmation_plans,strict,w1,,250,confirmation,,0.9526,,,175.0,0.764,1.2211,0.49,0.545,-0.135
+confirmation_plans,strict,w1,,500,confirmation,,0.8837,,,161.0,0.7269,1.0868,0.52,0.545,-0.1
+confirmation_plans,strict,w1,,750,confirmation,,0.8079,,,123.0,0.6955,0.9302,0.565,0.545,-0.035
+confirmation_plans,strict,w1,,1000,confirmation,,0.8186,,,109.0,0.7128,0.9343,0.565,0.545,-0.03
+confirmation_plans,strict,w1,,1250,confirmation,,0.8561,,,72.0,0.7737,0.9404,0.555,0.545,-0.03
+confirmation_plans,strict,w1,,1500,confirmation,,0.8668,,,57.0,0.7864,0.947,0.56,0.545,-0.015
+confirmation_plans,strict,w1,,1750,confirmation,,0.8728,,,54.0,0.7902,0.9549,0.56,0.545,-0.015
+confirmation_plans,strict,w1,,2000,confirmation,,0.8687,,,48.0,0.804,0.9378,0.56,0.545,-0.015
+confirmation_plans,strict,w5,,0,confirmation,,0.5811,,,200.0,0.4437,0.7667,0.48,0.545,-0.15
+confirmation_plans,strict,w5,,250,confirmation,,0.5605,,,175.0,0.4307,0.7309,0.49,0.545,-0.135
+confirmation_plans,strict,w5,,500,confirmation,,0.5223,,,161.0,0.4161,0.6537,0.52,0.545,-0.1
+confirmation_plans,strict,w5,,750,confirmation,,0.5148,,,123.0,0.4294,0.6086,0.565,0.545,-0.035
+confirmation_plans,strict,w5,,1000,confirmation,,0.5433,,,109.0,0.463,0.6365,0.565,0.545,-0.03
+confirmation_plans,strict,w5,,1250,confirmation,,0.64,,,72.0,0.5712,0.7089,0.555,0.545,-0.03
+confirmation_plans,strict,w5,,1500,confirmation,,0.6844,,,57.0,0.6189,0.7507,0.56,0.545,-0.015
+confirmation_plans,strict,w5,,1750,confirmation,,0.6975,,,54.0,0.6278,0.7666,0.56,0.545,-0.015
+confirmation_plans,strict,w5,,2000,confirmation,,0.7147,,,48.0,0.6569,0.7741,0.56,0.545,-0.015
+confirmation_plans,strict,w5 cache,,0,confirmation,,0.5169,,,200.0,0.3862,0.6932,0.48,0.545,-0.15
+confirmation_plans,strict,w5 cache,,250,confirmation,,0.5011,,,175.0,0.3758,0.6693,0.49,0.545,-0.135
+confirmation_plans,strict,w5 cache,,500,confirmation,,0.4682,,,161.0,0.3635,0.5976,0.52,0.545,-0.1
+confirmation_plans,strict,w5 cache,,750,confirmation,,0.4723,,,123.0,0.3871,0.5678,0.565,0.545,-0.035
+confirmation_plans,strict,w5 cache,,1000,confirmation,,0.5043,,,109.0,0.4239,0.5999,0.565,0.545,-0.03
+confirmation_plans,strict,w5 cache,,1250,confirmation,,0.6105,,,72.0,0.5413,0.679,0.555,0.545,-0.03
+confirmation_plans,strict,w5 cache,,1500,confirmation,,0.6601,,,57.0,0.5945,0.7258,0.56,0.545,-0.015
+confirmation_plans,strict,w5 cache,,1750,confirmation,,0.6744,,,54.0,0.604,0.7446,0.56,0.545,-0.015
+confirmation_plans,strict,w5 cache,,2000,confirmation,,0.6933,,,48.0,0.635,0.7537,0.56,0.545,-0.015

@@ -1,0 +1,23 @@
+=== H-integrity, Qwen2.5-Coder-14B, confirmation set (long files)
+  H-integrity strict   all answers                     level 1000 :  50 answers, whole only intact  2, sr only intact  5, McNemar p = 0.4531
+  H-integrity strict   all answers                     level 2000 :  50 answers, whole only intact  1, sr only intact 10, McNemar p = 0.0117
+  H-integrity strict   all answers                     level both : 100 answers, whole only intact  3, sr only intact 15, McNemar p = 0.0075, task sign-flip p = 0.0150
+  H-integrity strict   applied search/replace answers  level 1000 :  47 answers, whole only intact  0, sr only intact  5, McNemar p = 0.0625
+  H-integrity strict   applied search/replace answers  level 2000 :  47 answers, whole only intact  0, sr only intact 10, McNemar p = 0.0020
+  H-integrity strict   applied search/replace answers  level both :  94 answers, whole only intact  0, sr only intact 15, McNemar p = 0.0001, task sign-flip p = 0.0003
+  H-integrity tolerant all answers                     level 1000 :  50 answers, whole only intact  2, sr only intact  3, McNemar p = 1.0000
+  H-integrity tolerant all answers                     level 2000 :  50 answers, whole only intact  1, sr only intact  8, McNemar p = 0.0391
+  H-integrity tolerant all answers                     level both : 100 answers, whole only intact  3, sr only intact 11, McNemar p = 0.0574, task sign-flip p = 0.0569
+  H-integrity tolerant applied search/replace answers  level 1000 :  47 answers, whole only intact  0, sr only intact  3, McNemar p = 0.2500
+  H-integrity tolerant applied search/replace answers  level 2000 :  47 answers, whole only intact  0, sr only intact  8, McNemar p = 0.0078
+  H-integrity tolerant applied search/replace answers  level both :  94 answers, whole only intact  0, sr only intact 11, McNemar p = 0.0010, task sign-flip p = 0.0009
+=== Short files
+  short qwen2.5-coder-1.5b-16bit    : whole only 33, sr only  2, McNemar p = 3.67e-08, task sign-flip p = 1.50e-05 (101 tasks)
+  short qwen2.5-coder-3b-16bit      : whole only 55, sr only  6, McNemar p = 5.38e-11, task sign-flip p = 0.00e+00 (101 tasks)
+  short qwen2.5-coder-7b-16bit      : whole only 51, sr only  6, McNemar p = 5.68e-10, task sign-flip p = 0.00e+00 (101 tasks)
+  short qwen2.5-coder-7b-4bit       : whole only 51, sr only  4, McNemar p = 2.05e-11, task sign-flip p = 0.00e+00 (101 tasks)
+  short qwen2.5-coder-14b-4bit      : whole only 32, sr only 11, McNemar p = 1.91e-03, task sign-flip p = 4.58e-03 (101 tasks)
+  short deepseek-coder-6.7b-16bit   : whole only 53, sr only  5, McNemar p = 3.50e-11, task sign-flip p = 0.00e+00 (101 tasks)
+  short granite-4.1-8b-16bit        : whole only 52, sr only  5, McNemar p = 6.40e-11, task sign-flip p = 0.00e+00 (101 tasks)
+  short seed-coder-8b-16bit         : whole only 33, sr only  9, McNemar p = 2.72e-04, task sign-flip p = 2.37e-03 (101 tasks)
+  short mellum2-12b-a2.5b-16bit     : whole only 28, sr only 11, McNemar p = 9.48e-03, task sign-flip p = 2.37e-02 (101 tasks)

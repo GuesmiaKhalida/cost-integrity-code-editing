@@ -1,0 +1,29 @@
+=== 14B, confirmation half, the same 50 tasks (descriptive instructions) at four lengths
+  short  file   250 tokens (median) | success whole 0.66, sr 0.46 | tests only whole 0.66, sr 0.46
+         cost per solved task sr / whole (w1): x1.81 [1.32 ; 2.66]
+         cost per solved task sr / whole (w5): x1.40 [1.00 ; 2.09]
+         cost per solved task sr / whole (w5 cache): x1.27 [0.87 ; 1.95]
+  L500   file   673 tokens (median) | success whole 0.58, sr 0.46 | tests only whole 0.62, sr 0.46 | whole intact 0.88, actual damage whole 2 (passing the tests 1), sr 0
+         cost per solved task sr / whole (w1): x1.19 [0.87 ; 1.67]
+         cost per solved task sr / whole (w5): x0.75 [0.53 ; 1.07]
+         cost per solved task sr / whole (w5 cache): x0.66 [0.46 ; 0.95]
+  L1000  file  1116 tokens (median) | success whole 0.50, sr 0.52 | tests only whole 0.54, sr 0.52 | whole intact 0.88, actual damage whole 4 (passing the tests 2), sr 0
+         cost per solved task sr / whole (w1): x0.84 [0.61 ; 1.16]
+         cost per solved task sr / whole (w5): x0.49 [0.34 ; 0.72]
+         cost per solved task sr / whole (w5 cache): x0.44 [0.30 ; 0.67]
+  L2000  file  2110 tokens (median) | success whole 0.44, sr 0.48 | tests only whole 0.52, sr 0.48 | whole intact 0.76, actual damage whole 10 (passing the tests 3), sr 0
+         cost per solved task sr / whole (w1): x0.68 [0.48 ; 0.97]
+         cost per solved task sr / whole (w5): x0.35 [0.24 ; 0.51]
+         cost per solved task sr / whole (w5 cache): x0.32 [0.21 ; 0.47]
+
+=== Paired transitions (success: tests on short files, strict on long files)
+  whole  short -> L500 : correct->wrong  6, wrong->correct  2, McNemar p = 0.2891
+  whole   L500 -> L1000: correct->wrong  7, wrong->correct  3, McNemar p = 0.3438
+  whole  short -> L1000: correct->wrong  9, wrong->correct  1, McNemar p = 0.0215
+  whole  L1000 -> L2000: correct->wrong  7, wrong->correct  4, McNemar p = 0.5488
+  whole  short -> L2000: correct->wrong 12, wrong->correct  1, McNemar p = 0.0034
+  sr     short -> L500 : correct->wrong  4, wrong->correct  4, McNemar p = 1.0000
+  sr      L500 -> L1000: correct->wrong  0, wrong->correct  3, McNemar p = 0.2500
+  sr     short -> L1000: correct->wrong  3, wrong->correct  6, McNemar p = 0.5078
+  sr     L1000 -> L2000: correct->wrong  5, wrong->correct  3, McNemar p = 0.7266
+  sr     short -> L2000: correct->wrong  4, wrong->correct  5, McNemar p = 1.0000

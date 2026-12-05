@@ -1,0 +1,28 @@
+
+=== 14B, 100 tasks (2,000-token level, exploration + confirmation)
+  strict whole 0.45, sr 0.53 | tests only whole 0.56, sr 0.53 | sr applied 0.95 | intact whole 0.76, sr 0.95
+  difference strict      sr - whole +8 points [-2 ; +19], McNemar 11/19, p = 0.2005
+  difference tests only  sr - whole -3 points [-13 ; +7], McNemar 15/12, p = 0.7011
+  whole, tests only - strict: 11 points (11 answers pass the tests but damage the code)
+  actual damage: whole 18 (of which 8 pass the tests), sr 0 out of 95 applied ; McNemar 18/0, p = 7.63e-06
+  cost per solved task sr / whole (w1): x0.62 [0.48 ; 0.78]
+  cost per solved task sr / whole (w5): x0.31 [0.24 ; 0.40]
+  cost per solved task sr / whole (w5 cache): x0.29 [0.22 ; 0.37]
+  whole    short 0.66 -> long 0.45: correct->wrong 23, wrong->correct 2, p = 1.94e-05
+  sr       short 0.54 -> long 0.53: correct->wrong 9, wrong->correct 8, p = 1.00e+00
+    exploration  strict 0.46 / 0.58 | tests 0.60 / 0.58 | damage whole 8, sr 0
+    confirmation strict 0.44 / 0.48 | tests 0.52 / 0.48 | damage whole 10, sr 0
+
+=== 7B, 100 tasks (2,000-token level, exploration + confirmation)
+  strict whole 0.33, sr 0.28 | tests only whole 0.48, sr 0.29 | sr applied 0.78 | intact whole 0.68, sr 0.77
+  difference strict      sr - whole -5 points [-15 ; +5], McNemar 17/12, p = 0.4583
+  difference tests only  sr - whole -19 points [-29 ; -9], McNemar 24/5, p = 0.0005
+  whole, tests only - strict: 15 points (15 answers pass the tests but damage the code)
+  actual damage: whole 23 (of which 11 pass the tests), sr 0 out of 78 applied ; McNemar 23/0, p = 2.38e-07
+  cost per solved task sr / whole (w1): x1.01 [0.70 ; 1.47]
+  cost per solved task sr / whole (w5): x0.52 [0.36 ; 0.77]
+  cost per solved task sr / whole (w5 cache): x0.48 [0.33 ; 0.71]
+  whole    short 0.54 -> long 0.33: correct->wrong 24, wrong->correct 3, p = 4.92e-05
+  sr       short 0.33 -> long 0.28: correct->wrong 14, wrong->correct 9, p = 4.05e-01
+    exploration  strict 0.36 / 0.28 | tests 0.54 / 0.30 | damage whole 10, sr 0
+    confirmation strict 0.30 / 0.28 | tests 0.42 / 0.28 | damage whole 13, sr 0

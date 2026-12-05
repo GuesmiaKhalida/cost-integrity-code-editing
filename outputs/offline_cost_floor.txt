@@ -1,0 +1,12 @@
+short files, 101 tasks: minimal output tokens, median
+  whole     283 (mean 392)
+  sr        156 (mean 192)
+  function  173 (mean 225)
+  module    216 (mean 287)
+  sr        / whole file: median 0.53 ; shorter than the whole file in 79% of the tasks
+  function  / whole file: median 0.67 ; shorter than the whole file in 85% of the tasks
+  module    / whole file: median 0.93 ; shorter than the whole file in 82% of the tasks
+  files >= 600 tokens (13): function / whole 0.43, sr / whole 0.20
+  function / sr: median 1.03
+level 1000 (100 tasks): whole file ~1246 tokens ; ratio to the whole file, median: sr 0.13, function 0.14, module 0.17
+level 2000 (100 tasks): whole file ~2294 tokens ; ratio to the whole file, median: sr 0.07, function 0.08, module 0.10

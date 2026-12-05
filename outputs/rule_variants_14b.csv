@@ -1,0 +1,27 @@
+part,criterion,policy,success,ratio_w1,ratio_w5,ratio_w5 cache,diff,tau,routed,ratio_w5_cache,admissible
+confirmation,strict,sr,0.4866666666666667,0.9376193709525484,0.5409814033711265,0.4830865691085836,-0.046666666666666634,,,,
+confirmation,strict,rule,0.5533333333333333,0.7877286037108666,0.4736349106123649,0.4310428487153579,0.020000000000000018,,,,
+confirmation,strict,rule+fallback,0.56,0.7718372118703778,0.4854564452317138,0.44166006966170684,0.026666666666666727,,,,
+confirmation,tests,sr,0.4866666666666667,1.0079408237739897,0.581555008623961,0.5193180617917273,-0.08666666666666667,,,,
+confirmation,tests,rule,0.5533333333333333,0.8468082489891817,0.5091575289082922,0.46337106236900977,-0.020000000000000018,,,,
+confirmation,tests,rule+fallback,0.5666666666666667,0.8199635321399426,0.5157260824049853,0.4691988740053192,-0.00666666666666671,,,,
+"sweep data available when the threshold was fixed: short + 2,000 tokens",,,0.6,0.7867270441908588,,,,0.0,100.0,0.40976034722816407,True
+"sweep data available when the threshold was fixed: short + 2,000 tokens",,,0.62,0.7313973926470799,,,,250.0,73.0,0.3875998950500298,True
+"sweep data available when the threshold was fixed: short + 2,000 tokens",,,0.61,0.7325215030818182,,,,500.0,60.0,0.3972886422524095,True
+"sweep data available when the threshold was fixed: short + 2,000 tokens",,,0.6,0.7272435464659937,,,,750.0,54.0,0.39477335877737246,True
+"sweep data available when the threshold was fixed: short + 2,000 tokens",,,0.62,0.6995214594292252,,,,1000.0,50.0,0.3886009344294366,True
+"sweep data available when the threshold was fixed: short + 2,000 tokens",,,0.62,0.6995214594292252,,,,1250.0,50.0,0.3886009344294366,True
+"sweep data available when the threshold was fixed: short + 2,000 tokens",,,0.62,0.6995214594292252,,,,1500.0,50.0,0.3886009344294366,True
+"sweep data available when the threshold was fixed: short + 2,000 tokens",,,0.62,0.6995214594292252,,,,1750.0,50.0,0.3886009344294366,True
+"sweep data available when the threshold was fixed: short + 2,000 tokens",,,0.61,0.7095438509540773,,,,2000.0,47.0,0.412660359014791,True
+"sweep data available when the threshold was fixed: short + 2,000 tokens",,,0.56,1.0,,,,inf,0.0,1.0,True
+"sweep all lengths: short + 1,000 + 2,000 tokens",,,0.62,0.7797190309314397,,,,0.0,150.0,0.40320194521761843,True
+"sweep all lengths: short + 1,000 + 2,000 tokens",,,0.6333333333333333,0.7427108719064753,,,,250.0,123.0,0.3885980651703083,True
+"sweep all lengths: short + 1,000 + 2,000 tokens",,,0.6266666666666667,0.7431834414190386,,,,500.0,110.0,0.39499964004936233,True
+"sweep all lengths: short + 1,000 + 2,000 tokens",,,0.62,0.7392893564331285,,,,750.0,104.0,0.3930701176164562,True
+"sweep all lengths: short + 1,000 + 2,000 tokens",,,0.6333333333333333,0.7251713195521591,,,,1000.0,97.0,0.4005230062339214,True
+"sweep all lengths: short + 1,000 + 2,000 tokens",,,0.6333333333333333,0.7568758602000847,,,,1250.0,64.0,0.5043862976574407,True
+"sweep all lengths: short + 1,000 + 2,000 tokens",,,0.6266666666666667,0.7833897077655413,,,,1500.0,54.0,0.5548967982712658,True
+"sweep all lengths: short + 1,000 + 2,000 tokens",,,0.6266666666666667,0.7915727536459548,,,,1750.0,51.0,0.5736172405209289,True
+"sweep all lengths: short + 1,000 + 2,000 tokens",,,0.62,0.8021692832133152,,,,2000.0,47.0,0.598889563051633,True
+"sweep all lengths: short + 1,000 + 2,000 tokens",,,0.5866666666666667,1.0,,,,inf,0.0,1.0,True

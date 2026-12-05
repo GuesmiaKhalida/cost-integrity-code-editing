@@ -1,0 +1,13 @@
+=== Holm, 4 confirmatory hypotheses (confirmation half)
+  planner: cost < whole file (w=1)                     p = 0.0004 ; threshold 0.0125 -> confirmed
+  integrity (McNemar, whole file vs sr)                p = 0.0117 ; threshold 0.0167 -> confirmed
+  planner: non-inferiority 5 points                    p = 0.0396 ; threshold 0.0250 -> not confirmed
+  sr alone, long files: non-inferiority 5 points       p = 0.1109 ; threshold 0.0500 -> not confirmed
+  whole file short -> long (exploration): correct->wrong 11, wrong->correct 1, McNemar p = 0.0063
+  whole file short -> long (confirmation): correct->wrong 12, wrong->correct 1, McNemar p = 0.0034
+  pooled: 23 against 2, p = 1.94e-05
+
+=== Pooled, 100 tasks, 2,000-token level: strict whole file 0.45, sr 0.53 | tests only whole file 0.56, sr 0.53 | intact whole file 0.76, sr 0.95 | actual damage whole file 18 (of which 8 pass the tests), sr 0
+  cost per solved task sr / whole file (w1): x0.62
+  cost per solved task sr / whole file (w5): x0.31
+  cost per solved task sr / whole file (w5 cache): x0.29

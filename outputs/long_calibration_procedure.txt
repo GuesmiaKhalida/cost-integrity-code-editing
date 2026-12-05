@@ -1,0 +1,150 @@
+=== Part 1: calibration by length level on the exploration half
+
+  14B | short + 1,000 + 2,000 tokens | 150 items
+    strict rule          w1       tau  1000 | short x1.43 -4 pts ; L1000 x0.76 +2 pts * ; L2000 x0.57 +12 pts *
+    strict rule          w5       tau  1000 | short x1.20 -4 pts ; L1000 x0.44 +2 pts * ; L2000 x0.29 +12 pts *
+    strict rule          w5 cache tau  1000 | short x1.13 -4 pts ; L1000 x0.39 +2 pts * ; L2000 x0.26 +12 pts *
+    strict rule+fallback w1       tau  1000 | short x1.26 +0 pts ; L1000 x0.75 +2 pts * ; L2000 x0.54 +16 pts *
+    strict rule+fallback w5       tau  1000 | short x1.11 +0 pts ; L1000 x0.45 +2 pts * ; L2000 x0.29 +16 pts *
+    strict rule+fallback w5 cache tau  1000 | short x1.02 +0 pts ; L1000 x0.39 +2 pts * ; L2000 x0.27 +16 pts *
+    tests  rule          w1       tau  2000 | short x1.43 -4 pts ; L1000 x0.83 -4 pts ; L2000 x0.74 -2 pts *
+    tests  rule          w5       tau  1000 | short x1.20 -4 pts ; L1000 x0.48 -4 pts * ; L2000 x0.37 -2 pts *
+    tests  rule          w5 cache tau  1000 | short x1.13 -4 pts ; L1000 x0.42 -4 pts * ; L2000 x0.34 -2 pts *
+    tests  rule+fallback w1       tau  1000 | short x1.26 +0 pts ; L1000 x0.80 -2 pts * ; L2000 x0.71 +2 pts *
+    tests  rule+fallback w5       tau  1000 | short x1.11 +0 pts ; L1000 x0.47 -2 pts * ; L2000 x0.38 +2 pts *
+    tests  rule+fallback w5 cache tau  1000 | short x1.02 +0 pts ; L1000 x0.42 -2 pts * ; L2000 x0.35 +2 pts *
+
+  14B | short + 2,000 tokens (data available when the threshold was fixed) | 100 items
+    strict rule          w1       tau  1000 | short x1.43 -4 pts ; L2000 x0.57 +12 pts *
+    strict rule          w5       tau  1000 | short x1.20 -4 pts ; L2000 x0.29 +12 pts *
+    strict rule          w5 cache tau  1000 | short x1.13 -4 pts ; L2000 x0.26 +12 pts *
+    strict rule+fallback w1       tau  1000 | short x1.26 +0 pts ; L2000 x0.54 +16 pts *
+    strict rule+fallback w5       tau  1000 | short x1.11 +0 pts ; L2000 x0.29 +16 pts *
+    strict rule+fallback w5 cache tau  1000 | short x1.02 +0 pts ; L2000 x0.27 +16 pts *
+    tests  rule          w1       tau  1000 | short x1.43 -4 pts ; L2000 x0.74 -2 pts *
+    tests  rule          w5       tau  1000 | short x1.20 -4 pts ; L2000 x0.37 -2 pts *
+    tests  rule          w5 cache tau  1000 | short x1.13 -4 pts ; L2000 x0.34 -2 pts *
+    tests  rule+fallback w1       tau  1000 | short x1.26 +0 pts ; L2000 x0.71 +2 pts *
+    tests  rule+fallback w5       tau  1000 | short x1.11 +0 pts ; L2000 x0.38 +2 pts *
+    tests  rule+fallback w5 cache tau  1000 | short x1.02 +0 pts ; L2000 x0.35 +2 pts *
+
+  7B | short + 2,000 tokens | 100 items
+    strict rule          w1       tau never | short x2.45 -18 pts ; L2000 x1.01 -8 pts
+    strict rule          w5       tau never | short x2.11 -18 pts ; L2000 x0.51 -8 pts
+    strict rule          w5 cache tau never | short x2.09 -18 pts ; L2000 x0.47 -8 pts
+    strict rule+fallback w1       tau never | short x1.67 -8 pts ; L2000 x0.96 -6 pts
+    strict rule+fallback w5       tau never | short x1.49 -8 pts ; L2000 x0.55 -6 pts
+    strict rule+fallback w5 cache tau never | short x1.39 -8 pts ; L2000 x0.50 -6 pts
+    tests  rule          w1       tau never | short x2.45 -18 pts ; L2000 x1.42 -24 pts
+    tests  rule          w5       tau never | short x2.11 -18 pts ; L2000 x0.72 -24 pts
+    tests  rule          w5 cache tau never | short x2.09 -18 pts ; L2000 x0.66 -24 pts
+    tests  rule+fallback w1       tau never | short x1.67 -8 pts ; L2000 x1.27 -20 pts
+    tests  rule+fallback w5       tau never | short x1.49 -8 pts ; L2000 x0.72 -20 pts
+    tests  rule+fallback w5 cache tau never | short x1.39 -8 pts ; L2000 x0.67 -20 pts
+
+  DeepSeek-6.7B | short + 2,000 tokens | 100 items
+    strict rule          w1       tau never | short x7.60 -28 pts ; L2000 x2.14 +2 pts
+    strict rule          w5       tau never | short x6.66 -28 pts ; L2000 x2.00 +2 pts
+    strict rule          w5 cache tau never | short x6.91 -28 pts ; L2000 x2.03 +2 pts
+    strict rule+fallback w1       tau never | short x1.93 +0 pts ; L2000 x1.99 +2 pts
+    strict rule+fallback w5       tau never | short x1.78 +0 pts ; L2000 x1.93 +2 pts
+    strict rule+fallback w5 cache tau never | short x1.68 +0 pts ; L2000 x1.88 +2 pts
+    tests  rule          w1       tau never | short x7.60 -28 pts ; L2000 x23.58 -20 pts
+    tests  rule          w5       tau never | short x6.66 -28 pts ; L2000 x21.95 -20 pts
+    tests  rule          w5 cache tau never | short x6.91 -28 pts ; L2000 x22.32 -20 pts
+    tests  rule+fallback w1       tau never | short x1.93 +0 pts ; L2000 x1.99 +0 pts
+    tests  rule+fallback w5       tau never | short x1.78 +0 pts ; L2000 x1.93 +0 pts
+    tests  rule+fallback w5 cache tau never | short x1.68 +0 pts ; L2000 x1.88 +0 pts
+    (* = the level favours search/replace: cost at most x0.80 and success at most 5 points lower)
+
+=== Part 2: calibrated thresholds applied unchanged to the confirmation half
+
+  14B | 150 items
+    strict rule          w1       tau  1000 | cost x0.79 [0.66 ; 0.93] | success 0.55 vs 0.53, difference +2.0 points [-5.3 ; +9.3]
+    strict rule          w5       tau  1000 | cost x0.47 [0.38 ; 0.58] | success 0.55 vs 0.53, difference +2.0 points [-5.3 ; +9.3]
+    strict rule          w5 cache tau  1000 | cost x0.43 [0.34 ; 0.54] | success 0.55 vs 0.53, difference +2.0 points [-5.3 ; +9.3]
+    strict rule+fallback w1       tau  1000 | cost x0.77 [0.66 ; 0.89] | success 0.56 vs 0.53, difference +2.7 points [-4.0 ; +9.3]
+    strict rule+fallback w5       tau  1000 | cost x0.49 [0.39 ; 0.59] | success 0.56 vs 0.53, difference +2.7 points [-4.0 ; +9.3]
+    strict rule+fallback w5 cache tau  1000 | cost x0.44 [0.35 ; 0.54] | success 0.56 vs 0.53, difference +2.7 points [-4.0 ; +9.3]
+    tests  rule          w1       tau  2000 | cost x0.88 [0.79 ; 0.97] | success 0.57 vs 0.57, difference -0.7 points [-5.3 ; +4.0]
+    tests  rule          w5       tau  1000 | cost x0.51 [0.41 ; 0.63] | success 0.55 vs 0.57, difference -2.0 points [-10.0 ; +6.7]
+    tests  rule          w5 cache tau  1000 | cost x0.46 [0.36 ; 0.58] | success 0.55 vs 0.57, difference -2.0 points [-10.0 ; +6.7]
+    tests  rule+fallback w1       tau  1000 | cost x0.82 [0.70 ; 0.94] | success 0.57 vs 0.57, difference -0.7 points [-7.3 ; +6.7]
+    tests  rule+fallback w5       tau  1000 | cost x0.52 [0.42 ; 0.62] | success 0.57 vs 0.57, difference -0.7 points [-7.3 ; +6.7]
+    tests  rule+fallback w5 cache tau  1000 | cost x0.47 [0.37 ; 0.57] | success 0.57 vs 0.57, difference -0.7 points [-7.3 ; +6.7]
+
+  7B | 100 items
+    strict rule          w1       tau never | identical to always rewriting (success 0.41)
+    strict rule          w5       tau never | identical to always rewriting (success 0.41)
+    strict rule          w5 cache tau never | identical to always rewriting (success 0.41)
+    strict rule+fallback w1       tau never | identical to always rewriting (success 0.41)
+    strict rule+fallback w5       tau never | identical to always rewriting (success 0.41)
+    strict rule+fallback w5 cache tau never | identical to always rewriting (success 0.41)
+    tests  rule          w1       tau never | identical to always rewriting (success 0.47)
+    tests  rule          w5       tau never | identical to always rewriting (success 0.47)
+    tests  rule          w5 cache tau never | identical to always rewriting (success 0.47)
+    tests  rule+fallback w1       tau never | identical to always rewriting (success 0.47)
+    tests  rule+fallback w5       tau never | identical to always rewriting (success 0.47)
+    tests  rule+fallback w5 cache tau never | identical to always rewriting (success 0.47)
+
+=== Part 3 (sensitivity): fine-grained sweep, lowest cost per solved task among thresholds losing at most 5 points
+
+  14B | exploration: 150 items
+    strict rule  w1       tau  1000 (plateau       1000) | exploration x0.73, success 0.63 vs 0.59
+                                        confirmation cost x0.79 [0.66 ; 0.93] | success 0.55 vs 0.53, difference +2.0 points [-5.3 ; +9.3]
+    strict rule  w5       tau   250 (plateau        250) | exploration x0.43, success 0.63 vs 0.59
+                                        confirmation cost x0.52 [0.39 ; 0.68] | success 0.50 vs 0.53, difference -3.3 points [-13.3 ; +6.0]
+    strict rule  w5 cache tau   250 (plateau        250) | exploration x0.39, success 0.63 vs 0.59
+                                        confirmation cost x0.46 [0.34 ; 0.63] | success 0.50 vs 0.53, difference -3.3 points [-13.3 ; +6.0]
+    tests  rule  w1       tau  1000 (plateau       1000) | exploration x0.81, success 0.63 vs 0.65
+                                        confirmation cost x0.85 [0.70 ; 1.01] | success 0.55 vs 0.57, difference -2.0 points [-10.0 ; +6.7]
+    tests  rule  w5       tau   250 (plateau        250) | exploration x0.48, success 0.63 vs 0.65
+                                        confirmation cost x0.55 [0.42 ; 0.74] | success 0.50 vs 0.57, difference -7.3 points [-17.3 ; +3.3]
+    tests  rule  w5 cache tau   250 (plateau        250) | exploration x0.43, success 0.63 vs 0.65
+                                        confirmation cost x0.50 [0.37 ; 0.68] | success 0.50 vs 0.57, difference -7.3 points [-17.3 ; +3.3]
+
+  7B | exploration: 100 items
+    strict rule  w1       tau  2000 (plateau       2000) | exploration x0.87, success 0.42 vs 0.46
+                                        confirmation cost x0.95 [0.76 ; 1.17] | success 0.40 vs 0.41, difference -1.0 points [-8.0 ; +6.0]
+    strict rule  w5       tau  2000 (plateau       2000) | exploration x0.55, success 0.42 vs 0.46
+                                        confirmation cost x0.59 [0.46 ; 0.75] | success 0.40 vs 0.41, difference -1.0 points [-8.0 ; +6.0]
+    strict rule  w5 cache tau  2000 (plateau       2000) | exploration x0.50, success 0.42 vs 0.46
+                                        confirmation cost x0.56 [0.43 ; 0.71] | success 0.40 vs 0.41, difference -1.0 points [-8.0 ; +6.0]
+    tests  rule  w1       tau  2250 (plateau       2250) | exploration x1.00, success 0.51 vs 0.55
+                                        confirmation cost x1.04 [0.93 ; 1.19] | success 0.43 vs 0.47, difference -4.0 points [-8.0 ; -1.0]
+    tests  rule  w5       tau  2250 (plateau       2250) | exploration x0.88, success 0.51 vs 0.55
+                                        confirmation cost x0.89 [0.77 ; 1.02] | success 0.43 vs 0.47, difference -4.0 points [-8.0 ; -1.0]
+    tests  rule  w5 cache tau  2250 (plateau       2250) | exploration x0.86, success 0.51 vs 0.55
+                                        confirmation cost x0.87 [0.75 ; 1.01] | success 0.43 vs 0.47, difference -4.0 points [-8.0 ; -1.0]
+
+  DeepSeek-6.7B | exploration: 100 items
+    strict rule  w1       tau never (plateau      never) | exploration x1.00, success 0.20 vs 0.20
+    strict rule  w5       tau never (plateau      never) | exploration x1.00, success 0.20 vs 0.20
+    strict rule  w5 cache tau never (plateau      never) | exploration x1.00, success 0.20 vs 0.20
+    tests  rule  w1       tau never (plateau      never) | exploration x1.00, success 0.31 vs 0.31
+    tests  rule  w5       tau never (plateau      never) | exploration x1.00, success 0.31 vs 0.31
+    tests  rule  w5 cache tau never (plateau      never) | exploration x1.00, success 0.31 vs 0.31
+
+  Granite-8B | exploration: 100 items
+    strict rule  w1       tau  1000 (plateau  1000-1750) | exploration x0.83, success 0.49 vs 0.42
+    strict rule  w5       tau  1000 (plateau  1000-1750) | exploration x0.50, success 0.49 vs 0.42
+    strict rule  w5 cache tau  1000 (plateau  1000-1750) | exploration x0.47, success 0.49 vs 0.42
+    tests  rule  w1       tau  2500 (plateau       2500) | exploration x0.96, success 0.54 vs 0.53
+    tests  rule  w5       tau  1000 (plateau  1000-1750) | exploration x0.63, success 0.49 vs 0.53
+    tests  rule  w5 cache tau  1000 (plateau  1000-1750) | exploration x0.59, success 0.49 vs 0.53
+
+  Seed-Coder-8B | exploration: 100 items
+    strict rule  w1       tau  1250 (plateau  1250-2000) | exploration x0.65, success 0.61 vs 0.55
+    strict rule  w5       tau     0 (plateau          0) | exploration x0.37, success 0.59 vs 0.55
+    strict rule  w5 cache tau     0 (plateau          0) | exploration x0.32, success 0.59 vs 0.55
+    tests  rule  w1       tau  1250 (plateau  1250-2000) | exploration x0.72, success 0.62 vs 0.62
+    tests  rule  w5       tau     0 (plateau          0) | exploration x0.41, success 0.60 vs 0.62
+    tests  rule  w5 cache tau     0 (plateau          0) | exploration x0.35, success 0.60 vs 0.62
+
+  Mellum2-12B | exploration: 100 items
+    strict rule  w1       tau   500 (plateau        500) | exploration x0.60, success 0.57 vs 0.39
+    strict rule  w5       tau   500 (plateau        500) | exploration x0.39, success 0.57 vs 0.39
+    strict rule  w5 cache tau   250 (plateau        250) | exploration x0.36, success 0.56 vs 0.39
+    tests  rule  w1       tau   500 (plateau        500) | exploration x0.80, success 0.57 vs 0.52
+    tests  rule  w5       tau   500 (plateau        500) | exploration x0.51, success 0.57 vs 0.52
+    tests  rule  w5 cache tau   250 (plateau        250) | exploration x0.48, success 0.56 vs 0.52

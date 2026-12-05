@@ -1,0 +1,12 @@
+
+=== 7B: by file size (tokens) ===
+  [   0,  150) n= 54 | pass whole 0.63 sr 0.48 (sr applied 0.83) | output whole  128 sr  122 | TPR sr/whole (w=5, cache) 3.17
+  [ 150,  300) n= 72 | pass whole 0.54 sr 0.25 (sr applied 0.69) | output whole  264 sr  211 | TPR sr/whole (w=5, cache) 3.46
+  [ 300,  600) n= 50 | pass whole 0.42 sr 0.20 (sr applied 0.70) | output whole  520 sr  264 | TPR sr/whole (w=5, cache) 2.19
+  [ 600,  max) n= 26 | pass whole 0.23 sr 0.04 (sr applied 0.73) | output whole  945 sr  247 | TPR sr/whole (w=5, cache) 5.67
+
+=== 14B (4 bits): by file size (tokens) ===
+  [   0,  150) n= 54 | pass whole 0.67 sr 0.61 (sr applied 0.94) | output whole  141 sr  129 | TPR sr/whole (w=5, cache) 1.27
+  [ 150,  300) n= 72 | pass whole 0.58 sr 0.47 (sr applied 1.00) | output whole  264 sr  245 | TPR sr/whole (w=5, cache) 1.32
+  [ 300,  600) n= 50 | pass whole 0.60 sr 0.44 (sr applied 0.88) | output whole  540 sr  341 | TPR sr/whole (w=5, cache) 1.32
+  [ 600,  max) n= 26 | pass whole 0.42 sr 0.35 (sr applied 0.96) | output whole  972 sr  366 | TPR sr/whole (w=5, cache) 0.62

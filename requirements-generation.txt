@@ -1,0 +1,8 @@
+# Generation on GPU (archived runs: Python 3.13, torch 2.11.0, transformers 5.20.2, datasets 4.8.5)
+-r requirements.txt
+torch
+transformers
+accelerate
+bitsandbytes
+datasets
+nbformat

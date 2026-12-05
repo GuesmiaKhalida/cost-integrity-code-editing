@@ -1,0 +1,22 @@
+model,fmt,applied,check_only,strict,intact,damaged,deletions,damaged_passing_check,measure,value,whole_only,sr_only,p,threshold,rejected,more_intact,confirmed
+seed-coder-8b-16bit,whole,1.0,0.8928571428571429,0.75,23.0,5.0,1.0,4.0,,,,,,,,,
+seed-coder-8b-16bit,sr,0.6428571428571429,0.17857142857142858,0.17857142857142858,17.0,1.0,0.0,0.0,,,,,,,,,
+seed-coder-8b-16bit,,,,,,,,,cost ratio w1,5.011145245325799,,,,,,,
+seed-coder-8b-16bit,,,,,,,,,cost ratio w5,3.227279078545911,,,,,,,
+seed-coder-8b-16bit,,,,,,,,,cost ratio w5 cache,3.144649338863017,,,,,,,
+seed-coder-8b-16bit,,,,,,,,,H-real-integrity,,9.0,3.0,0.14599609375,,,,
+qwen2.5-coder-14b-4bit,whole,1.0,0.8571428571428571,0.8214285714285714,27.0,1.0,0.0,1.0,,,,,,,,,
+qwen2.5-coder-14b-4bit,sr,0.5,0.14285714285714285,0.14285714285714285,11.0,3.0,0.0,0.0,,,,,,,,,
+qwen2.5-coder-14b-4bit,,,,,,,,,cost ratio w1,7.548926721682805,,,,,,,
+qwen2.5-coder-14b-4bit,,,,,,,,,cost ratio w5,4.88444110349468,,,,,,,
+qwen2.5-coder-14b-4bit,,,,,,,,,cost ratio w5 cache,4.782823694432457,,,,,,,
+qwen2.5-coder-14b-4bit,,,,,,,,,H-real-integrity,,17.0,1.0,0.00014495849609375,,,,
+mellum2-12b-a2.5b-16bit,whole,0.9285714285714286,0.7857142857142857,0.5714285714285714,17.0,9.0,5.0,6.0,,,,,,,,,
+mellum2-12b-a2.5b-16bit,sr,0.7142857142857143,0.17857142857142858,0.17857142857142858,19.0,1.0,0.0,0.0,,,,,,,,,
+mellum2-12b-a2.5b-16bit,,,,,,,,,cost ratio w1,2.94664123051969,,,,,,,
+mellum2-12b-a2.5b-16bit,,,,,,,,,cost ratio w5,1.9095736322764414,,,,,,,
+mellum2-12b-a2.5b-16bit,,,,,,,,,cost ratio w5 cache,1.8467025727331492,,,,,,,
+mellum2-12b-a2.5b-16bit,,,,,,,,,H-real-integrity,,4.0,6.0,0.75390625,,,,
+qwen2.5-coder-14b-4bit,,,,,,,,,Holm,,,,0.00014495849609375,0.016666666666666666,True,rewrite,False
+seed-coder-8b-16bit,,,,,,,,,Holm,,,,0.14599609375,0.025,False,rewrite,False
+mellum2-12b-a2.5b-16bit,,,,,,,,,Holm,,,,0.75390625,0.05,False,search/replace,False

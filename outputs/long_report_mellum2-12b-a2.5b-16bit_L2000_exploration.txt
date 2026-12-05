@@ -1,0 +1,18 @@
+=== long_mellum2-12b-a2.5b-16bit_L2000_exploration
+  whole    strict 0.14 | tolerant 0.20 | tests 0.40 | intact 0.32 | applied 0.98 | output 2086
+  sr       strict 0.50 | tolerant 0.50 | tests 0.50 | intact 0.86 | applied 0.88 | output 503
+  difference strict   sr - whole +36 points [+24 ; +50] ; McNemar 0 / 18, p = 0.000
+  difference tolerant sr - whole +30 points [+18 ; +44] ; McNemar 0 / 15, p = 0.000
+  difference tests    sr - whole +10 points [-4 ; +24] ; McNemar 4 / 9, p = 0.267
+  cost sr / whole (w1): x0.24 [nan ; nan]
+  cost sr / whole (w5): x0.14 [nan ; nan]
+  cost sr / whole (w5 cache): x0.13 [nan ; nan]
+  integrity: whole only intact 1, sr only 28, p = 0.0000 | sr applied (44): 1 / 28, p = 0.0000
+  whole    {'deletion': 20, 'change': 8, 'intact': 16, 'not applied': 1, 'form/order': 5} | actual damage 28, of which passing the tests 10
+  sr       {'intact': 43, 'not applied': 6, 'change': 1} | actual damage 1, of which passing the tests 0
+  cascade without retry (w1): success 0.50, cost x0.23
+  cascade without retry (w5): success 0.50, cost x0.13
+  cascade without retry (w5 cache): success 0.50, cost x0.12
+  sr retries: 8, solved 1 ; first-attempt errors: {'not_found': 5, 'no_blocks': 2, 'truncated': 1}
+  whole    short 0.64 -> long 0.14 | correct->wrong 26, wrong->correct 1, p = 0.0000
+  sr       short 0.54 -> long 0.50 | correct->wrong 6, wrong->correct 4, p = 0.7539

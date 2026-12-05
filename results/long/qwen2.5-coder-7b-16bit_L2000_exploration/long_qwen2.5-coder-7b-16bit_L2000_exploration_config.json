@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-16 09:49:27",
+  "model": {
+    "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "gpu_memory_gib_after_load": {
+      "cuda:0": 7.09,
+      "cuda:1": 7.09
+    },
+    "dtype": "float16",
+    "load_4bit": false,
+    "device_map": "auto",
+    "batch_size": 8,
+    "decoding": "greedy",
+    "repetition_penalty": 1.0,
+    "eos_ids": [
+      151643,
+      151645
+    ],
+    "chat_template_sha": "cd8e9439f057"
+  },
+  "dataset_sha256": "23af322c1c34425c7d53c258381edca030aa74710a21efe169825a4db1975e0a",
+  "levels": [
+    2000
+  ],
+  "styles": [
+    "descriptive"
+  ],
+  "shard": "exploration",
+  "split_fingerprint": "4725b7356fff9456",
+  "longfiles": "0.2",
+  "generations_from_cache": 8,
+  "final_batch_size": 8,
+  "n_problems": 50,
+  "excluded": {},
+  "settings": {
+    "max_retries": 1,
+    "max_new_tokens": {
+      "whole": 4096,
+      "sr": 2048
+    },
+    "apply_mode": "lenient",
+    "test_timeout": 60,
+    "main_metric": "passed_strict = tests passed and surrounding code intact"
+  },
+  "runs": {
+    "whole": {
+      "fmt": "whole",
+      "rounds": [
+        {
+          "attempt": 0,
+          "n": 50,
+          "n_ok": 50,
+          "seconds": 3540.5,
+          "output_tokens": 100538
+        }
+      ],
+      "max_retries": 1,
+      "max_new_tokens": 4096,
+      "apply_mode": "lenient",
+      "test_timeout": 60,
+      "generation_seconds": 3540.5
+    },
+    "sr": {
+      "fmt": "sr",
+      "rounds": [
+        {
+          "attempt": 0,
+          "n": 50,
+          "n_ok": 44,
+          "seconds": 917.9,
+          "output_tokens": 14153
+        },
+        {
+          "attempt": 1,
+          "n": 6,
+          "n_ok": 0,
+          "seconds": 245.9,
+          "output_tokens": 3253
+        }
+      ],
+      "max_retries": 1,
+      "max_new_tokens": 2048,
+      "apply_mode": "lenient",
+      "test_timeout": 60,
+      "generation_seconds": 1163.8
+    }
+  },
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "editfmt": "0.3.0",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "datasets": "4.8.5",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "gpus": [
+      "Tesla T4",
+      "Tesla T4"
+    ]
+  }
+}

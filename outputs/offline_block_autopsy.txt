@@ -1,0 +1,35 @@
+
+=== 7B | exploration: 100 problems, 77 applied by both ; pairs sr wrong / whole correct, all regions touched: 8 (of which 7 reproduced locally)
+  type (a) 0  | type (b) 7  | share of (a) 0%
+  graft of the missing regions: 0/0 pairs (a) become correct (0 grafts impossible)
+  extra regions of the whole file outside the reference: 0 / 0
+  (b) with extra regions on the sr side: 1/7
+   (b) 26_kl_divergence::descriptive
+   (b) 2_cov_corr::lazy
+   (b) 31_bookkeeping::descriptive
+   (b) 31_bookkeeping::lazy
+   (b) 34_oop_refactor::descriptive
+   (b) 34_oop_refactor::lazy
+   (b) 97_nash_equilibrium::descriptive
+
+=== 7B | all: 202 problems, 149 applied by both ; pairs sr wrong / whole correct, all regions touched: 13 (of which 12 reproduced locally)
+  type (a) 0  | type (b) 12  | share of (a) 0%
+  graft of the missing regions: 0/0 pairs (a) become correct (0 grafts impossible)
+  extra regions of the whole file outside the reference: 0 / 0
+  (b) with extra regions on the sr side: 2/12
+
+=== 14B | exploration: 100 problems, 97 applied by both ; pairs sr wrong / whole correct, all regions touched: 5 (of which 4 reproduced locally)
+  type (a) 0  | type (b) 4  | share of (a) 0%
+  graft of the missing regions: 0/0 pairs (a) become correct (0 grafts impossible)
+  extra regions of the whole file outside the reference: 0 / 0
+  (b) with extra regions on the sr side: 0/4
+   (b) 101_house_prices::descriptive
+   (b) 101_house_prices::lazy
+   (b) 34_oop_refactor::descriptive
+   (b) 87_documentation::descriptive
+
+=== 14B | all: 202 problems, 192 applied by both ; pairs sr wrong / whole correct, all regions touched: 9 (of which 8 reproduced locally)
+  type (a) 0  | type (b) 8  | share of (a) 0%
+  graft of the missing regions: 0/0 pairs (a) become correct (0 grafts impossible)
+  extra regions of the whole file outside the reference: 0 / 0
+  (b) with extra regions on the sr side: 3/8

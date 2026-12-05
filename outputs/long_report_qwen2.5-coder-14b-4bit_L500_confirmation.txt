@@ -1,0 +1,18 @@
+=== long_qwen2.5-coder-14b-4bit_L500_confirmation
+  whole    strict 0.58 | tolerant 0.60 | tests 0.62 | intact 0.88 | applied 1.00 | output 839
+  sr       strict 0.46 | tolerant 0.46 | tests 0.46 | intact 0.94 | applied 0.96 | output 309
+  difference strict   sr - whole -12 points [-26 ; +2] ; McNemar 10 / 4, p = 0.180
+  difference tolerant sr - whole -14 points [-28 ; +0] ; McNemar 10 / 3, p = 0.092
+  difference tests    sr - whole -16 points [-30 ; -2] ; McNemar 11 / 3, p = 0.057
+  cost sr / whole (w1): x1.19 [0.87 ; 1.68]
+  cost sr / whole (w5): x0.75 [0.54 ; 1.06]
+  cost sr / whole (w5 cache): x0.66 [0.46 ; 0.97]
+  integrity: whole only intact 3, sr only 6, p = 0.5078 | sr applied (48): 1 / 6, p = 0.1250
+  whole    {'intact': 44, 'form/order': 4, 'change': 1, 'deletion': 1} | actual damage 2, of which passing the tests 1
+  sr       {'intact': 47, 'not applied': 2, 'form/order': 1} | actual damage 0, of which passing the tests 0
+  cascade without retry (w1): success 0.50, cost x1.08
+  cascade without retry (w5): success 0.50, cost x0.72
+  cascade without retry (w5 cache): success 0.50, cost x0.63
+  sr retries: 4, solved 2 ; first-attempt errors: {'not_unique': 1, 'not_found': 3}
+  whole    short 0.66 -> long 0.58 | correct->wrong 6, wrong->correct 2, p = 0.2891
+  sr       short 0.46 -> long 0.46 | correct->wrong 4, wrong->correct 4, p = 1.0000

@@ -1,0 +1,41 @@
+
+=== A. logged run (batch 8) versus repeated run (batch 4): 50 problems in both runs
+  identical first-attempt generations: {'whole': '50/50', 'sr': '49/50'}
+  whole_strict                   22 ->       22
+  whole_tests                    26 ->       26
+  whole_intact                   38 ->       38
+  whole_applied_first            50 ->       50
+  whole_deletions                 5 ->        5
+  sr_strict                      24 ->       24
+  sr_tests                       24 ->       24
+  sr_intact                      47 ->       47
+  sr_applied_first               47 ->       47
+  sr_deletions                    0 ->        0
+  integrity_sr_only              10 ->       10
+  integrity_whole_only            1 ->        1
+  integrity_p                0.0117 ->   0.0117
+  cost_ratio_w1               0.676 ->    0.676
+  cost_ratio_w5               0.347 ->    0.347
+  strict success of whole, reference only 0, sensitivity only 0, exact McNemar p = 1.000
+  strict success of sr, reference only 0, sensitivity only 0, exact McNemar p = 1.000
+  reading fixed in advance: directions of the format comparisons the same in both runs (reproduced)
+
+=== B. frozen prompt versus adapted prompt: 50 problems in both runs
+  identical first-attempt generations: {'whole': '1/50', 'sr': '1/50'}
+  whole_strict                    0 ->        5
+  whole_tests                    11 ->       20
+  whole_intact                    0 ->        8
+  whole_applied_first            49 ->       50
+  whole_deletions                50 ->       37
+  sr_strict                       1 ->        9
+  sr_tests                        1 ->        9
+  sr_intact                       3 ->       23
+  sr_applied_first                2 ->       19
+  sr_deletions                    0 ->        0
+  integrity_sr_only               3 ->       20
+  integrity_whole_only            0 ->        5
+  integrity_p                  0.25 ->   0.0041
+  cost_ratio_w1                None ->    0.825
+  cost_ratio_w5                None ->    0.535
+  strict success of whole, reference only 0, sensitivity only 5, exact McNemar p = 0.062
+  strict success of sr, reference only 1, sensitivity only 9, exact McNemar p = 0.021

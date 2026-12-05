@@ -1,0 +1,32 @@
+=== seed-coder-8b-16bit: 28 tasks, file 3016 tokens (median), 808 to 4588
+  whole applied 1.00 | check only 0.89 | strict 0.75 | intact 23/28 | damaged 5 (massive deletions 1; passing the check 4) | output 2761 tokens
+  sr    applied 0.64 | check only 0.18 | strict 0.18 | intact 17/28 | damaged 1 (massive deletions 0; passing the check 0) | output 1476 tokens
+  cost per solved task, search/replace / rewrite (w1): x5.01
+  cost per solved task, search/replace / rewrite (w5): x3.23
+  cost per solved task, search/replace / rewrite (w5 cache): x3.14
+  first-attempt errors of search/replace: {'truncated': 3, 'not_found': 6, 'not_unique': 1, 'syntax_error': 2}
+  guard G1 on whole-file answers: massive deletions flagged 0/1, intact answers flagged 0/23
+  H-real-integrity: whole only intact 9, search/replace only 3, McNemar p = 0.1460
+=== qwen2.5-coder-14b-4bit: 28 tasks, file 2615 tokens (median), 710 to 3958
+  whole applied 1.00 | check only 0.86 | strict 0.82 | intact 27/28 | damaged 1 (massive deletions 0; passing the check 1) | output 2474 tokens
+  sr    applied 0.50 | check only 0.14 | strict 0.14 | intact 11/28 | damaged 3 (massive deletions 0; passing the check 0) | output 1476 tokens
+  cost per solved task, search/replace / rewrite (w1): x7.55
+  cost per solved task, search/replace / rewrite (w5): x4.88
+  cost per solved task, search/replace / rewrite (w5 cache): x4.78
+  first-attempt errors of search/replace: {'not_found': 10, 'not_unique': 2, 'malformed': 1, 'syntax_error': 2}
+  guard G1 on whole-file answers: massive deletions flagged 0/0, intact answers flagged 0/27
+  H-real-integrity: whole only intact 17, search/replace only 1, McNemar p = 0.0001
+=== mellum2-12b-a2.5b-16bit: 28 tasks, file 3208 tokens (median), 883 to 5048
+  whole applied 0.93 | check only 0.79 | strict 0.57 | intact 17/28 | damaged 9 (massive deletions 5; passing the check 6) | output 3222 tokens
+  sr    applied 0.71 | check only 0.18 | strict 0.18 | intact 19/28 | damaged 1 (massive deletions 0; passing the check 0) | output 1295 tokens
+  cost per solved task, search/replace / rewrite (w1): x2.95
+  cost per solved task, search/replace / rewrite (w5): x1.91
+  cost per solved task, search/replace / rewrite (w5 cache): x1.85
+  first-attempt errors of search/replace: {'not_found': 7, 'not_unique': 1, 'truncated': 2}
+  guard G1 on whole-file answers: massive deletions flagged 3/5, intact answers flagged 0/17
+  H-real-integrity: whole only intact 4, search/replace only 6, McNemar p = 0.7539
+
+=== H-real-integrity with Holm's correction across the 3 model(s) run
+  qwen2.5-coder-14b-4bit       p = 0.0001 ; Holm threshold 0.0167 -> H0 rejected in the opposite direction (rewriting keeps more files intact) -> not confirmed
+  seed-coder-8b-16bit          p = 0.1460 ; Holm threshold 0.0250 -> H0 not rejected -> not confirmed
+  mellum2-12b-a2.5b-16bit      p = 0.7539 ; Holm threshold 0.0500 -> H0 not rejected -> not confirmed

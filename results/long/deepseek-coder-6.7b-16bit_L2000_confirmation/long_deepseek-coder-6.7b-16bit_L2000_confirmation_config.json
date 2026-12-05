@@ -1,0 +1,111 @@
+{
+  "date": "2026-11-24 06:11:25",
+  "model": {
+    "model_id": "deepseek-ai/deepseek-coder-6.7b-instruct",
+    "model_revision": "e5d64addd26a6a1db0f9b863abf6ee3141936807",
+    "gpu_memory_gib_after_load": {
+      "cuda:0": 6.28,
+      "cuda:1": 6.28
+    },
+    "dtype": "float16",
+    "load_4bit": false,
+    "device_map": "auto",
+    "batch_size": 4,
+    "decoding": "greedy",
+    "repetition_penalty": 1.0,
+    "eos_ids": [
+      32021
+    ],
+    "chat_template_sha": "993c0af704ba"
+  },
+  "dataset_sha256": "23af322c1c34425c7d53c258381edca030aa74710a21efe169825a4db1975e0a",
+  "levels": [
+    2000
+  ],
+  "styles": [
+    "descriptive"
+  ],
+  "shard": "confirmation",
+  "split_fingerprint": "4725b7356fff9456",
+  "longfiles": "0.3",
+  "generations_from_cache": 13,
+  "final_batch_size": 2,
+  "sdpa_gqa_patch": "applied",
+  "single_prompt_oom_failures": 0,
+  "n_problems": 50,
+  "excluded": {},
+  "settings": {
+    "max_retries": 1,
+    "max_new_tokens": {
+      "whole": 4096,
+      "sr": 2048
+    },
+    "apply_mode": "lenient",
+    "test_timeout": 60,
+    "main_metric": "passed_strict = tests passed and surrounding code intact"
+  },
+  "runs": {
+    "whole": {
+      "fmt": "whole",
+      "rounds": [
+        {
+          "attempt": 0,
+          "n": 50,
+          "n_ok": 49,
+          "seconds": 1861.5,
+          "output_tokens": 23261
+        },
+        {
+          "attempt": 1,
+          "n": 1,
+          "n_ok": 1,
+          "seconds": 0.0,
+          "output_tokens": 394
+        }
+      ],
+      "max_retries": 1,
+      "max_new_tokens": 4096,
+      "apply_mode": "lenient",
+      "test_timeout": 60,
+      "generation_seconds": 1861.5
+    },
+    "sr": {
+      "fmt": "sr",
+      "rounds": [
+        {
+          "attempt": 0,
+          "n": 50,
+          "n_ok": 2,
+          "seconds": 1470.3,
+          "output_tokens": 19586
+        },
+        {
+          "attempt": 1,
+          "n": 48,
+          "n_ok": 1,
+          "seconds": 1585.9,
+          "output_tokens": 19813
+        }
+      ],
+      "max_retries": 1,
+      "max_new_tokens": 2048,
+      "apply_mode": "lenient",
+      "test_timeout": 60,
+      "generation_seconds": 3056.2
+    }
+  },
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "editfmt": "0.3.0",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "datasets": "4.8.5",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "gpus": [
+      "Tesla T4",
+      "Tesla T4"
+    ]
+  }
+}

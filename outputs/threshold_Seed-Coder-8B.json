@@ -1,0 +1,225 @@
+{
+  "model": "Seed-Coder-8B",
+  "frozen_setting": "strict, w = 1, logged retry",
+  "threshold": "1250",
+  "levels": [
+    {
+      "level": "short",
+      "ratio": 1.1514,
+      "diff": -0.04,
+      "favours": false
+    },
+    {
+      "level": "L2000",
+      "ratio": 0.5162,
+      "diff": 0.12,
+      "favours": true
+    }
+  ],
+  "information": {
+    "strict, w1, retry": {
+      "threshold": "1250",
+      "levels": [
+        {
+          "level": "short",
+          "ratio": 1.1514,
+          "diff": -0.04,
+          "favours": false
+        },
+        {
+          "level": "L2000",
+          "ratio": 0.5162,
+          "diff": 0.12,
+          "favours": true
+        }
+      ]
+    },
+    "strict, w5, retry": {
+      "threshold": "1250",
+      "levels": [
+        {
+          "level": "short",
+          "ratio": 0.8885,
+          "diff": -0.04,
+          "favours": false
+        },
+        {
+          "level": "L2000",
+          "ratio": 0.2472,
+          "diff": 0.12,
+          "favours": true
+        }
+      ]
+    },
+    "strict, w5 cache, retry": {
+      "threshold": "0",
+      "levels": [
+        {
+          "level": "short",
+          "ratio": 0.7639,
+          "diff": -0.04,
+          "favours": true
+        },
+        {
+          "level": "L2000",
+          "ratio": 0.2196,
+          "diff": 0.12,
+          "favours": true
+        }
+      ]
+    },
+    "strict, w1, fallback": {
+      "threshold": "1250",
+      "levels": [
+        {
+          "level": "short",
+          "ratio": 1.1514,
+          "diff": -0.04,
+          "favours": false
+        },
+        {
+          "level": "L2000",
+          "ratio": 0.5162,
+          "diff": 0.12,
+          "favours": true
+        }
+      ]
+    },
+    "strict, w5, fallback": {
+      "threshold": "1250",
+      "levels": [
+        {
+          "level": "short",
+          "ratio": 0.8885,
+          "diff": -0.04,
+          "favours": false
+        },
+        {
+          "level": "L2000",
+          "ratio": 0.2472,
+          "diff": 0.12,
+          "favours": true
+        }
+      ]
+    },
+    "strict, w5 cache, fallback": {
+      "threshold": "0",
+      "levels": [
+        {
+          "level": "short",
+          "ratio": 0.7639,
+          "diff": -0.04,
+          "favours": true
+        },
+        {
+          "level": "L2000",
+          "ratio": 0.2196,
+          "diff": 0.12,
+          "favours": true
+        }
+      ]
+    },
+    "tests, w1, retry": {
+      "threshold": "1250",
+      "levels": [
+        {
+          "level": "short",
+          "ratio": 1.1514,
+          "diff": -0.04,
+          "favours": false
+        },
+        {
+          "level": "L2000",
+          "ratio": 0.6509,
+          "diff": 0.0,
+          "favours": true
+        }
+      ]
+    },
+    "tests, w5, retry": {
+      "threshold": "1250",
+      "levels": [
+        {
+          "level": "short",
+          "ratio": 0.8885,
+          "diff": -0.04,
+          "favours": false
+        },
+        {
+          "level": "L2000",
+          "ratio": 0.3116,
+          "diff": 0.0,
+          "favours": true
+        }
+      ]
+    },
+    "tests, w5 cache, retry": {
+      "threshold": "0",
+      "levels": [
+        {
+          "level": "short",
+          "ratio": 0.7639,
+          "diff": -0.04,
+          "favours": true
+        },
+        {
+          "level": "L2000",
+          "ratio": 0.2769,
+          "diff": 0.0,
+          "favours": true
+        }
+      ]
+    },
+    "tests, w1, fallback": {
+      "threshold": "1250",
+      "levels": [
+        {
+          "level": "short",
+          "ratio": 1.1514,
+          "diff": -0.04,
+          "favours": false
+        },
+        {
+          "level": "L2000",
+          "ratio": 0.6509,
+          "diff": 0.0,
+          "favours": true
+        }
+      ]
+    },
+    "tests, w5, fallback": {
+      "threshold": "1250",
+      "levels": [
+        {
+          "level": "short",
+          "ratio": 0.8885,
+          "diff": -0.04,
+          "favours": false
+        },
+        {
+          "level": "L2000",
+          "ratio": 0.3116,
+          "diff": 0.0,
+          "favours": true
+        }
+      ]
+    },
+    "tests, w5 cache, fallback": {
+      "threshold": "0",
+      "levels": [
+        {
+          "level": "short",
+          "ratio": 0.7639,
+          "diff": -0.04,
+          "favours": true
+        },
+        {
+          "level": "L2000",
+          "ratio": 0.2769,
+          "diff": 0.0,
+          "favours": true
+        }
+      ]
+    }
+  }
+}

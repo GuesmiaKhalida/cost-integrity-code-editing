@@ -1,0 +1,94 @@
+{
+  "date": "2026-11-13 17:28:16",
+  "model": {
+    "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "gpu_memory_gib_after_load": {
+      "cuda:0": 7.09,
+      "cuda:1": 7.09
+    },
+    "dtype": "float16",
+    "load_4bit": false,
+    "device_map": "auto",
+    "batch_size": 16,
+    "decoding": "greedy",
+    "repetition_penalty": 1.0,
+    "eos_ids": [
+      151643,
+      151645
+    ],
+    "chat_template_sha": "cd8e9439f057"
+  },
+  "dataset_fingerprint": "74648c91e66de425",
+  "dataset_revision": null,
+  "n_problems": 202,
+  "excluded_tasks": {
+    "47_merge_sort": "timing-dependent tests (outcome depends on machine load)",
+    "55_bm25": "timing-dependent tests (outcome depends on machine load)",
+    "60_unique_number": "timing-dependent tests (outcome depends on machine load)",
+    "78_llm_inference": "reference solution failed (fail, run 1/3): ModuleNotFoundError: No module named 'vllm'"
+  },
+  "settings": {
+    "max_retries": 1,
+    "max_new_tokens": 2048,
+    "apply_mode": "lenient",
+    "test_timeout": 60
+  },
+  "runs": {
+    "whole": {
+      "fmt": "whole",
+      "rounds": [
+        {
+          "attempt": 0,
+          "n": 202,
+          "n_ok": 202,
+          "seconds": 1624.3,
+          "output_tokens": 76487
+        }
+      ],
+      "max_retries": 1,
+      "max_new_tokens": 2048,
+      "apply_mode": "lenient",
+      "test_timeout": 60,
+      "generation_seconds": 1624.3
+    },
+    "sr": {
+      "fmt": "sr",
+      "rounds": [
+        {
+          "attempt": 0,
+          "n": 202,
+          "n_ok": 147,
+          "seconds": 3731.2,
+          "output_tokens": 55365
+        },
+        {
+          "attempt": 1,
+          "n": 55,
+          "n_ok": 2,
+          "seconds": 1270.5,
+          "output_tokens": 28811
+        }
+      ],
+      "max_retries": 1,
+      "max_new_tokens": 2048,
+      "apply_mode": "lenient",
+      "test_timeout": 60,
+      "generation_seconds": 5001.7
+    }
+  },
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "editfmt": "0.3.0",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "datasets": "4.8.5",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "gpus": [
+      "Tesla T4",
+      "Tesla T4"
+    ]
+  }
+}

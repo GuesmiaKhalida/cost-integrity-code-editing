@@ -1,0 +1,17 @@
+=== Confirmation set: 50 tasks x (short, 1,000, 2,000 tokens) = 150 items ; planner threshold 1000 tokens
+  short  routed to sr by the planner: 2/50 | success whole 0.66, sr 0.46, planner 0.66
+  L1000  routed to sr by the planner: 49/50 | success whole 0.50, sr 0.52, planner 0.52
+  L2000  routed to sr by the planner: 50/50 | success whole 0.44, sr 0.48, planner 0.48
+  all    success whole 0.53, sr 0.49, planner 0.55
+  cost per solved task, planner / whole (w1): x0.79 [0.67 ; 0.94]
+  cost per solved task, planner / whole (w5): x0.47 [0.38 ; 0.59]
+  cost per solved task, planner / whole (w5 cache): x0.43 [0.34 ; 0.55]
+  success difference planner - whole: +2.0 points [-5.3 ; +9.3], one-sided lower bound -4.0
+  long files, success difference sr - whole: +3.0 points [-8.0 ; +14.0], one-sided lower bound -6.0
+  long files, surrounding code intact: whole 82/100, sr 94/100 ; whole only 3, sr only 15
+
+=== Holm, four confirmatory hypotheses
+  H_cost: planner cheaper than the whole file (w=1)       p = 0.0039 ; threshold 0.0125 -> confirmed
+  H_integrity: whole file damages more (McNemar)          p = 0.0075 ; threshold 0.0167 -> confirmed
+  H_planner: planner non-inferior (5 points)              p = 0.0334 ; threshold 0.0250 -> not confirmed
+  H_sr_long: sr non-inferior on long files (5 points)     p = 0.0784 ; threshold 0.0500 -> not confirmed

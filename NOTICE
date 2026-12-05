@@ -1,0 +1,38 @@
+Third-party material in this repository
+=======================================
+
+CanItEdit
+---------
+data/canitedit/test-00000-of-00001.parquet is the test split of CanItEdit
+(F. Cassano et al., "Can It Edit? Evaluating the Ability of Large Language Models to Follow Code Editing
+Instructions", https://github.com/nuprl/CanItEdit, https://huggingface.co/datasets/nuprl/CanItEdit).
+data/canitedit_long.jsonl is derived from it (scripts/build_long.py): each record combines the code, instructions and
+tests of one CanItEdit task with code taken from other CanItEdit tasks.
+
+The dataset card on the Hugging Face Hub states the MIT licence. The GitHub repository carries a "BSD 3-Clause with
+Machine Learning Restriction" licence. The CanItEdit authors confirmed in writing (A. Guha, personal communication,
+14 November 2026) that this restriction does not apply and that the data may be used freely, including for this study
+and for the redistribution of the derived files.
+
+Aider
+-----
+The edit formats requested from the models (src/editfmt.py: SYSTEM, ONE_SHOT_SR, ONE_SHOT_WHOLE) adapt the
+"editblock" and "whole" formats of Aider (https://github.com/Aider-AI/aider, aider/coders/editblock_prompts.py),
+licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). The adaptation keeps the
+block markers and the structure of the instructions, restricted to a single file and to answers without prose.
+
+Aider's refactoring benchmark
+-----------------------------
+data/aider_refactor.jsonl is built by scripts/build_refactor.py from 28 tasks of Aider's refactoring benchmark
+(https://github.com/Aider-AI/refactor-benchmark, commit c90dfb67d829f4da2759955a69111fc5f3b0e0fd), distributed under
+the Apache License, Version 2.0. Each source file in it comes from an open-source project (for example Django, pandas,
+PyTorch, TensorFlow, Home Assistant, Ansible) and remains under the licence of that project; the files are included
+unchanged, as a separate data file. src/refactorfiles.py re-implements the benchmark's refactoring check from Aider's
+benchmark/refactor_tools.py (Apache License, Version 2.0).
+
+Models
+------
+The logs in results/ contain outputs generated with Qwen2.5-Coder-Instruct models (Qwen team, Alibaba Cloud) and
+DeepSeek-Coder-6.7B-Instruct (DeepSeek), Granite-4.1-8B (IBM), Seed-Coder-8B-Instruct (ByteDance Seed) and
+Mellum2-12B-A2.5B-Instruct (JetBrains).
+The licence of each model is given on its model card on the Hugging Face Hub.

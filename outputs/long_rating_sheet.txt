@@ -1,0 +1,7 @@
+fmt    class                                
+sr     deletion (10+ lines)                      1
+       form or order only                        1
+whole  changed neighbouring code (1-9 lines)    20
+       deletion (10+ lines)                     62
+       form or order only                       28
+population: 112 answers (whole 110, sr 2); sample 32

@@ -1,0 +1,24 @@
+=== CRITERIA (50 tasks, 2,000-token level)
+  whole file   strict success 0.46 | tests only 0.60 | surrounding code intact 0.76 | applied 1.00
+  sr           strict success 0.58 | tests only 0.58 | surrounding code intact 0.96 | applied 0.96
+  strict difference sr - whole file: +12 points [-2 ; +26] ; whole file only correct 5, sr only correct 11, exact McNemar p = 0.210
+  cost per solved task, sr / whole file (w1): 0.57 [0.41 ; 0.79]  (sr 6034, whole file 10586)
+  cost per solved task, sr / whole file (w5): 0.29 [0.20 ; 0.41]  (sr 8415, whole file 29275)
+  cost per solved task, sr / whole file (w5 cache): 0.26 [0.18 ; 0.37]  (sr 7388, whole file 28424)
+  B: whole file intact 76% [64% ; 88%] ; tests only - strict = 14 points
+
+=== Whole file: answers that do not keep the surrounding code
+                pid  tests finish  output/expected missing pieces  deleted pieces surrounding lines lost
+   101_house_prices  False   stop             0.20            4/4               4                204/210
+    110_integration  False   stop             0.99            2/6               0                  0/211
+  111_coprime_euler   True   stop             1.01           1/12               0                  0/236
+ 12_linkedlist_sort   True   stop             1.05           5/10               1                 16/262
+     13_maze_solver   True   stop             0.98            1/9               0                  1/157
+   26_kl_divergence   True   stop             0.04          12/12              11                228/229
+    34_oop_refactor   True   stop             0.99            3/7               2                  3/215
+   49_binary_search  False   stop             1.00           2/11               0                  1/192
+66_product_analysis  False   stop             0.99            1/8               0                  0/207
+      92_heron_area   True   stop             1.00            1/8               0                  1/194
+             94_knn  False   stop             0.09            8/8               8                195/202
+97_nash_equilibrium   True   stop             0.72            2/5               0                 68/146
+  sr: applied answers that touched the surrounding code: 0

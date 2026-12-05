@@ -1,0 +1,180 @@
+=== deepseek-coder-6.7b-16bit_L2000_confirmation
+  deletion                                         50
+  deletion, tests pass                             11
+  sr applied                                       3
+  sr applied not intact                            0
+  sr applied quoting surrounding code              0
+=== deepseek-coder-6.7b-16bit_L2000_exploration
+  change (other)                                   1
+  change (other), tests pass                       0
+  deletion                                         46
+  deletion, tests pass                             11
+  intact                                           2
+  not applied                                      1
+  sr applied                                       2
+  sr applied not intact                            0
+  sr applied quoting surrounding code              0
+=== granite-4.1-8b-16bit_L2000_confirmation
+  change (other)                                   2
+  change (other), tests pass                       0
+  change (own-task edit)                           1
+  change (own-task edit), tests pass               1
+  deletion                                         23
+  deletion, tests pass                             6
+  form or order                                    2
+  form or order, tests pass                        1
+  intact                                           22
+  sr applied                                       41
+  sr applied not intact                            0
+  sr applied quoting surrounding code              2
+=== granite-4.1-8b-16bit_L2000_exploration
+  change (other)                                   3
+  change (other), tests pass                       1
+  deletion                                         18
+  deletion, tests pass                             8
+  form or order                                    2
+  form or order, tests pass                        2
+  intact                                           27
+  sr applied                                       39
+  sr applied not intact                            0
+  sr applied quoting surrounding code              2
+=== mellum2-12b-a2.5b-16bit_L2000_confirmation
+  change (other)                                   1
+  change (other), tests pass                       1
+  change (own-task edit)                           2
+  change (own-task edit), tests pass               1
+  deletion                                         20
+  deletion, tests pass                             5
+  form or order                                    8
+  form or order, tests pass                        4
+  intact                                           19
+  sr applied                                       43
+  sr applied not intact                            0
+  sr applied quoting surrounding code              3
+=== mellum2-12b-a2.5b-16bit_L2000_exploration
+  change (other)                                   5
+  change (other), tests pass                       2
+  change (own-task edit)                           3
+  change (own-task edit), tests pass               2
+  deletion                                         20
+  deletion, tests pass                             6
+  form or order                                    5
+  form or order, tests pass                        3
+  intact                                           16
+  not applied                                      1
+  sr applied                                       44
+  sr applied not intact                            1
+  sr applied quoting surrounding code              2
+=== qwen2.5-coder-14b-4bit_L1000_confirmation
+  change (other)                                   3
+  change (other), tests pass                       1
+  change (own-task edit)                           1
+  change (own-task edit), tests pass               1
+  form or order                                    2
+  form or order, tests pass                        0
+  intact                                           44
+  sr applied                                       47
+  sr applied not intact                            0
+  sr applied quoting surrounding code              1
+=== qwen2.5-coder-14b-4bit_L1000_exploration
+  change (other)                                   1
+  change (other), tests pass                       0
+  form or order                                    3
+  form or order, tests pass                        3
+  intact                                           46
+  sr applied                                       50
+  sr applied not intact                            2
+  sr applied quoting surrounding code              4
+=== qwen2.5-coder-14b-4bit_L2000_confirmation
+  change (other)                                   3
+  change (other), tests pass                       0
+  change (own-task edit)                           2
+  change (own-task edit), tests pass               1
+  deletion                                         5
+  deletion, tests pass                             2
+  form or order                                    2
+  form or order, tests pass                        1
+  intact                                           38
+  sr applied                                       47
+  sr applied not intact                            0
+  sr applied quoting surrounding code              1
+=== qwen2.5-coder-14b-4bit_L2000_exploration
+  change (other)                                   2
+  change (other), tests pass                       2
+  change (own-task edit)                           2
+  change (own-task edit), tests pass               1
+  deletion                                         4
+  deletion, tests pass                             2
+  form or order                                    4
+  form or order, tests pass                        2
+  intact                                           38
+  sr applied                                       48
+  sr applied not intact                            0
+  sr applied quoting surrounding code              2
+=== qwen2.5-coder-14b-4bit_L500_confirmation
+  change (other)                                   1
+  change (other), tests pass                       0
+  deletion                                         1
+  deletion, tests pass                             1
+  form or order                                    3
+  form or order (mid-file imports moved)           1
+  form or order (mid-file imports moved), tests pass 0
+  form or order, tests pass                        1
+  intact                                           44
+  sr applied                                       48
+  sr applied not intact                            1
+  sr applied quoting surrounding code              3
+=== qwen2.5-coder-14b-4bit_L500_exploration
+  form or order                                    2
+  form or order, tests pass                        2
+  intact                                           48
+  sr applied                                       48
+  sr applied not intact                            1
+  sr applied quoting surrounding code              2
+=== qwen2.5-coder-7b-16bit_L2000_confirmation
+  change (own-task edit)                           3
+  change (own-task edit), tests pass               2
+  deletion                                         10
+  deletion, tests pass                             2
+  form or order                                    4
+  form or order, tests pass                        2
+  intact                                           32
+  not applied                                      1
+  sr applied                                       34
+  sr applied not intact                            0
+  sr applied quoting surrounding code              3
+=== qwen2.5-coder-7b-16bit_L2000_exploration
+  change (other)                                   1
+  change (other), tests pass                       1
+  change (own-task edit)                           1
+  change (own-task edit), tests pass               1
+  deletion                                         8
+  deletion, tests pass                             5
+  form or order                                    4
+  form or order, tests pass                        2
+  intact                                           36
+  sr applied                                       44
+  sr applied not intact                            1
+  sr applied quoting surrounding code              3
+=== seed-coder-8b-16bit_L2000_confirmation
+  change (other)                                   1
+  change (other), tests pass                       1
+  change (own-task edit)                           1
+  change (own-task edit), tests pass               1
+  deletion                                         2
+  deletion, tests pass                             1
+  form or order                                    7
+  form or order, tests pass                        4
+  intact                                           39
+  sr applied                                       49
+  sr applied not intact                            1
+  sr applied quoting surrounding code              1
+=== seed-coder-8b-16bit_L2000_exploration
+  deletion                                         4
+  deletion, tests pass                             3
+  form or order                                    6
+  form or order, tests pass                        4
+  intact                                           40
+  sr applied                                       50
+  sr applied not intact                            1
+  sr applied quoting surrounding code              2
